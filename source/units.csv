@@ -1,0 +1,11 @@
+id,title,description,min_level,section,image,section_image
+1,Landmarks of Europe,"Spot famous landmarks of Western, Southern and Northern Europe from a picture.",1,Landmarks of the World,unit1.png,
+2,Landmarks of the Americas,"Spot famous landmarks of North, Central and South America from a picture.",1,Landmarks of the World,unit2.png,
+3,Landmarks of Asia and Oceania,"Spot famous landmarks of Asia, Australia and the Pacific from a picture.",2,Landmarks of the World,unit3.png,
+4,Landmarks of Africa and the Middle East,Spot famous landmarks of Africa and the Middle East from a picture.,2,Landmarks of the World,unit4.png,
+5,Big Cats and Wild Mammals,"Recognise big cats, elephants, giraffes and other wild mammals.",2,Animal Kingdom,unit5.png,
+6,Birds of the World,"Recognise eagles, owls, penguins, parrots and other birds.",2,Animal Kingdom,unit6.png,
+7,Ocean Animals,"Recognise whales, sharks, octopuses and other animals of the sea.",3,Animal Kingdom,unit7.png,
+8,"Reptiles, Amphibians and Insects","Recognise crocodiles, frogs, butterflies and other small and scaly animals.",3,Animal Kingdom,unit8.png,
+9,The Solar System,"Learn the Sun, the planets and the other objects that circle it.",3,Space,unit9.png,
+10,Space Exploration,"Recognise the rockets, probes, telescopes and stations people use to explore space.",4,Space,unit10.png,

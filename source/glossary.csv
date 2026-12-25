@@ -1,0 +1,437 @@
+term,definition,link,introduced_by_card_id,article,image
+landmark,"A famous building, place or natural feature that people recognize and often travel to see.",https://en.wikipedia.org/wiki/landmark,2,famous-landmarks-and-heritage#landmark,
+UNESCO World Heritage Site,A place the United Nations education and culture agency protects because it matters to the whole world.,https://en.wikipedia.org/wiki/UNESCO_World_Heritage_Site,20,famous-landmarks-and-heritage#unesco-world-heritage-site,
+castle,"A large old building with thick walls, built for a ruler or noble family to live in and defend.",https://en.wikipedia.org/wiki/castle,41,famous-landmarks-and-heritage#castle,
+monument,"A structure built to remember a person, event or time in history.",https://en.wikipedia.org/wiki/monument,41,famous-landmarks-and-heritage#monument,
+suspension bridge,A bridge whose road hangs from strong cables strung between tall towers.,https://en.wikipedia.org/wiki/suspension_bridge,61,bridges-pyramids-and-natural-wonders#suspension-bridge,
+pyramid,A huge stone building with a square base and sloping sides that meet at a point at the top.,https://en.wikipedia.org/wiki/pyramid,79,bridges-pyramids-and-natural-wonders#pyramid,
+waterfall,A place where a river drops over a cliff or steep rock edge.,https://en.wikipedia.org/wiki/waterfall,99,bridges-pyramids-and-natural-wonders#waterfall,
+canyon,"A deep, narrow valley with steep sides, usually cut by a river over a very long time.",https://en.wikipedia.org/wiki/canyon,99,bridges-pyramids-and-natural-wonders#canyon,
+palace,"A very large, grand home for a king, queen, emperor or other ruler.",https://en.wikipedia.org/wiki/palace,120,palaces-temples-and-tall-structures#palace,
+mausoleum,A grand building that holds the tomb of one person or a family.,https://en.wikipedia.org/wiki/mausoleum,139,palaces-temples-and-tall-structures#mausoleum,
+temple,A building where people worship or hold religious ceremonies.,https://en.wikipedia.org/wiki/temple,139,palaces-temples-and-tall-structures#temple,
+skyscraper,A very tall building with many floors.,https://en.wikipedia.org/wiki/skyscraper,159,palaces-temples-and-tall-structures#skyscraper,
+monolith,"One enormous single block of stone, often standing alone in a flat landscape.",https://en.wikipedia.org/wiki/monolith,159,palaces-temples-and-tall-structures#monolith,
+pharaoh,The title of a king or queen of ancient Egypt.,https://en.wikipedia.org/wiki/pharaoh,179,ancient-egypt-domes-and-volcanoes#pharaoh,
+dome,A round roof shaped like half a ball.,https://en.wikipedia.org/wiki/dome,197,ancient-egypt-domes-and-volcanoes#dome,
+volcano,"A mountain with an opening where hot melted rock, ash and gas can burst out.",https://en.wikipedia.org/wiki/volcano,218,ancient-egypt-domes-and-volcanoes#volcano,
+mammal,A warm-blooded animal that has hair or fur and feeds its babies with milk.,https://en.wikipedia.org/wiki/mammal,238,mammals-diets-and-homes#mammal,
+predator,An animal that hunts other animals for food.,https://en.wikipedia.org/wiki/predator,238,mammals-diets-and-homes#predator,
+herbivore,An animal that eats only plants.,https://en.wikipedia.org/wiki/herbivore,256,mammals-diets-and-homes#herbivore,
+savanna,"A warm grassland with scattered trees, such as the plains of East Africa.",https://en.wikipedia.org/wiki/savanna,256,mammals-diets-and-homes#savanna,
+habitat,The natural place where an animal or plant lives.,https://en.wikipedia.org/wiki/habitat,275,mammals-diets-and-homes#habitat,
+endangered species,A kind of animal or plant with so few left that it could disappear forever.,https://en.wikipedia.org/wiki/endangered_species,275,mammals-diets-and-homes#endangered-species,
+bird of prey,"A bird with sharp claws and a hooked beak that hunts other animals, such as an eagle or an owl.",https://en.wikipedia.org/wiki/bird_of_prey,294,birds-and-their-world#bird-of-prey,
+flightless bird,A bird that has wings but cannot fly.,https://en.wikipedia.org/wiki/flightless_bird,312,birds-and-their-world#flightless-bird,
+plumage,All the feathers that cover a bird.,https://en.wikipedia.org/wiki/plumage,312,birds-and-their-world#plumage,
+rainforest,"A warm, very wet forest with tall trees and many kinds of animals and plants.",https://en.wikipedia.org/wiki/rainforest,331,birds-and-their-world#rainforest,
+marine mammal,"A mammal that lives in the sea, such as a whale or a dolphin.",https://en.wikipedia.org/wiki/marine_mammal,349,life-in-the-ocean#marine-mammal,
+migration,"A long trip that animals make every year to find food, warmth or a place to have babies.",https://en.wikipedia.org/wiki/Animal_migration,349,life-in-the-ocean#migration,
+invertebrate,An animal with no backbone.,https://en.wikipedia.org/wiki/invertebrate,368,life-in-the-ocean#invertebrate,
+coral reef,"An underwater ridge built by tiny sea animals called corals, home to many fish.",https://en.wikipedia.org/wiki/coral_reef,386,life-in-the-ocean#coral-reef,
+reptile,"An animal with dry, scaly skin that lays eggs, such as a snake, crocodile or lizard.",https://en.wikipedia.org/wiki/reptile,406,reptiles-amphibians-and-insects#reptile,
+venom,Poison that an animal injects with a bite or sting.,https://en.wikipedia.org/wiki/venom,406,reptiles-amphibians-and-insects#venom,
+camouflage,Colours or patterns that help an animal blend in with its surroundings so it is hard to see.,https://en.wikipedia.org/wiki/camouflage,406,reptiles-amphibians-and-insects#camouflage,
+amphibian,"An animal that starts life in water and can live on land as an adult, such as a frog.",https://en.wikipedia.org/wiki/amphibian,427,reptiles-amphibians-and-insects#amphibian,
+cold-blooded,Having a body temperature that changes with the air or water around the animal.,https://en.wikipedia.org/wiki/Ectotherm,427,reptiles-amphibians-and-insects#cold-blooded,
+insect,"A small animal with six legs and three body parts, and usually wings.",https://en.wikipedia.org/wiki/insect,449,reptiles-amphibians-and-insects#insect,
+metamorphosis,"A big change in body shape during growth, such as a caterpillar turning into a butterfly.",https://en.wikipedia.org/wiki/metamorphosis,449,reptiles-amphibians-and-insects#metamorphosis,
+star,"A huge ball of hot, glowing gas that gives off its own light, like our Sun.",https://en.wikipedia.org/wiki/star,467,stars-planets-and-moons#star,
+planet,A large round world that travels around a star.,https://en.wikipedia.org/wiki/planet,467,stars-planets-and-moons#planet,
+orbit,The curved path one object takes as it circles around another in space.,https://en.wikipedia.org/wiki/orbit,467,stars-planets-and-moons#orbit,
+terrestrial planet,"A planet made mostly of rock with a solid surface, such as Earth or Mars.",https://en.wikipedia.org/wiki/terrestrial_planet,487,stars-planets-and-moons#terrestrial-planet,
+gas giant,"A very large planet made mostly of gas, with no solid surface to stand on.",https://en.wikipedia.org/wiki/gas_giant,508,stars-planets-and-moons#gas-giant,
+dwarf planet,"A round world that circles the Sun but has not cleared its path of other objects, so it is not a full planet.",https://en.wikipedia.org/wiki/dwarf_planet,520,stars-planets-and-moons#dwarf-planet,
+asteroid,"A rocky object, much smaller than a planet, that circles the Sun.",https://en.wikipedia.org/wiki/asteroid,540,asteroids-comets-and-galaxies#asteroid,
+comet,A ball of ice and dust that grows a glowing tail when it gets close to the Sun.,https://en.wikipedia.org/wiki/comet,540,asteroids-comets-and-galaxies#comet,
+galaxy,"A giant group of billions of stars, gas and dust held together by gravity.",https://en.wikipedia.org/wiki/galaxy,540,asteroids-comets-and-galaxies#galaxy,
+satellite,An object that circles a planet; people launch them to observe or send signals.,https://en.wikipedia.org/wiki/satellite,562,exploring-space#satellite,
+telescope,An instrument that makes faraway things look closer and clearer.,https://en.wikipedia.org/wiki/telescope,562,exploring-space#telescope,
+space probe,A robot spacecraft sent to study space and send back pictures and data.,https://en.wikipedia.org/wiki/space_probe,562,exploring-space#space-probe,
+rocket,"A vehicle that burns fuel to push itself upward, fast enough to reach space.",https://en.wikipedia.org/wiki/rocket,584,exploring-space#rocket,
+astronaut,A person trained to travel and work in space.,https://en.wikipedia.org/wiki/astronaut,584,exploring-space#astronaut,
+space station,A large spacecraft where astronauts can live and work for months while orbiting Earth.,https://en.wikipedia.org/wiki/International_Space_Station,605,exploring-space#space-station,
+rover,A robot vehicle that drives across the surface of another world.,https://en.wikipedia.org/wiki/Rover_(space_exploration),605,exploring-space#rover,
+moon,A natural object that circles a planet; the Moon is the one that circles Earth.,https://en.wikipedia.org/wiki/Moon,467,stars-planets-and-moons#moon,photos/moon-1.jpg
+Eiffel Tower,"The Eiffel Tower is an iron tower in Paris, built for a world's fair.",https://en.wikipedia.org/wiki/Eiffel_Tower,2,eiffel-tower-big-ben-colosseum#eiffel-tower,photos/eiffel-tower-1.jpg
+Big Ben,"Big Ben is the nickname of the great bell inside the Elizabeth Tower, next to Parliament.",https://en.wikipedia.org/wiki/Big_Ben,8,eiffel-tower-big-ben-colosseum#big-ben,photos/big-ben-1.jpg
+Colosseum,"The Colosseum is a huge stone arena in Rome, opened almost 2,000 years ago.",https://en.wikipedia.org/wiki/Colosseum,13,eiffel-tower-big-ben-colosseum#colosseum,photos/colosseum-1.jpg
+Parthenon,"The Parthenon is a marble building on the Acropolis hill in Athens, built about 2,450 years ago.",https://en.wikipedia.org/wiki/Parthenon,20,parthenon-pisa-tower-sagrada-familia#parthenon,photos/parthenon-1.jpg
+Leaning Tower of Pisa,The Leaning Tower of Pisa is a bell tower that began to tilt while it was being built.,https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa,27,parthenon-pisa-tower-sagrada-familia#leaning-tower-of-pisa,photos/leaning-tower-of-pisa-2.jpg
+Pisa Tower,The Leaning Tower of Pisa is a bell tower that began to tilt while it was being built.,https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa,27,parthenon-pisa-tower-sagrada-familia#leaning-tower-of-pisa,photos/leaning-tower-of-pisa-2.jpg
+Sagrada Família,"The Sagrada Família is a huge church in Barcelona, designed by Antoni Gaudí and still being built.",https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia,34,parthenon-pisa-tower-sagrada-familia#sagrada-familia,photos/sagrada-familia-1.jpg
+Neuschwanstein Castle,"Neuschwanstein is a fairy-tale castle in Bavaria, built for King Ludwig II.",https://en.wikipedia.org/wiki/Neuschwanstein_Castle,41,neuschwanstein-brandenburg-gate-stonehenge#neuschwanstein-castle,photos/neuschwanstein-castle-1.jpg
+Neuschwanstein,"Neuschwanstein is a fairy-tale castle in Bavaria, built for King Ludwig II.",https://en.wikipedia.org/wiki/Neuschwanstein_Castle,41,neuschwanstein-brandenburg-gate-stonehenge#neuschwanstein-castle,photos/neuschwanstein-castle-1.jpg
+Brandenburg Gate,"The Brandenburg Gate is a stone gateway in Berlin, topped by a statue of a chariot.",https://en.wikipedia.org/wiki/Brandenburg_Gate,49,neuschwanstein-brandenburg-gate-stonehenge#brandenburg-gate,photos/brandenburg-gate-1.jpg
+Stonehenge,"Stonehenge is a ring of giant standing stones on Salisbury Plain, raised about 4,500 years ago.",https://en.wikipedia.org/wiki/Stonehenge,55,neuschwanstein-brandenburg-gate-stonehenge#stonehenge,photos/stonehenge-1.jpg
+Statue of Liberty,"The Statue of Liberty is a copper statue on an island in New York Harbor, a gift from France.",https://en.wikipedia.org/wiki/Statue_of_Liberty,61,lady-liberty-golden-gate-mount-rushmore#statue-of-liberty,photos/statue-of-liberty-1.jpg
+Lady Liberty,"The Statue of Liberty is a copper statue on an island in New York Harbor, a gift from France.",https://en.wikipedia.org/wiki/Statue_of_Liberty,61,lady-liberty-golden-gate-mount-rushmore#statue-of-liberty,photos/statue-of-liberty-1.jpg
+Golden Gate Bridge,The Golden Gate Bridge is a red suspension bridge across the entrance to San Francisco Bay.,https://en.wikipedia.org/wiki/Golden_Gate_Bridge,68,lady-liberty-golden-gate-mount-rushmore#golden-gate-bridge,photos/golden-gate-bridge-1.jpg
+Golden Gate,The Golden Gate Bridge is a red suspension bridge across the entrance to San Francisco Bay.,https://en.wikipedia.org/wiki/Golden_Gate_Bridge,68,lady-liberty-golden-gate-mount-rushmore#golden-gate-bridge,photos/golden-gate-bridge-1.jpg
+Mount Rushmore,Mount Rushmore is a mountain carved with the faces of four United States presidents.,https://en.wikipedia.org/wiki/Mount_Rushmore,73,lady-liberty-golden-gate-mount-rushmore#mount-rushmore,photos/mount-rushmore-1.jpg
+Christ the Redeemer,"Christ the Redeemer is a huge statue of Jesus with open arms, high above Rio de Janeiro.",https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue),79,christ-redeemer-machu-picchu-chichen-itza#christ-the-redeemer,photos/christ-the-redeemer-1.jpg
+Christ Redeemer,"Christ the Redeemer is a huge statue of Jesus with open arms, high above Rio de Janeiro.",https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue),79,christ-redeemer-machu-picchu-chichen-itza#christ-the-redeemer,photos/christ-the-redeemer-1.jpg
+Machu Picchu,"Machu Picchu is an Inca city of stone terraces and houses, high in the Andes mountains.",https://en.wikipedia.org/wiki/Machu_Picchu,86,christ-redeemer-machu-picchu-chichen-itza#machu-picchu,photos/machu-picchu-1.jpg
+Chichen Itza,"Chichen Itza was a great Maya city. Its stepped pyramid, El Castillo, is its best-known building.",https://en.wikipedia.org/wiki/Chichen_Itza,92,christ-redeemer-machu-picchu-chichen-itza#chichen-itza,photos/chichen-itza-1.jpg
+Niagara Falls,Niagara Falls is a group of three huge waterfalls on the border of Canada and the United States.,https://en.wikipedia.org/wiki/Niagara_Falls,99,niagara-falls-grand-canyon-cn-tower#niagara-falls,photos/niagara-falls-1.jpg
+Grand Canyon,"The Grand Canyon is a huge, deep valley cut into the rock of Arizona by the Colorado River.",https://en.wikipedia.org/wiki/Grand_Canyon,107,niagara-falls-grand-canyon-cn-tower#grand-canyon,photos/grand-canyon-1.jpg
+CN Tower,"The CN Tower is a very tall concrete tower in Toronto, used for broadcasting and sightseeing.",https://en.wikipedia.org/wiki/CN_Tower,113,niagara-falls-grand-canyon-cn-tower#cn-tower,photos/cn-tower-1.jpg
+Great Wall of China,The Great Wall of China is a very long chain of walls and watchtowers that guarded China's northern border.,https://en.wikipedia.org/wiki/Great_Wall_of_China,120,great-wall-forbidden-city-potala-palace#great-wall-of-china,photos/great-wall-of-china-1.jpg
+Great Wall,The Great Wall of China is a very long chain of walls and watchtowers that guarded China's northern border.,https://en.wikipedia.org/wiki/Great_Wall_of_China,120,great-wall-forbidden-city-potala-palace#great-wall-of-china,photos/great-wall-of-china-1.jpg
+Forbidden City,The Forbidden City is a huge palace complex in Beijing where Chinese emperors lived for almost 500 years.,https://en.wikipedia.org/wiki/Forbidden_City,126,great-wall-forbidden-city-potala-palace#forbidden-city,photos/forbidden-city-1.jpg
+Potala Palace,"The Potala Palace is a white and red palace on a hill in Lhasa, Tibet, once home of the Dalai Lamas.",https://en.wikipedia.org/wiki/Potala_Palace,133,great-wall-forbidden-city-potala-palace#potala-palace,photos/potala-palace-1.jpg
+Taj Mahal,"The Taj Mahal is a white marble tomb in Agra, India, built by Emperor Shah Jahan for his wife.",https://en.wikipedia.org/wiki/Taj_Mahal,139,taj-mahal-angkor-wat-mount-fuji#taj-mahal,photos/taj-mahal-1.jpg
+Angkor Wat,"Angkor Wat is a vast stone temple in Cambodia, built in the early 1100s and still used for worship.",https://en.wikipedia.org/wiki/Angkor_Wat,146,taj-mahal-angkor-wat-mount-fuji#angkor-wat,photos/angkor-wat-1.jpg
+Mount Fuji,"Mount Fuji is Japan's highest mountain, snow-capped for much of the year, with an almost perfect cone shape.",https://en.wikipedia.org/wiki/Mount_Fuji,152,taj-mahal-angkor-wat-mount-fuji#mount-fuji,photos/mount-fuji-2.jpg
+Petronas Towers,"The Petronas Towers are twin skyscrapers in Kuala Lumpur, joined by a sky bridge.",https://en.wikipedia.org/wiki/Petronas_Towers,159,petronas-towers-opera-house-uluru#petronas-towers,photos/petronas-towers-1.jpg
+Sydney Opera House,The Sydney Opera House is a performing arts centre with white shell-shaped roofs beside the harbour.,https://en.wikipedia.org/wiki/Sydney_Opera_House,167,petronas-towers-opera-house-uluru#sydney-opera-house,photos/sydney-opera-house-1.jpg
+Opera House,The Sydney Opera House is a performing arts centre with white shell-shaped roofs beside the harbour.,https://en.wikipedia.org/wiki/Sydney_Opera_House,167,petronas-towers-opera-house-uluru#sydney-opera-house,photos/sydney-opera-house-1.jpg
+Uluru,"Uluru is a giant red sandstone rock rising from the desert of central Australia, sacred to the Anangu.",https://en.wikipedia.org/wiki/Uluru,173,petronas-towers-opera-house-uluru#uluru,photos/uluru-1.jpg
+Great Pyramid of Giza,"The Great Pyramid of Giza is the largest pyramid in Egypt, built as a tomb for King Khufu.",https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza,179,great-pyramid-great-sphinx-abu-simbel#great-pyramid-of-giza,photos/great-pyramid-of-giza-1.jpg
+Great Pyramid,"The Great Pyramid of Giza is the largest pyramid in Egypt, built as a tomb for King Khufu.",https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza,179,great-pyramid-great-sphinx-abu-simbel#great-pyramid-of-giza,photos/great-pyramid-of-giza-1.jpg
+Great Sphinx,"The Great Sphinx is a huge statue with a human head and a crouching body, beside the pyramids.",https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza,185,great-pyramid-great-sphinx-abu-simbel#great-sphinx,photos/great-sphinx-1.jpg
+Abu Simbel,Abu Simbel is a pair of temples cut into a cliff beside the Nile for Pharaoh Ramesses II.,https://en.wikipedia.org/wiki/Abu_Simbel_temples,191,great-pyramid-great-sphinx-abu-simbel#abu-simbel,photos/abu-simbel-1.jpg
+Petra,Petra is an ancient city carved into rose-red rock in Jordan by the Nabataean people.,https://en.wikipedia.org/wiki/Petra,197,petra-hagia-sophia-burj-khalifa#petra,photos/petra-1.jpg
+Hagia Sophia,"Hagia Sophia is a great domed building in Istanbul, built as a church in the year 537.",https://en.wikipedia.org/wiki/Hagia_Sophia,204,petra-hagia-sophia-burj-khalifa#hagia-sophia,photos/hagia-sophia-1.jpg
+Burj Khalifa,"The Burj Khalifa in Dubai is the tallest building in the world, at about 828 meters.",https://en.wikipedia.org/wiki/Burj_Khalifa,211,petra-hagia-sophia-burj-khalifa#burj-khalifa,photos/burj-khalifa-1.jpg
+Mount Kilimanjaro,"Mount Kilimanjaro is Africa's highest mountain, a volcano with a snowy peak near the equator.",https://en.wikipedia.org/wiki/Mount_Kilimanjaro,218,kilimanjaro-victoria-falls-table-mountain#mount-kilimanjaro,photos/mount-kilimanjaro-1.jpg
+Kilimanjaro,"Mount Kilimanjaro is Africa's highest mountain, a volcano with a snowy peak near the equator.",https://en.wikipedia.org/wiki/Mount_Kilimanjaro,218,kilimanjaro-victoria-falls-table-mountain#mount-kilimanjaro,photos/mount-kilimanjaro-1.jpg
+Victoria Falls,"Victoria Falls is a huge waterfall on the Zambezi River, on the border of Zambia and Zimbabwe.",https://en.wikipedia.org/wiki/Victoria_Falls,225,kilimanjaro-victoria-falls-table-mountain#victoria-falls,photos/victoria-falls-1.jpg
+Table Mountain,Table Mountain is a flat-topped mountain that rises above Cape Town in South Africa.,https://en.wikipedia.org/wiki/Table_Mountain,231,kilimanjaro-victoria-falls-table-mountain#table-mountain,photos/table-mountain-1.jpg
+Lion,"The lion is a big cat that lives in groups called prides, mostly on the African savanna.",https://en.wikipedia.org/wiki/Lion,238,lion-tiger-leopard#lion,photos/lion-1.jpg
+Lions,"The lion is a big cat that lives in groups called prides, mostly on the African savanna.",https://en.wikipedia.org/wiki/Lion,238,lion-tiger-leopard#lion,photos/lion-1.jpg
+Tiger,"The tiger is the biggest of all cats, with orange fur and dark stripes.",https://en.wikipedia.org/wiki/Tiger,245,lion-tiger-leopard#tiger,photos/tiger-3.jpg
+Tigers,"The tiger is the biggest of all cats, with orange fur and dark stripes.",https://en.wikipedia.org/wiki/Tiger,245,lion-tiger-leopard#tiger,photos/tiger-3.jpg
+Leopard,The leopard is a spotted big cat that climbs trees and hides its food in the branches.,https://en.wikipedia.org/wiki/Leopard,250,lion-tiger-leopard#leopard,photos/leopard-1.jpg
+Leopards,The leopard is a spotted big cat that climbs trees and hides its food in the branches.,https://en.wikipedia.org/wiki/Leopard,250,lion-tiger-leopard#leopard,photos/leopard-1.jpg
+Cheetah,"The cheetah is the fastest land animal, with a slim body and black tear lines on its face.",https://en.wikipedia.org/wiki/Cheetah,256,cheetah-elephant-giraffe#cheetah,photos/cheetah-1.jpg
+Cheetahs,"The cheetah is the fastest land animal, with a slim body and black tear lines on its face.",https://en.wikipedia.org/wiki/Cheetah,256,cheetah-elephant-giraffe#cheetah,photos/cheetah-1.jpg
+Elephant,"The elephant is the largest land animal. It uses its long trunk to eat, drink and greet.",https://en.wikipedia.org/wiki/Elephant,264,cheetah-elephant-giraffe#elephant,photos/elephant-1.jpg
+Elephants,"The elephant is the largest land animal. It uses its long trunk to eat, drink and greet.",https://en.wikipedia.org/wiki/Elephant,264,cheetah-elephant-giraffe#elephant,photos/elephant-1.jpg
+Giraffe,"The giraffe is the tallest animal, with a neck about two meters long to reach high leaves.",https://en.wikipedia.org/wiki/Giraffe,269,cheetah-elephant-giraffe#giraffe,photos/giraffe-1.jpg
+Giraffes,"The giraffe is the tallest animal, with a neck about two meters long to reach high leaves.",https://en.wikipedia.org/wiki/Giraffe,269,cheetah-elephant-giraffe#giraffe,photos/giraffe-1.jpg
+Zebra,"The zebra is a wild relative of the horse, with black and white stripes, living in herds in Africa.",https://en.wikipedia.org/wiki/Zebra,275,zebra-gorilla-polar-bear#zebra,photos/zebra-1.jpg
+Zebras,"The zebra is a wild relative of the horse, with black and white stripes, living in herds in Africa.",https://en.wikipedia.org/wiki/Zebra,275,zebra-gorilla-polar-bear#zebra,photos/zebra-1.jpg
+Gorilla,Gorillas are the largest apes. They live in family groups in the forests of central Africa.,https://en.wikipedia.org/wiki/Gorilla,281,zebra-gorilla-polar-bear#gorilla,photos/gorilla-1.jpg
+Gorillas,Gorillas are the largest apes. They live in family groups in the forests of central Africa.,https://en.wikipedia.org/wiki/Gorilla,281,zebra-gorilla-polar-bear#gorilla,photos/gorilla-1.jpg
+Polar Bear,The polar bear is a huge white bear that hunts seals on the Arctic sea ice.,https://en.wikipedia.org/wiki/Polar_bear,287,zebra-gorilla-polar-bear#polar-bear,photos/polar-bear-1.jpg
+Polar Bears,The polar bear is a huge white bear that hunts seals on the Arctic sea ice.,https://en.wikipedia.org/wiki/Polar_bear,287,zebra-gorilla-polar-bear#polar-bear,photos/polar-bear-1.jpg
+Bald Eagle,"The bald eagle is a large bird of prey with a white head, and the national bird of the United States.",https://en.wikipedia.org/wiki/Bald_eagle,294,bald-eagle-owl-hummingbird#bald-eagle,photos/bald-eagle-1.jpg
+Bald Eagles,"The bald eagle is a large bird of prey with a white head, and the national bird of the United States.",https://en.wikipedia.org/wiki/Bald_eagle,294,bald-eagle-owl-hummingbird#bald-eagle,photos/bald-eagle-1.jpg
+Owl,"Owls are birds of prey that hunt at night, with big eyes and soft feathers for silent flight.",https://en.wikipedia.org/wiki/Owl,300,bald-eagle-owl-hummingbird#owl,photos/owl-1.jpg
+Owls,"Owls are birds of prey that hunt at night, with big eyes and soft feathers for silent flight.",https://en.wikipedia.org/wiki/Owl,300,bald-eagle-owl-hummingbird#owl,photos/owl-1.jpg
+Hummingbird,Hummingbirds are tiny birds that hover in front of flowers and sip nectar with long beaks.,https://en.wikipedia.org/wiki/Hummingbird,305,bald-eagle-owl-hummingbird#hummingbird,photos/hummingbird-1.jpg
+Hummingbirds,Hummingbirds are tiny birds that hover in front of flowers and sip nectar with long beaks.,https://en.wikipedia.org/wiki/Hummingbird,305,bald-eagle-owl-hummingbird#hummingbird,photos/hummingbird-1.jpg
+Penguin,"Penguins are flightless birds that swim fast, using their wings like flippers.",https://en.wikipedia.org/wiki/Penguin,312,penguin-ostrich-peacock#penguin,photos/penguin-1.jpg
+Penguins,"Penguins are flightless birds that swim fast, using their wings like flippers.",https://en.wikipedia.org/wiki/Penguin,312,penguin-ostrich-peacock#penguin,photos/penguin-1.jpg
+Ostrich,"The ostrich is the biggest bird in the world. It cannot fly, but it runs very fast.",https://en.wikipedia.org/wiki/Ostrich,319,penguin-ostrich-peacock#ostrich,photos/ostrich-1.jpg
+Ostriches,"The ostrich is the biggest bird in the world. It cannot fly, but it runs very fast.",https://en.wikipedia.org/wiki/Ostrich,319,penguin-ostrich-peacock#ostrich,photos/ostrich-1.jpg
+Peacock,"The peacock is a bird whose male spreads a huge, eye-spotted tail to attract a mate.",https://en.wikipedia.org/wiki/Peacock,325,penguin-ostrich-peacock#peacock,photos/peacock-1.jpg
+Peacocks,"The peacock is a bird whose male spreads a huge, eye-spotted tail to attract a mate.",https://en.wikipedia.org/wiki/Peacock,325,penguin-ostrich-peacock#peacock,photos/peacock-1.jpg
+Flamingo,"Flamingos are tall, pink wading birds that feed in shallow lakes, often resting on one leg.",https://en.wikipedia.org/wiki/Flamingo,331,flamingo-parrot-toucan#flamingo,photos/flamingo-2.jpg
+Flamingos,"Flamingos are tall, pink wading birds that feed in shallow lakes, often resting on one leg.",https://en.wikipedia.org/wiki/Flamingo,331,flamingo-parrot-toucan#flamingo,photos/flamingo-2.jpg
+Parrot,"Parrots are clever, colorful birds with curved beaks. Some can copy human words.",https://en.wikipedia.org/wiki/Parrot,337,flamingo-parrot-toucan#parrot,photos/parrot-1.jpg
+Parrots,"Parrots are clever, colorful birds with curved beaks. Some can copy human words.",https://en.wikipedia.org/wiki/Parrot,337,flamingo-parrot-toucan#parrot,photos/parrot-1.jpg
+Toucan,"The toucan is a tropical bird with a huge, colorful beak that is surprisingly light.",https://en.wikipedia.org/wiki/Toucan,342,flamingo-parrot-toucan#toucan,photos/toucan-1.jpg
+Toucans,"The toucan is a tropical bird with a huge, colorful beak that is surprisingly light.",https://en.wikipedia.org/wiki/Toucan,342,flamingo-parrot-toucan#toucan,photos/toucan-1.jpg
+Blue Whale,"The blue whale is the biggest animal that has ever lived, up to about 30 meters long.",https://en.wikipedia.org/wiki/Blue_whale,349,blue-whale-dolphin-great-white#blue-whale,photos/blue-whale-1.jpg
+Blue Whales,"The blue whale is the biggest animal that has ever lived, up to about 30 meters long.",https://en.wikipedia.org/wiki/Blue_whale,349,blue-whale-dolphin-great-white#blue-whale,photos/blue-whale-1.jpg
+Dolphin,"Dolphins are clever, playful marine mammals that talk to each other with clicks and whistles.",https://en.wikipedia.org/wiki/Dolphin,356,blue-whale-dolphin-great-white#dolphin,photos/dolphin-1.jpg
+Dolphins,"Dolphins are clever, playful marine mammals that talk to each other with clicks and whistles.",https://en.wikipedia.org/wiki/Dolphin,356,blue-whale-dolphin-great-white#dolphin,photos/dolphin-1.jpg
+Great White Shark,The great white shark is a powerful hunter that grows to about six meters and eats seals and fish.,https://en.wikipedia.org/wiki/Great_White_Shark,361,blue-whale-dolphin-great-white#great-white-shark,photos/great-white-shark-1.jpg
+Great White,The great white shark is a powerful hunter that grows to about six meters and eats seals and fish.,https://en.wikipedia.org/wiki/Great_White_Shark,361,blue-whale-dolphin-great-white#great-white-shark,photos/great-white-shark-1.jpg
+Great White Sharks,The great white shark is a powerful hunter that grows to about six meters and eats seals and fish.,https://en.wikipedia.org/wiki/Great_White_Shark,361,blue-whale-dolphin-great-white#great-white-shark,photos/great-white-shark-1.jpg
+Great Whites,The great white shark is a powerful hunter that grows to about six meters and eats seals and fish.,https://en.wikipedia.org/wiki/Great_White_Shark,361,blue-whale-dolphin-great-white#great-white-shark,photos/great-white-shark-1.jpg
+Octopus,"The octopus is a clever sea animal with eight arms, a soft body and no bones.",https://en.wikipedia.org/wiki/Octopus,368,octopus-jellyfish-sea-turtle#octopus,photos/octopus-1.jpg
+Octopuses,"The octopus is a clever sea animal with eight arms, a soft body and no bones.",https://en.wikipedia.org/wiki/Octopus,368,octopus-jellyfish-sea-turtle#octopus,photos/octopus-1.jpg
+Jellyfish,"Jellyfish are soft, see-through sea animals with stinging tentacles. They have no brain, heart or bones.",https://en.wikipedia.org/wiki/Jellyfish,374,octopus-jellyfish-sea-turtle#jellyfish,photos/jellyfish-1.jpg
+Jellyfishes,"Jellyfish are soft, see-through sea animals with stinging tentacles. They have no brain, heart or bones.",https://en.wikipedia.org/wiki/Jellyfish,374,octopus-jellyfish-sea-turtle#jellyfish,photos/jellyfish-1.jpg
+Sea Turtle,Sea turtles swim across oceans but come back to land to lay their eggs on sandy beaches.,https://en.wikipedia.org/wiki/Sea_turtle,379,octopus-jellyfish-sea-turtle#sea-turtle,photos/sea-turtle-1.jpg
+Sea Turtles,Sea turtles swim across oceans but come back to land to lay their eggs on sandy beaches.,https://en.wikipedia.org/wiki/Sea_turtle,379,octopus-jellyfish-sea-turtle#sea-turtle,photos/sea-turtle-1.jpg
+Seahorse,The seahorse is a small fish with a horse-shaped head. The male carries the babies in a pouch.,https://en.wikipedia.org/wiki/Seahorse,386,seahorse-clownfish-manta-ray#seahorse,photos/seahorse-1.jpg
+Seahorses,The seahorse is a small fish with a horse-shaped head. The male carries the babies in a pouch.,https://en.wikipedia.org/wiki/Seahorse,386,seahorse-clownfish-manta-ray#seahorse,photos/seahorse-1.jpg
+Clownfish,The clownfish is a small orange and white fish that lives safely among the stinging tentacles of a sea anemone.,https://en.wikipedia.org/wiki/Clownfish,393,seahorse-clownfish-manta-ray#clownfish,photos/clownfish-1.jpg
+Clownfishes,The clownfish is a small orange and white fish that lives safely among the stinging tentacles of a sea anemone.,https://en.wikipedia.org/wiki/Clownfish,393,seahorse-clownfish-manta-ray#clownfish,photos/clownfish-1.jpg
+Manta Ray,"The manta ray is a giant ray that glides through the sea by flapping its wide, wing-like fins.",https://en.wikipedia.org/wiki/Manta_ray,399,seahorse-clownfish-manta-ray#manta-ray,photos/manta-ray-1.jpg
+Manta Rays,"The manta ray is a giant ray that glides through the sea by flapping its wide, wing-like fins.",https://en.wikipedia.org/wiki/Manta_ray,399,seahorse-clownfish-manta-ray#manta-ray,photos/manta-ray-1.jpg
+Crocodile,"Crocodiles are large reptiles with powerful jaws that live in rivers, lakes and swamps in warm places.",https://en.wikipedia.org/wiki/Crocodile,406,crocodile-chameleon-cobra#crocodile,photos/crocodile-1.jpg
+Crocodiles,"Crocodiles are large reptiles with powerful jaws that live in rivers, lakes and swamps in warm places.",https://en.wikipedia.org/wiki/Crocodile,406,crocodile-chameleon-cobra#crocodile,photos/crocodile-1.jpg
+Chameleon,"The chameleon is a lizard that can change color, and each of its eyes moves separately.",https://en.wikipedia.org/wiki/Chameleon,414,crocodile-chameleon-cobra#chameleon,photos/chameleon-1.jpg
+Chameleons,"The chameleon is a lizard that can change color, and each of its eyes moves separately.",https://en.wikipedia.org/wiki/Chameleon,414,crocodile-chameleon-cobra#chameleon,photos/chameleon-1.jpg
+Cobra,The cobra is a venomous snake that rises up and spreads a wide hood when it feels threatened.,https://en.wikipedia.org/wiki/Naja,420,crocodile-chameleon-cobra#cobra,photos/cobra-2.jpg
+Cobras,The cobra is a venomous snake that rises up and spreads a wide hood when it feels threatened.,https://en.wikipedia.org/wiki/Naja,420,crocodile-chameleon-cobra#cobra,photos/cobra-2.jpg
+Poison Dart Frog,"Poison dart frogs are tiny, brightly colored rainforest frogs. Their bright skin warns that they are poisonous.",https://en.wikipedia.org/wiki/Poison_dart_frog,427,poison-dart-frog-axolotl-galapagos-tortoise#poison-dart-frog,photos/poison-dart-frog-1.jpg
+Poison Dart Frogs,"Poison dart frogs are tiny, brightly colored rainforest frogs. Their bright skin warns that they are poisonous.",https://en.wikipedia.org/wiki/Poison_dart_frog,427,poison-dart-frog-axolotl-galapagos-tortoise#poison-dart-frog,photos/poison-dart-frog-1.jpg
+Axolotl,The axolotl is a salamander that stays in the water all its life and can regrow lost body parts.,https://en.wikipedia.org/wiki/Axolotl,435,poison-dart-frog-axolotl-galapagos-tortoise#axolotl,photos/axolotl-1.jpg
+Axolotls,The axolotl is a salamander that stays in the water all its life and can regrow lost body parts.,https://en.wikipedia.org/wiki/Axolotl,435,poison-dart-frog-axolotl-galapagos-tortoise#axolotl,photos/axolotl-1.jpg
+Galápagos Tortoise,The Galápagos tortoise is the largest living tortoise and one of the longest-lived animals in the world.,https://en.wikipedia.org/wiki/Gal%C3%A1pagos_tortoise,442,poison-dart-frog-axolotl-galapagos-tortoise#galapagos-tortoise,photos/galapagos-tortoise-1.jpg
+Galápagos Tortoises,The Galápagos tortoise is the largest living tortoise and one of the longest-lived animals in the world.,https://en.wikipedia.org/wiki/Gal%C3%A1pagos_tortoise,442,poison-dart-frog-axolotl-galapagos-tortoise#galapagos-tortoise,photos/galapagos-tortoise-1.jpg
+Monarch Butterfly,"The monarch is an orange and black butterfly. Each autumn, millions fly thousands of kilometers to Mexico.",https://en.wikipedia.org/wiki/Monarch_butterfly,449,monarch-butterfly-honeybee-ladybug#monarch-butterfly,photos/monarch-butterfly-2.jpg
+Monarch Butterflies,"The monarch is an orange and black butterfly. Each autumn, millions fly thousands of kilometers to Mexico.",https://en.wikipedia.org/wiki/Monarch_butterfly,449,monarch-butterfly-honeybee-ladybug#monarch-butterfly,photos/monarch-butterfly-2.jpg
+Honeybee,Honeybees live in big colonies. They collect nectar from flowers and turn it into honey.,https://en.wikipedia.org/wiki/Honey_bee,457,monarch-butterfly-honeybee-ladybug#honeybee,photos/honeybee-1.jpg
+Honeybees,Honeybees live in big colonies. They collect nectar from flowers and turn it into honey.,https://en.wikipedia.org/wiki/Honey_bee,457,monarch-butterfly-honeybee-ladybug#honeybee,photos/honeybee-1.jpg
+Ladybug,The ladybug is a small red beetle with black spots. Gardeners like it because it eats pests.,https://en.wikipedia.org/wiki/Coccinellidae,461,monarch-butterfly-honeybee-ladybug#ladybug,photos/ladybug-1.jpg
+Ladybugs,The ladybug is a small red beetle with black spots. Gardeners like it because it eats pests.,https://en.wikipedia.org/wiki/Coccinellidae,461,monarch-butterfly-honeybee-ladybug#ladybug,photos/ladybug-1.jpg
+Sun,The Sun is the star at the centre of our solar system. Its light and heat make life on Earth possible.,https://en.wikipedia.org/wiki/Sun,467,sun-earth-moon#sun,photos/sun-1.jpg
+Earth,Earth is the third planet from the Sun and the only world known to have life.,https://en.wikipedia.org/wiki/Earth,476,sun-earth-moon#earth,photos/earth-1.jpg
+Mercury,"Mercury is the smallest planet and the closest to the Sun. It is a rocky, crater-covered world.",https://en.wikipedia.org/wiki/Mercury_(planet),487,mercury-venus-mars#mercury,photos/mercury-1.jpg
+Venus,"Venus is the hottest planet, wrapped in thick clouds. It spins backwards compared with most planets.",https://en.wikipedia.org/wiki/Venus,494,mercury-venus-mars#venus,photos/venus-1.jpg
+Mars,"Mars is a cold, dusty desert world. Rusty iron in its soil makes it look red.",https://en.wikipedia.org/wiki/Mars,500,mercury-venus-mars#mars,photos/mars-1.jpg
+Jupiter,Jupiter is a gas giant bigger than all the other planets put together. Its Great Red Spot is a huge storm.,https://en.wikipedia.org/wiki/Jupiter,508,jupiter-saturn#jupiter,photos/jupiter-1.jpg
+Saturn,Saturn is a gas giant with bright rings made of ice and rock. It is less dense than water.,https://en.wikipedia.org/wiki/Saturn,515,jupiter-saturn#saturn,photos/saturn-1.jpg
+Uranus,Uranus is an ice giant that looks pale blue because of methane gas. It spins tipped on its side.,https://en.wikipedia.org/wiki/Uranus,520,uranus-neptune-pluto#uranus,photos/uranus-1.jpg
+Neptune,Neptune is a deep blue ice giant. It is the farthest planet from the Sun and has supersonic winds.,https://en.wikipedia.org/wiki/Neptune,527,uranus-neptune-pluto#neptune,photos/neptune-1.jpg
+Pluto,"Pluto is a small, icy world far from the Sun. It was called a planet until 2006.",https://en.wikipedia.org/wiki/Pluto,533,uranus-neptune-pluto#pluto,photos/pluto-1.jpg
+Asteroid Belt,The asteroid belt is a wide ring of rocky objects orbiting the Sun between Mars and Jupiter.,https://en.wikipedia.org/wiki/Asteroid_Belt,540,asteroid-belt-halley-s-comet-milky-way#asteroid-belt,photos/asteroid-belt-1.jpg
+Halley's Comet,Halley's Comet is a ball of ice and dust that grows a glowing tail near the Sun.,https://en.wikipedia.org/wiki/Halley's_Comet,549,asteroid-belt-halley-s-comet-milky-way#halley-s-comet,photos/halley-s-comet-1.jpg
+Milky Way,The Milky Way is the galaxy that contains our Sun and billions of other stars.,https://en.wikipedia.org/wiki/Milky_Way,555,asteroid-belt-halley-s-comet-milky-way#milky-way,photos/milky-way-1.jpg
+Sputnik,Sputnik 1 was the first artificial satellite. The Soviet Union launched it in 1957.,https://en.wikipedia.org/wiki/Sputnik_1,562,sputnik-voyager-1-hubble#sputnik,photos/sputnik-1.jpg
+Voyager 1,Voyager 1 is a space probe launched in 1977. It is the farthest human-made object from Earth.,https://en.wikipedia.org/wiki/Voyager_1,571,sputnik-voyager-1-hubble#voyager-1,photos/voyager-1-1.jpg
+Hubble Space Telescope,The Hubble Space Telescope orbits Earth and takes sharp pictures of far-off stars and galaxies.,https://en.wikipedia.org/wiki/Hubble_Space_Telescope,577,sputnik-voyager-1-hubble#hubble-space-telescope,photos/hubble-space-telescope-1.jpg
+Hubble,The Hubble Space Telescope orbits Earth and takes sharp pictures of far-off stars and galaxies.,https://en.wikipedia.org/wiki/Hubble_Space_Telescope,577,sputnik-voyager-1-hubble#hubble-space-telescope,photos/hubble-space-telescope-1.jpg
+Saturn V Rocket,Saturn V was the giant rocket that sent the Apollo astronauts to the Moon.,https://en.wikipedia.org/wiki/Saturn_V,584,saturn-v-space-shuttle-apollo-11#saturn-v-rocket,photos/saturn-v-rocket-1.jpg
+Saturn V,Saturn V was the giant rocket that sent the Apollo astronauts to the Moon.,https://en.wikipedia.org/wiki/Saturn_V,584,saturn-v-space-shuttle-apollo-11#saturn-v-rocket,photos/saturn-v-rocket-1.jpg
+Space Shuttle,The Space Shuttle was a reusable spacecraft that carried astronauts into orbit and landed like a plane.,https://en.wikipedia.org/wiki/Space_Shuttle,592,saturn-v-space-shuttle-apollo-11#space-shuttle,photos/space-shuttle-1.jpg
+Apollo 11 Moon Landing,"Apollo 11 was the first mission to land humans on the Moon, in July 1969.",https://en.wikipedia.org/wiki/Apollo_11,598,saturn-v-space-shuttle-apollo-11#apollo-11-moon-landing,photos/apollo-11-moon-landing-1.jpg
+Apollo 11,"Apollo 11 was the first mission to land humans on the Moon, in July 1969.",https://en.wikipedia.org/wiki/Apollo_11,598,saturn-v-space-shuttle-apollo-11#apollo-11-moon-landing,photos/apollo-11-moon-landing-1.jpg
+International Space Station,The International Space Station is a large laboratory where astronauts live and work while orbiting Earth.,https://en.wikipedia.org/wiki/International_Space_Station,605,space-station-mars-rover-james-webb#international-space-station,photos/international-space-station-1.jpg
+Mars Rover,"A Mars rover is a robot vehicle that drives across Mars, taking pictures and studying rocks.",https://en.wikipedia.org/wiki/Mars_rover,613,space-station-mars-rover-james-webb#mars-rover,photos/mars-rover-1.jpg
+James Webb Space Telescope,The James Webb Space Telescope looks at the universe in infrared light and sees the first galaxies.,https://en.wikipedia.org/wiki/James_Webb_Space_Telescope,619,space-station-mars-rover-james-webb#james-webb-space-telescope,photos/james-webb-space-telescope-1.jpg
+James Webb,The James Webb Space Telescope looks at the universe in infrared light and sees the first galaxies.,https://en.wikipedia.org/wiki/James_Webb_Space_Telescope,619,space-station-mars-rover-james-webb#james-webb-space-telescope,photos/james-webb-space-telescope-1.jpg
+France,France is a country in western Europe.,https://en.wikipedia.org/wiki/France,2,countries-and-cities-1#france,
+England,England is the largest part of the United Kingdom.,https://en.wikipedia.org/wiki/England,2,countries-and-cities-1#england,
+Italy,Italy is a boot-shaped country in southern Europe.,https://en.wikipedia.org/wiki/Italy,2,countries-and-cities-1#italy,
+Greece,"Greece is a country in southern Europe, famous for its ancient ruins and islands.",https://en.wikipedia.org/wiki/Greece,2,countries-and-cities-1#greece,
+Spain,Spain is a country in southwestern Europe.,https://en.wikipedia.org/wiki/Spain,34,countries-and-cities-1#spain,
+Germany,Germany is a country in central Europe.,https://en.wikipedia.org/wiki/Germany,41,countries-and-cities-1#germany,
+Wales,"Wales is a country in the United Kingdom, west of England.",https://en.wikipedia.org/wiki/Wales,55,countries-and-cities-2#wales,
+United States,The United States is a large country in North America.,https://en.wikipedia.org/wiki/United_States,61,countries-and-cities-2#united-states,
+Canada,"Canada is the second-largest country in the world, north of the United States.",https://en.wikipedia.org/wiki/Canada,61,countries-and-cities-2#canada,
+Mexico,"Mexico is a country in North America, home to the ancient Maya and Aztec peoples.",https://en.wikipedia.org/wiki/Mexico,68,countries-and-cities-2#mexico,
+Brazil,Brazil is the largest country in South America.,https://en.wikipedia.org/wiki/Brazil,61,countries-and-cities-2#brazil,
+Peru,"Peru is a country in South America, in the Andes mountains.",https://en.wikipedia.org/wiki/Peru,61,countries-and-cities-2#peru,
+China,China is a large country in East Asia with the world's longest wall.,https://en.wikipedia.org/wiki/China,120,countries-and-cities-3#china,
+India,India is a large country in South Asia.,https://en.wikipedia.org/wiki/India,120,countries-and-cities-3#india,
+Japan,Japan is an island country in East Asia.,https://en.wikipedia.org/wiki/Japan,120,countries-and-cities-3#japan,
+Cambodia,"Cambodia is a country in Southeast Asia, home to the temples of Angkor.",https://en.wikipedia.org/wiki/Cambodia,120,countries-and-cities-3#cambodia,
+Malaysia,Malaysia is a country in Southeast Asia.,https://en.wikipedia.org/wiki/Malaysia,159,countries-and-cities-3#malaysia,
+Australia,Australia is a country and a continent in the Southern Hemisphere.,https://en.wikipedia.org/wiki/Australia,167,countries-and-cities-3#australia,
+Egypt,"Egypt is a country in northeast Africa, on the River Nile.",https://en.wikipedia.org/wiki/Egypt,179,countries-and-cities-4#egypt,
+Jordan,"Jordan is a country in the Middle East, home to the ancient city of Petra.",https://en.wikipedia.org/wiki/Jordan,179,countries-and-cities-4#jordan,
+Turkey,Turkey is a country that spans Europe and Asia.,https://en.wikipedia.org/wiki/Turkey,179,countries-and-cities-4#turkey,
+Tanzania,Tanzania is a country in East Africa.,https://en.wikipedia.org/wiki/Tanzania,179,countries-and-cities-4#tanzania,
+South Africa,South Africa is a country at the southern tip of Africa.,https://en.wikipedia.org/wiki/South_Africa,231,countries-and-cities-4#south-africa,
+Ecuador,Ecuador is a country in South America.,https://en.wikipedia.org/wiki/Ecuador,442,countries-and-cities-4#ecuador,
+Tibet,"Tibet is a high mountain region in western China, often called the roof of the world.",https://en.wikipedia.org/wiki/Tibet,133,countries-and-cities-5#tibet,
+Paris,"Paris is the capital of France, on the River Seine.",https://en.wikipedia.org/wiki/Paris,2,countries-and-cities-5#paris,
+London,"London is the capital of England and the United Kingdom, on the River Thames.",https://en.wikipedia.org/wiki/London,8,countries-and-cities-5#london,
+Rome,Rome is the capital of Italy and was the centre of the ancient Roman Empire.,https://en.wikipedia.org/wiki/Rome,13,countries-and-cities-5#rome,
+Athens,Athens is the capital of Greece and one of the oldest cities in the world.,https://en.wikipedia.org/wiki/Athens,20,countries-and-cities-5#athens,
+Barcelona,Barcelona is a big city on the coast of Spain.,https://en.wikipedia.org/wiki/Barcelona,34,countries-and-cities-5#barcelona,
+Berlin,Berlin is the capital of Germany.,https://en.wikipedia.org/wiki/Berlin,49,countries-and-cities-6#berlin,
+New York,"New York is the biggest city in the United States, on the Atlantic coast.",https://en.wikipedia.org/wiki/New_York_City,61,countries-and-cities-6#new-york,
+San Francisco,San Francisco is a hilly city on the west coast of the United States.,https://en.wikipedia.org/wiki/San_Francisco,68,countries-and-cities-6#san-francisco,
+Toronto,Toronto is the biggest city in Canada.,https://en.wikipedia.org/wiki/Toronto,113,countries-and-cities-6#toronto,
+Beijing,Beijing is the capital of China.,https://en.wikipedia.org/wiki/Beijing,126,countries-and-cities-6#beijing,
+Lhasa,Lhasa is the main city of Tibet.,https://en.wikipedia.org/wiki/Lhasa,133,countries-and-cities-6#lhasa,
+Sydney,"Sydney is the biggest city in Australia, built around a large harbour.",https://en.wikipedia.org/wiki/Sydney,167,countries-and-cities-7#sydney,
+Istanbul,Istanbul is a city in Turkey where Europe and Asia meet.,https://en.wikipedia.org/wiki/Istanbul,204,countries-and-cities-7#istanbul,
+Cape Town,Cape Town is a port city on the southwest coast of South Africa.,https://en.wikipedia.org/wiki/Cape_Town,231,countries-and-cities-7#cape-town,
+Dubai,"Dubai is a modern city in the United Arab Emirates, in the Middle East.",https://en.wikipedia.org/wiki/Dubai,211,countries-and-cities-7#dubai,
+Africa,Africa is the second-largest continent.,https://en.wikipedia.org/wiki/Africa,179,countries-and-cities-7#africa,
+Asia,"Asia is the largest continent, from Turkey and Arabia in the west to Japan in the east.",https://en.wikipedia.org/wiki/Asia,120,countries-and-cities-7#asia,
+Europe,"Europe is a continent in the northwest of Eurasia, with dozens of countries.",https://en.wikipedia.org/wiki/Europe,2,countries-and-cities-8#europe,
+Antarctica,Antarctica is a frozen continent around the South Pole.,https://en.wikipedia.org/wiki/Antarctica,300,countries-and-cities-8#antarctica,
+Arctic,The Arctic is the icy region around the North Pole.,https://en.wikipedia.org/wiki/Arctic,173,countries-and-cities-8#arctic,
+Andes,"The Andes are the longest mountain range on land, running down western South America.",https://en.wikipedia.org/wiki/Andes,41,countries-and-cities-8#andes,
+Alps,The Alps are a high mountain range in central Europe.,https://en.wikipedia.org/wiki/Alps,41,countries-and-cities-8#alps,
+Zambezi,The Zambezi is a big river in southern Africa.,https://en.wikipedia.org/wiki/Zambezi,225,countries-and-cities-8#zambezi,
+Gustave Eiffel,Gustave Eiffel was a French engineer whose company built the Eiffel Tower.,https://en.wikipedia.org/wiki/Gustave_Eiffel,2,people-and-peoples-1#gustave-eiffel,
+Antoni Gaudí,Antoni Gaudí was a Spanish architect who designed the Sagrada Família.,https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD,34,people-and-peoples-1#antoni-gaudi,
+Ludwig II,Ludwig II was a king of Bavaria who built Neuschwanstein Castle as a dream home.,https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria,41,people-and-peoples-1#ludwig-ii,
+Athena,Athena was the ancient Greek goddess of wisdom.,https://en.wikipedia.org/wiki/Athena,20,people-and-peoples-1#athena,
+Khufu,Khufu was a pharaoh of ancient Egypt who built the Great Pyramid as his tomb.,https://en.wikipedia.org/wiki/Khufu,179,people-and-peoples-1#khufu,
+Ramesses II,Ramesses II was a famous pharaoh of ancient Egypt who ruled for 66 years.,https://en.wikipedia.org/wiki/Ramesses_II,179,people-and-peoples-1#ramesses-ii,
+Titus,Titus was a Roman emperor who opened the Colosseum in AD 80.,https://en.wikipedia.org/wiki/Titus,13,people-and-peoples-2#titus,
+Neil Armstrong,Neil Armstrong was the American astronaut who became the first person to walk on the Moon.,https://en.wikipedia.org/wiki/Neil_Armstrong,481,people-and-peoples-2#neil-armstrong,
+Edwin Hubble,Edwin Hubble was an American astronomer who showed that other galaxies exist.,https://en.wikipedia.org/wiki/Edwin_Hubble,577,people-and-peoples-2#edwin-hubble,
+Galileo,Galileo was an Italian scientist who studied the sky with early telescopes.,https://en.wikipedia.org/wiki/Galileo,27,people-and-peoples-2#galileo,
+Shakespeare,"William Shakespeare was an English playwright, born in 1564.",https://en.wikipedia.org/wiki/William_Shakespeare,520,people-and-peoples-2#shakespeare,
+Inca,The Inca built a large empire in the Andes mountains of South America.,https://en.wikipedia.org/wiki/Inca_Empire,86,people-and-peoples-2#inca,
+Nabataeans,The Nabataeans were an ancient Arab people who carved the city of Petra from rock.,https://en.wikipedia.org/wiki/Nabataeans,197,people-and-peoples-3#nabataeans,
+Anangu,The Anangu are the Aboriginal people who have looked after Uluru for tens of thousands of years.,https://en.wikipedia.org/wiki/Anangu,173,people-and-peoples-3#anangu,
+gladiator,A gladiator was a fighter who battled in front of crowds in ancient Rome.,https://en.wikipedia.org/wiki/Gladiator,13,people-and-peoples-3#gladiator,
+dynasty,A dynasty is a line of rulers from the same family.,https://en.wikipedia.org/wiki/Dynasty,120,people-and-peoples-3#dynasty,
+Ming dynasty,The Ming dynasty ruled China from 1368 to 1644 and rebuilt the Great Wall.,https://en.wikipedia.org/wiki/Ming_dynasty,120,people-and-peoples-3#ming-dynasty,
+Acropolis,The Acropolis is a rocky hill above Athens with ancient buildings on top.,https://en.wikipedia.org/wiki/Acropolis,20,people-and-peoples-4#acropolis,
+Treasury,"The Treasury is the most famous building in Petra, carved into a rose-red cliff.",https://en.wikipedia.org/wiki/Al-Khazneh,197,people-and-peoples-4#treasury,
+El Castillo,"El Castillo is the big step pyramid at Chichen Itza, also called the Temple of Kukulcan.","https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",92,people-and-peoples-4#el-castillo,
+tomb,A tomb is a grave or a building where a dead person is laid to rest.,https://en.wikipedia.org/wiki/tomb,120,people-and-peoples-4#tomb,
+moat,A moat is a wide ditch filled with water around a castle or temple.,https://en.wikipedia.org/wiki/moat,146,people-and-peoples-4#moat,
+chariot,A chariot is a light two-wheeled cart pulled by horses.,https://en.wikipedia.org/wiki/chariot,49,people-and-peoples-4#chariot,
+awning,An awning is a cover that gives shade.,https://en.wikipedia.org/wiki/awning,13,people-and-peoples-5#awning,
+bell tower,A bell tower is a tall tower that holds church bells.,https://en.wikipedia.org/wiki/bell_tower,27,people-and-peoples-5#bell-tower,
+equinox,An equinox is one of two days a year when day and night are almost the same length.,https://en.wikipedia.org/wiki/Equinox,92,people-and-peoples-5#equinox,
+marble,"Marble is a smooth stone, often white, used for tombs and statues.",https://en.wikipedia.org/wiki/marble,20,materials-and-building-words#marble,
+copper,Copper is a reddish metal.,https://en.wikipedia.org/wiki/copper,61,materials-and-building-words#copper,
+iron,Iron is a strong metal used to build bridges and towers.,https://en.wikipedia.org/wiki/iron,2,materials-and-building-words#iron,
+limestone,Limestone is a pale stone made from the shells of tiny sea animals.,https://en.wikipedia.org/wiki/limestone,185,materials-and-building-words#limestone,
+sandstone,Sandstone is a stone made of pressed grains of sand.,https://en.wikipedia.org/wiki/sandstone,139,materials-and-building-words#sandstone,
+granite,"Granite is a very hard grey stone, found deep in the Earth.",https://en.wikipedia.org/wiki/granite,73,materials-and-building-words#granite,
+fry,Fry are newly hatched baby fish.,https://en.wikipedia.org/wiki/fry,386,animal-and-nature-words-1#fry,
+bluestones,"Bluestones are the smaller, blue-grey stones of Stonehenge, carried from Wales.",https://en.wikipedia.org/wiki/bluestones,55,animal-and-nature-words-1#bluestones,
+Gospels,The Gospels are the four books in the Bible about the life of Jesus.,https://en.wikipedia.org/wiki/Gospels,34,animal-and-nature-words-1#gospels,
+pride,A pride is a family group of lions.,https://en.wikipedia.org/wiki/Pride_(lions),238,animal-and-nature-words-1#pride,
+colony,"A colony is a big group of animals living together, such as penguins.",https://en.wikipedia.org/wiki/Colony_(biology),312,animal-and-nature-words-1#colony,
+silverback,"A silverback is an adult male gorilla with silver hair on his back, who leads the family.",https://en.wikipedia.org/wiki/Silverback,281,animal-and-nature-words-1#silverback,
+acacia,An acacia is a thorny tree of the African savanna.,https://en.wikipedia.org/wiki/Acacia,269,animal-and-nature-words-2#acacia,
+krill,Krill are tiny shrimp-like animals that blue whales eat by the ton.,https://en.wikipedia.org/wiki/Krill,349,animal-and-nature-words-2#krill,
+plankton,Plankton are tiny living things that drift in the sea.,https://en.wikipedia.org/wiki/Plankton,399,animal-and-nature-words-2#plankton,
+anemone,A sea anemone is an animal that looks like a flower and has stinging tentacles.,https://en.wikipedia.org/wiki/Sea_anemone,393,animal-and-nature-words-2#anemone,
+blowhole,A blowhole is the nose on top of a dolphin's or whale's head.,https://en.wikipedia.org/wiki/Blowhole_(cetacean),356,animal-and-nature-words-2#blowhole,
+nectar,Nectar is the sweet liquid inside flowers.,https://en.wikipedia.org/wiki/Nectar,305,animal-and-nature-words-2#nectar,
+milkweed,Milkweed is a plant.,https://en.wikipedia.org/wiki/Asclepias,449,animal-and-nature-words-3#milkweed,
+chrysalis,A chrysalis is the case in which a caterpillar turns into a butterfly.,https://en.wikipedia.org/wiki/Chrysalis,449,animal-and-nature-words-3#chrysalis,
+hive,A hive is the nest where a colony of honeybees lives.,https://en.wikipedia.org/wiki/Beehive,457,animal-and-nature-words-3#hive,
+gills,Gills are body parts that let animals such as fish and axolotls breathe underwater.,https://en.wikipedia.org/wiki/Gill,361,animal-and-nature-words-3#gills,
+peahen,A peahen is a female peacock.,https://en.wikipedia.org/wiki/Peafowl,325,animal-and-nature-words-3#peahen,
+bloom,A bloom is a huge group of jellyfish gathered together.,https://en.wikipedia.org/wiki/Jellyfish_bloom,374,animal-and-nature-words-3#bloom,
+territory,A territory is the area an animal claims as its own and defends.,https://en.wikipedia.org/wiki/Territory_(animal),173,animal-and-nature-words-4#territory,
+ice giant,"An ice giant is a big planet made mostly of icy gases and liquids, such as Uranus and Neptune.",https://en.wikipedia.org/wiki/ice_giant,520,space-words-1#ice-giant,
+solar wind,The solar wind is a stream of tiny particles that flows out from the Sun.,https://en.wikipedia.org/wiki/solar_wind,549,space-words-1#solar-wind,
+spiral arm,A spiral arm is a curved band of stars that winds out from a galaxy's center.,https://en.wikipedia.org/wiki/spiral_arm,555,space-words-1#spiral-arm,
+Kuiper Belt,The Kuiper Belt is a ring of icy bodies beyond Neptune.,https://en.wikipedia.org/wiki/Kuiper_Belt,533,space-words-1#kuiper-belt,
+methane,Methane is a gas that gives Uranus and Neptune their blue color.,https://en.wikipedia.org/wiki/methane,520,space-words-1#methane,
+Titan,"Titan is the biggest moon of Saturn, with thick orange clouds.",https://en.wikipedia.org/wiki/Titan_(moon),515,space-words-1#titan,
+Ceres,Ceres is the biggest object in the asteroid belt.,https://en.wikipedia.org/wiki/Ceres_(dwarf_planet),540,space-words-2#ceres,
+Charon,Charon is the biggest moon of Pluto.,https://en.wikipedia.org/wiki/Charon_(moon),533,space-words-2#charon,
+Olympus Mons,"Olympus Mons is a giant volcano on Mars, the tallest in the solar system.",https://en.wikipedia.org/wiki/Olympus_Mons,500,space-words-2#olympus-mons,
+Great Red Spot,The Great Red Spot is a huge storm on Jupiter that has lasted for centuries.,https://en.wikipedia.org/wiki/Great_Red_Spot,508,space-words-2#great-red-spot,
+Curiosity,Curiosity is a car-sized rover that landed on Mars in 2012.,https://en.wikipedia.org/wiki/Curiosity_(rover),613,space-words-2#curiosity,
+Ingenuity,Ingenuity was a small helicopter that flew on Mars.,https://en.wikipedia.org/wiki/Ingenuity_(helicopter),613,space-words-2#ingenuity,
+Apollo,Apollo was the American program that sent astronauts to the Moon.,https://en.wikipedia.org/wiki/Apollo_program,481,space-words-3#apollo,
+hydrogen,Hydrogen is the lightest gas in the universe.,https://en.wikipedia.org/wiki/hydrogen,467,space-words-3#hydrogen,
+infrared,Infrared is light that our eyes cannot see.,https://en.wikipedia.org/wiki/Infrared,619,space-words-3#infrared,
+interstellar,Interstellar means between the stars.,https://en.wikipedia.org/wiki/Interstellar_medium,571,space-words-3#interstellar,
+atmosphere,An atmosphere is the layer of gases around a planet.,https://en.wikipedia.org/wiki/atmosphere,487,space-words-3#atmosphere,
+crater,A crater is a bowl-shaped hole made when something hits a planet or moon.,https://en.wikipedia.org/wiki/crater,487,space-words-3#crater,
+Soviet Union,The Soviet Union was a huge country that included Russia.,https://en.wikipedia.org/wiki/Soviet_Union,562,space-words-4#soviet-union,
+space race,The space race was the contest between the United States and the Soviet Union to reach space first.,https://en.wikipedia.org/wiki/Space_Race,562,space-words-4#space-race,
+solar system,The solar system is the Sun and everything that circles it.,https://en.wikipedia.org/wiki/solar_system,467,space-words-4#solar-system,
+AD,"AD stands for Anno Domini, Latin for in the year of the Lord.",https://en.wikipedia.org/wiki/AD,13,dates-and-organisations#ad,
+BC,BC stands for before Christ.,https://en.wikipedia.org/wiki/BC,55,dates-and-organisations#bc,
+UNESCO,"UNESCO is the United Nations organization for education, science and culture.",https://en.wikipedia.org/wiki/UNESCO,20,dates-and-organisations#unesco,
+CN,"CN stands for Canadian National, the railway company that built the CN Tower.",https://en.wikipedia.org/wiki/CN,27,dates-and-organisations#cn,
+NASA,NASA is the United States space agency.,https://en.wikipedia.org/wiki/NASA,592,dates-and-organisations#nasa,
+Aphrodite,Aphrodite was the ancient Greek goddess of love and beauty.,https://en.wikipedia.org/wiki/Aphrodite,20,more-answer-names-1#aphrodite,
+Hera,Hera was the ancient Greek queen of the gods and goddess of marriage.,https://en.wikipedia.org/wiki/Hera,20,more-answer-names-1#hera,
+Leaning Tower,"The Leaning Tower is the bell tower in Pisa, Italy, that leans to one side.",https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa,27,more-answer-names-1#leaning-tower,
+Gaudí,Antoni Gaudí was a Spanish architect who designed the Sagrada Família in Barcelona.,https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD,34,more-answer-names-1#gaudi,
+Picasso,"Pablo Picasso was a Spanish painter, one of the most famous artists of the 1900s.",https://en.wikipedia.org/wiki/Pablo_Picasso,34,more-answer-names-1#picasso,
+Dalí,"Salvador Dalí was a Spanish painter known for strange, dreamlike pictures.",https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD,34,more-answer-names-1#dali,
+Ludwig,"Ludwig II was the king of Bavaria, in Germany, who built Neuschwanstein Castle.",https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria,41,more-answer-names-2#ludwig,
+Rockies,The Rockies are a long mountain range in western North America.,https://en.wikipedia.org/wiki/Rocky_Mountains,41,more-answer-names-2#rockies,
+Brooklyn Bridge,The Brooklyn Bridge is an old suspension bridge across the East River in New York City.,https://en.wikipedia.org/wiki/Brooklyn_Bridge,65,more-answer-names-2#brooklyn-bridge,
+Tower Bridge,Tower Bridge is a bridge over the River Thames in London with two towers and a road that lifts.,https://en.wikipedia.org/wiki/Tower_Bridge,65,more-answer-names-2#tower-bridge,
+Tang,The Tang dynasty ruled China from the year 618 to 907.,https://en.wikipedia.org/wiki/Tang_dynasty,120,more-answer-names-3#tang,
+Ming,The Ming dynasty ruled China from 1368 to 1644 and built much of the Great Wall as it stands today.,https://en.wikipedia.org/wiki/Ming_dynasty,120,more-answer-names-3#ming,
+Song,The Song dynasty ruled China from 960 to 1279.,https://en.wikipedia.org/wiki/Song_dynasty,120,more-answer-names-3#song,
+Shanghai,"Shanghai is the biggest city in China, on the east coast.",https://en.wikipedia.org/wiki/Shanghai,126,more-answer-names-3#shanghai,
+Hong Kong,Hong Kong is a big port city on the south coast of China.,https://en.wikipedia.org/wiki/Hong_Kong,126,more-answer-names-3#hong-kong,
+Lamas,Lamas are Tibetan Buddhist teachers.,https://en.wikipedia.org/wiki/Dalai_Lama,133,more-answer-names-3#lamas,
+Delhi,Delhi is a huge city in India.,https://en.wikipedia.org/wiki/Delhi,133,more-answer-names-4#delhi,
+Christian,"Christian means belonging to Christianity, the religion based on the teachings of Jesus.",https://en.wikipedia.org/wiki/Christianity,146,more-answer-names-4#christian,
+Shinto,"Shinto is the old religion of Japan, with shrines for nature spirits.",https://en.wikipedia.org/wiki/Shinto,146,more-answer-names-4#shinto,
+Hindu,"Hindu means belonging to Hinduism, the main religion of India.",https://en.wikipedia.org/wiki/Hinduism,146,more-answer-names-4#hindu,
+Victoria,Queen Victoria ruled Britain from 1837 to 1901.,https://en.wikipedia.org/wiki/Victoria_(queen),99,more-answer-names-4#victoria,
+Maori,The Maori are the first people of New Zealand.,https://en.wikipedia.org/wiki/M%C4%81ori_people,173,more-answer-names-4#maori,
+Inuit,"The Inuit are the native peoples of the Arctic regions of Canada, Alaska and Greenland.",https://en.wikipedia.org/wiki/Inuit,173,more-answer-names-5#inuit,
+Tutankhamun,Tutankhamun was a young pharaoh of ancient Egypt.,https://en.wikipedia.org/wiki/Tutankhamun,179,more-answer-names-5#tutankhamun,
+Ramesses,Ramesses II was one of the greatest pharaohs of ancient Egypt.,https://en.wikipedia.org/wiki/Ramesses_II,179,more-answer-names-5#ramesses,
+Cleopatra,Cleopatra was the last queen of ancient Egypt.,https://en.wikipedia.org/wiki/Cleopatra,191,more-answer-names-5#cleopatra,
+Romans,"The Romans were the people of ancient Rome, who built a huge empire around the Mediterranean.",https://en.wikipedia.org/wiki/Ancient_Rome,197,more-answer-names-5#romans,
+Vikings,"The Vikings were seafaring people from Scandinavia who raided and traded across Europe about 1,000 years ago.",https://en.wikipedia.org/wiki/Vikings,197,more-answer-names-5#vikings,
+Ankara,Ankara is the capital of Turkey.,https://en.wikipedia.org/wiki/Ankara,204,more-answer-names-6#ankara,
+Cairo,"Cairo is the capital of Egypt, near the Nile and the pyramids.",https://en.wikipedia.org/wiki/Cairo,179,more-answer-names-6#cairo,
+Riyadh,Riyadh is the capital of Saudi Arabia.,https://en.wikipedia.org/wiki/Riyadh,211,more-answer-names-6#riyadh,
+Zimbabwe,Zimbabwe is a country in southern Africa.,https://en.wikipedia.org/wiki/Zimbabwe,225,more-answer-names-6#zimbabwe,
+Kenya,"Kenya is a country in East Africa, famous for its savanna and wildlife.",https://en.wikipedia.org/wiki/Kenya,225,more-answer-names-6#kenya,
+Alaska,"Alaska is the biggest state of the United States, in the far northwest of North America.",https://en.wikipedia.org/wiki/Alaska,173,more-answer-names-6#alaska,
+Antarctic,The Antarctic is the cold region around the South Pole.,https://en.wikipedia.org/wiki/Antarctic,287,more-answer-names-7#antarctic,
+Himalayas,"The Himalayas are the highest mountain range on Earth, in Asia.",https://en.wikipedia.org/wiki/Himalayas,287,more-answer-names-7#himalayas,
+Lima,Lima is the capital of Peru.,https://en.wikipedia.org/wiki/Lima,435,more-answer-names-7#lima,
+Madrid,Madrid is the capital of Spain.,https://en.wikipedia.org/wiki/Madrid,435,more-answer-names-7#madrid,
+Homer,Homer was an ancient Greek poet who told the stories of the Trojan War.,https://en.wikipedia.org/wiki/Homer,520,more-answer-names-7#homer,
+Disney,Walt Disney was an American filmmaker who created Mickey Mouse and Disneyland.,https://en.wikipedia.org/wiki/Walt_Disney,520,more-answer-names-7#disney,
+Isaac Newton,Isaac Newton was an English scientist who explained gravity.,https://en.wikipedia.org/wiki/Isaac_Newton,577,more-answer-names-8#isaac-newton,
+Carl Sagan,Carl Sagan was an American astronomer who made space science popular on television.,https://en.wikipedia.org/wiki/Carl_Sagan,577,more-answer-names-8#carl-sagan,
+Buzz Aldrin,Buzz Aldrin was an Apollo 11 astronaut and the second person to walk on the Moon.,https://en.wikipedia.org/wiki/Buzz_Aldrin,481,more-answer-names-8#buzz-aldrin,
+Yuri Gagarin,"Yuri Gagarin was a Soviet cosmonaut and the first person in space, in 1961.",https://en.wikipedia.org/wiki/Yuri_Gagarin,598,more-answer-names-8#yuri-gagarin,
+X-ray,An X-ray is a kind of invisible light that can see through soft things.,https://en.wikipedia.org/wiki/X-ray,619,more-answer-names-8#x-ray,
+Jaguar,"The jaguar is a big spotted cat of the Americas, stockier than a leopard.",https://en.wikipedia.org/wiki/Jaguar,250,more-answer-names-8#jaguar,
+Puma,"The puma, also called cougar, is a big tan cat that lives in North and South America.",https://en.wikipedia.org/wiki/Cougar,256,more-answer-names-9#puma,
+Chimpanzee,The chimpanzee is an ape from Africa and one of our closest animal relatives.,https://en.wikipedia.org/wiki/Chimpanzee,281,more-answer-names-9#chimpanzee,
+Bonobo,"The bonobo is a slim ape from the forests of central Africa, close cousin of the chimpanzee.",https://en.wikipedia.org/wiki/Bonobo,281,more-answer-names-9#bonobo,
+Orangutan,The orangutan is a red-haired ape that lives in the trees of Borneo and Sumatra.,https://en.wikipedia.org/wiki/Orangutan,281,more-answer-names-9#orangutan,
+Hammerhead Shark,"A hammerhead shark has a wide, flat head shaped like a hammer.",https://en.wikipedia.org/wiki/Hammerhead_shark,361,more-answer-names-9#hammerhead-shark,
+Tortoise,"A tortoise is a turtle that lives on land and has a high, domed shell.",https://en.wikipedia.org/wiki/Tortoise,379,more-answer-names-9#tortoise,
+Seal,A seal is a sea mammal with flippers and a thick layer of fat that eats fish.,https://en.wikipedia.org/wiki/Pinniped,294,more-answer-names-10#seal,
+Sea Lion,A sea lion is a noisy sea mammal with small ear flaps.,https://en.wikipedia.org/wiki/Sea_lion,386,more-answer-names-10#sea-lion,
+Shrimp,A shrimp is a small sea animal with a thin shell and many legs.,https://en.wikipedia.org/wiki/Shrimp,331,more-answer-names-10#shrimp,
+Iguana,An iguana is a large lizard of warm places in the Americas that mostly eats plants.,https://en.wikipedia.org/wiki/Iguana,414,more-answer-names-10#iguana,
+Gecko,A gecko is a small lizard that can climb walls and glass.,https://en.wikipedia.org/wiki/Gecko,414,more-answer-names-10#gecko,
+Alligator,"An alligator is a large reptile like a crocodile but with a wider, rounder snout.",https://en.wikipedia.org/wiki/Alligator,414,more-answer-names-10#alligator,
+Python,A python is a big snake that squeezes its prey instead of using venom.,https://en.wikipedia.org/wiki/Pythonidae,420,more-answer-names-11#python,
+Rattlesnake,A rattlesnake is a venomous snake with a rattle at the end of its tail.,https://en.wikipedia.org/wiki/Rattlesnake,420,more-answer-names-11#rattlesnake,
+Anaconda,The anaconda is a huge water snake of South America.,https://en.wikipedia.org/wiki/Anaconda,420,more-answer-names-11#anaconda,
+Treefrog,A treefrog is a small frog with sticky toe pads that lives in trees.,https://en.wikipedia.org/wiki/Hylidae,427,more-answer-names-11#treefrog,
+Bullfrog,The bullfrog is a big frog with a deep call that lives near ponds.,https://en.wikipedia.org/wiki/American_bullfrog,427,more-answer-names-11#bullfrog,
+Toad,"A toad is a frog-like animal with dry, bumpy skin that spends more time on land.",https://en.wikipedia.org/wiki/Toad,427,more-answer-names-11#toad,
+Newt,A newt is a small salamander that spends part of its life in water.,https://en.wikipedia.org/wiki/Newt,435,more-answer-names-12#newt,
+Mudpuppy,A mudpuppy is a salamander that lives in water all its life.,https://en.wikipedia.org/wiki/Mudpuppy,435,more-answer-names-12#mudpuppy,
+Tadpole,A tadpole is a young frog that lives in water and has a tail.,https://en.wikipedia.org/wiki/Tadpole,435,more-answer-names-12#tadpole,
+Snapping Turtle,A snapping turtle is a big freshwater turtle with a strong bite.,https://en.wikipedia.org/wiki/Snapping_turtle,442,more-answer-names-12#snapping-turtle,
+Box Turtle,A box turtle is a small land turtle that can close its shell like a box.,https://en.wikipedia.org/wiki/Box_turtle,442,more-answer-names-12#box-turtle,
+Swallowtail,A swallowtail is a large butterfly whose back wings have long tails.,https://en.wikipedia.org/wiki/Papilionidae,449,more-answer-names-12#swallowtail,
+Blue Morpho,The blue morpho is a large butterfly of the rainforest with shiny blue wings.,https://en.wikipedia.org/wiki/Blue_morpho,449,more-answer-names-13#blue-morpho,
+Painted Lady,The painted lady is an orange butterfly found on almost every continent.,https://en.wikipedia.org/wiki/Painted_lady,449,more-answer-names-13#painted-lady,
+Falcon 9,Falcon 9 is a rocket built by SpaceX.,https://en.wikipedia.org/wiki/Falcon_9,584,more-answer-names-13#falcon-9,
+landmarks,"A famous building, place or natural feature that people recognize and often travel to see.",https://en.wikipedia.org/wiki/landmark,2,famous-landmarks-and-heritage#landmark,
+pyramids,A huge stone building with a square base and sloping sides that meet at a point at the top.,https://en.wikipedia.org/wiki/pyramid,79,bridges-pyramids-and-natural-wonders#pyramid,
+waterfalls,A place where a river drops over a cliff or steep rock edge.,https://en.wikipedia.org/wiki/waterfall,99,bridges-pyramids-and-natural-wonders#waterfall,
+temples,A building where people worship or hold religious ceremonies.,https://en.wikipedia.org/wiki/temple,139,palaces-temples-and-tall-structures#temple,
+skyscrapers,A very tall building with many floors.,https://en.wikipedia.org/wiki/skyscraper,159,palaces-temples-and-tall-structures#skyscraper,
+mammals,A warm-blooded animal that has hair or fur and feeds its babies with milk.,https://en.wikipedia.org/wiki/mammal,238,mammals-diets-and-homes#mammal,
+predators,An animal that hunts other animals for food.,https://en.wikipedia.org/wiki/predator,238,mammals-diets-and-homes#predator,
+flightless birds,A bird that has wings but cannot fly.,https://en.wikipedia.org/wiki/flightless_bird,312,birds-and-their-world#flightless-bird,
+rainforests,"A warm, very wet forest with tall trees and many kinds of animals and plants.",https://en.wikipedia.org/wiki/rainforest,331,birds-and-their-world#rainforest,
+marine mammals,"A mammal that lives in the sea, such as a whale or a dolphin.",https://en.wikipedia.org/wiki/marine_mammal,349,life-in-the-ocean#marine-mammal,
+coral reefs,"An underwater ridge built by tiny sea animals called corals, home to many fish.",https://en.wikipedia.org/wiki/coral_reef,386,life-in-the-ocean#coral-reef,
+reptiles,"An animal with dry, scaly skin that lays eggs, such as a snake, crocodile or lizard.",https://en.wikipedia.org/wiki/reptile,406,reptiles-amphibians-and-insects#reptile,
+stars,"A huge ball of hot, glowing gas that gives off its own light, like our Sun.",https://en.wikipedia.org/wiki/star,467,stars-planets-and-moons#star,
+asteroids,"A rocky object, much smaller than a planet, that circles the Sun.",https://en.wikipedia.org/wiki/asteroid,540,asteroids-comets-and-galaxies#asteroid,
+comets,A ball of ice and dust that grows a glowing tail when it gets close to the Sun.,https://en.wikipedia.org/wiki/comet,540,asteroids-comets-and-galaxies#comet,
+galaxies,"A giant group of billions of stars, gas and dust held together by gravity.",https://en.wikipedia.org/wiki/galaxy,540,asteroids-comets-and-galaxies#galaxy,
+telescopes,An instrument that makes faraway things look closer and clearer.,https://en.wikipedia.org/wiki/telescope,562,exploring-space#telescope,
+Mars Rovers,"A Mars rover is a robot vehicle that drives across Mars, taking pictures and studying rocks.",https://en.wikipedia.org/wiki/Mars_rover,613,space-station-mars-rover-james-webb#mars-rover,photos/mars-rover-1.jpg
+dynasties,A dynasty is a line of rulers from the same family.,https://en.wikipedia.org/wiki/Dynasty,120,people-and-peoples-3#dynasty,
+prides,A pride is a family group of lions.,https://en.wikipedia.org/wiki/Pride_(lions),238,animal-and-nature-words-1#pride,
+colonies,"A colony is a big group of animals living together, such as penguins.",https://en.wikipedia.org/wiki/Colony_(biology),312,animal-and-nature-words-1#colony,
+anemones,A sea anemone is an animal that looks like a flower and has stinging tentacles.,https://en.wikipedia.org/wiki/Sea_anemone,393,animal-and-nature-words-2#anemone,
+peahens,A peahen is a female peacock.,https://en.wikipedia.org/wiki/Peafowl,325,animal-and-nature-words-3#peahen,
+craters,A crater is a bowl-shaped hole made when something hits a planet or moon.,https://en.wikipedia.org/wiki/crater,487,space-words-3#crater,
+Tortoises,"A tortoise is a turtle that lives on land and has a high, domed shell.",https://en.wikipedia.org/wiki/Tortoise,379,more-answer-names-9#tortoise,
+Seals,A seal is a sea mammal with flippers and a thick layer of fat that eats fish.,https://en.wikipedia.org/wiki/Pinniped,287,more-answer-names-10#seal,
+Michigan,"Michigan is a state in the north of the United States, surrounded by the Great Lakes.",https://en.wikipedia.org/wiki/Michigan,100,,
+Vermont,"Vermont is a small, hilly state in the northeast of the United States.",https://en.wikipedia.org/wiki/Vermont,100,,
+Oriental Pearl Tower,"The Oriental Pearl Tower is a television tower with large spheres in Shanghai, China.",https://en.wikipedia.org/wiki/Oriental_Pearl_Tower,113,,
+Kyushu,Kyushu is the southwestern of Japan's main islands.,https://en.wikipedia.org/wiki/Kyushu,154,,
+Honshu,"Honshu is the largest island of Japan, home to Tokyo and Mount Fuji.",https://en.wikipedia.org/wiki/Honshu,154,,
+Hokkaido,"Hokkaido is the northern of Japan's main islands, known for snowy winters.",https://en.wikipedia.org/wiki/Hokkaido,154,,
+Lotus Temple,"The Lotus Temple is a house of worship in Delhi, India, shaped like a lotus flower.",https://en.wikipedia.org/wiki/Lotus_Temple,167,,
+Egyptians,The ancient Egyptians lived along the Nile and built the pyramids.,https://en.wikipedia.org/wiki/Ancient_Egypt,199,,
+Hornbill,A hornbill is a bird of Africa and Asia with a large curved bill.,https://en.wikipedia.org/wiki/Hornbill,342,,
+Puffin,A puffin is a small northern seabird with a brightly colored beak.,https://en.wikipedia.org/wiki/Puffin,342,,
+Europa,Europa is an icy moon of Jupiter that may hide an ocean.,https://en.wikipedia.org/wiki/Europa_(moon),509,,
+Ganymede,Ganymede is Jupiter's largest moon and the biggest moon in the solar system.,https://en.wikipedia.org/wiki/Ganymede_(moon),509,,
+Meteor Shower,A meteor shower is many shooting stars seen as Earth crosses a trail of comet dust.,https://en.wikipedia.org/wiki/Meteor_shower,540,,
