@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "general-knowledge.yaaddi",
   "yaaddiFile": "general-knowledge.yaaddi",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "minAppVersion": "1.2.0",
   "tags": [
     "general-knowledge",
@@ -25,6 +25,11 @@
       "version": "0.1.1",
       "date": "2026-12-25",
       "notes": "Updated card content, photo, and attributions."
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-12-26",
+      "notes": "Shortened city choices, fixed two misplaced landmark cards, replaced weak options, and added Learn more article entries."
     }
   ]
 }

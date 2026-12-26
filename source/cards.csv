@@ -29,7 +29,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 28,1,multiple_choice,exercise,27,Where is the Leaning Tower?,"Athens, Greece|Paris, France|Pisa, Italy|London, England",2,photos/leaning-tower-of-pisa-11.jpg,,"It stands in the city of Pisa, in Italy."
 29,1,true_false,exercise,27,The tower leans because of soft wind.,,false,photos/leaning-tower-of-pisa-2.jpg,,"False. Its base sank into soft soil while it was being built, so it tilted."
 30,1,true_false,exercise,27,Work on the Leaning Tower began in 1173.,,true,photos/leaning-tower-of-pisa-2.jpg,,True. Building started in 1173 and took about 200 years because of wars and the tilt.
-31,1,select_blank,exercise,27,Galileo studied the sky with a ___.,compass|telescope|microscope,1,photos/leaning-tower-of-pisa-10.jpg,,Galileo used a telescope to study the Moon and planets. The story says he also tested falling objects at Pisa.
+31,1,select_blank,exercise,27,Galileo reportedly dropped ___ from the tower.,objects|books|flags,0,photos/leaning-tower-of-pisa-10.jpg,,A famous story says Galileo dropped two objects of different sizes from the Leaning Tower of Pisa to test gravity.
 32,1,multi_select,exercise,27,Pick all landmarks in Italy.,Colosseum|Pisa Tower|Big Ben|Eiffel Tower,0|1,,,The Colosseum and the Pisa Tower are in Italy.
 33,1,true_false,preview,34,The Sagrada Família is in Barcelona.,,true,photos/sagrada-familia-1.jpg,,True. The Sagrada Família is in Barcelona.
 34,1,multiple_choice,main,,Which landmark is pictured?,Sagrada Família|Neuschwanstein|Hagia Sophia|Taj Mahal,0,photos/sagrada-familia-3.jpg,,"The Sagrada Família is a huge church in Barcelona, designed by Antoni Gaudí and still being built."
@@ -45,7 +45,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 44,1,true_false,exercise,41,Work on Neuschwanstein began in 1569.,,false,photos/neuschwanstein-castle-1.jpg,,"False. Ludwig II started it in 1869, but it was unfinished when he died in 1886."
 45,1,select_blank,exercise,41,Neuschwanstein stands in the ___ mountains.,Andes|Alps|Rockies,1,photos/neuschwanstein-castle-2.jpg,,"It sits on a cliff in the Bavarian Alps, near the Austrian border."
 46,1,multiple_choice,exercise,41,Which of these is a castle?,Brandenburg Gate|Neuschwanstein|Stonehenge,1,photos/neuschwanstein-castle-10.jpg,,A castle is a large old building with thick walls.
-47,1,select_blank,exercise,41,A monument helps us remember ___.,history|weather|shopping,0,,,"A monument remembers a person, event or time in history."
+47,1,select_blank,exercise,41,A monument helps us remember ___.,history|geography|science,0,,,"A monument remembers a person, event or time in history."
 48,1,true_false,preview,49,The Brandenburg Gate is in Berlin.,,true,photos/brandenburg-gate-1.jpg,,True. The Brandenburg Gate is in Berlin.
 49,1,multiple_choice,main,,Name this landmark.,Parthenon|Colosseum|Brandenburg Gate|Petra,2,photos/brandenburg-gate-2.jpg,,"The Brandenburg Gate is a stone gateway in Berlin, topped by a statue of a chariot."
 50,1,multiple_choice,exercise,49,Where is the Brandenburg Gate?,"London, England|Rome, Italy|Berlin, Germany|Paris, France",2,photos/brandenburg-gate-3.jpg,,"It stands in the center of Berlin, Germany."
@@ -60,18 +60,18 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 59,1,select_blank,exercise,55,Stonehenge lines up with the midsummer ___.,sunrise|eclipse|meteor,0,photos/stonehenge-10.jpg,,On the longest day of the year the sunrise lines up with the Heel Stone.
 60,2,true_false,preview,61,The Statue of Liberty is in New York.,,true,photos/statue-of-liberty-1.jpg,,True. The Statue of Liberty is in New York.
 61,2,select_blank,main,,The Statue of Liberty was a gift from ___.,France|Spain|Canada,0,photos/statue-of-liberty-2.jpg,,"The Statue of Liberty is a copper statue on an island in New York Harbor, a gift from France."
-62,2,multiple_choice,exercise,61,Where is the Statue of Liberty?,"New York City, USA|Rio de Janeiro, Brazil|Lima, Peru|Toronto, Canada",0,photos/statue-of-liberty-3.jpg,,"It stands on Liberty Island in New York Harbor, in New York City, United States."
+62,2,multiple_choice,exercise,61,Where is the Statue of Liberty?,New York|Rio|Lima|Toronto,0,photos/statue-of-liberty-3.jpg,,"It stands on Liberty Island in New York Harbor, in New York City, United States."
 63,2,true_false,exercise,61,The statue is made of thin copper.,,true,photos/statue-of-liberty-4.jpg,,True. Its thin copper skin was once shiny brown. Weather turned it green.
 64,2,select_blank,exercise,61,The Statue of Liberty is made of ___.,wood|copper|marble,1,photos/statue-of-liberty-1.jpg,,Its thin skin is copper over an iron frame. France gave the statue to the United States in 1886.
 65,2,multiple_choice,exercise,61,Which bridge is this?,Brooklyn Bridge|Tower Bridge|Golden Gate,2,photos/golden-gate-bridge-3.jpg,,The Golden Gate Bridge is a suspension bridge: it hangs its road from huge cables.
 66,2,true_false,preview,68,The Golden Gate Bridge is in San Francisco.,,true,photos/golden-gate-bridge-1.jpg,,True. The Golden Gate Bridge is in San Francisco.
-68,2,multiple_choice,main,,Where is the Golden Gate?,"San Francisco, United States|New York, United States|Cancun, Mexico|Rio de Janeiro, Brazil",0,photos/golden-gate-bridge-10.jpg,,The Golden Gate Bridge links San Francisco to Marin County in California.
+68,2,multiple_choice,main,,Where is the Golden Gate?,San Francisco|New York|Cancun|Rio,0,photos/golden-gate-bridge-10.jpg,,The Golden Gate Bridge links San Francisco to Marin County in California.
 69,2,select_blank,exercise,68,The Golden Gate Bridge opened in ___.,1837|1937|1957,1,photos/golden-gate-bridge-4.jpg,,It opened in 1937 and was then the longest suspension bridge in the world.
 70,2,true_false,exercise,68,The Golden Gate is painted International Gold.,,false,photos/golden-gate-bridge-1.jpg,,"False. It is painted International Orange, which stands out in the fog."
 71,2,select_blank,exercise,68,The Golden Gate Bridge is often hidden by ___.,snow|sand|fog,2,photos/golden-gate-bridge-2.jpg,,San Francisco's famous fog often wraps the bridge. It opened in 1937.
 72,2,true_false,preview,73,Mount Rushmore is in South Dakota.,,true,photos/mount-rushmore-1.jpg,,True. Mount Rushmore is in South Dakota.
 73,2,multiple_choice,main,,What is this landmark?,Lady Liberty|Christ Redeemer|Mount Rushmore|Great Sphinx,2,photos/mount-rushmore-3.jpg,,Mount Rushmore is a mountain carved with the faces of four United States presidents. It is in South Dakota.
-74,2,multiple_choice,exercise,73,Where is Mount Rushmore?,"Toronto, Canada|Keystone, United States|Rio de Janeiro, Brazil|Lima, Peru",1,photos/mount-rushmore-4.jpg,,"It is in the Black Hills of South Dakota, near the town of Keystone."
+74,2,multiple_choice,exercise,73,Where is Mount Rushmore?,Toronto|Keystone|Rio|Lima,1,photos/mount-rushmore-4.jpg,,"It is in the Black Hills of South Dakota, near the town of Keystone."
 75,2,true_false,exercise,73,Mount Rushmore shows six presidents.,,false,photos/mount-rushmore-1.jpg,,"False. Washington, Jefferson, Theodore Roosevelt and Lincoln are carved into the granite."
 76,2,true_false,exercise,73,Carving of Mount Rushmore ended in 1941.,,true,photos/mount-rushmore-1.jpg,,"True. Carving took 14 years, from 1927 to 1941, with about 400 workers."
 77,2,true_false,exercise,73,Mount Rushmore is carved into granite.,,true,photos/mount-rushmore-3.jpg,,"True. Workers carved the faces into hard granite, mostly using dynamite."
@@ -81,16 +81,16 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 81,2,select_blank,exercise,79,Christ the Redeemer is covered in soapstone ___.,tiles|paint|moss,0,photos/christ-the-redeemer-1.jpg,,Thousands of small soapstone tiles cover its concrete frame. It stands about 700 meters above Rio.
 82,2,true_false,exercise,79,Christ the Redeemer opened in 1931.,,true,photos/christ-the-redeemer-1.jpg,,True. It took nine years to build and opened in 1931. It is about 30 meters tall.
 83,2,select_blank,exercise,79,Christ the Redeemer is about ___ meters tall.,3|30|300,1,photos/christ-the-redeemer-2.jpg,,"It is 30 meters tall, and it stands on an eight-metre base."
-84,2,multiple_choice,exercise,79,Chichen Itza was built by the ___.,Maya|Aztec|Inca,0,photos/chichen-itza-1.jpg,,The Maya built Chichen Itza in Mexico more than a thousand years ago. A pyramid has a square base and sloping sides.
+84,2,multiple_choice,exercise,92,Chichen Itza was built by the ___.,Maya|Aztec|Inca,0,photos/chichen-itza-1.jpg,,The Maya built Chichen Itza in Mexico more than a thousand years ago. A pyramid has a square base and sloping sides.
 85,2,true_false,preview,86,Machu Picchu is in Peru.,,true,photos/machu-picchu-1.jpg,,True. Machu Picchu is in Peru.
 86,2,multiple_choice,main,,Can you name this landmark?,Chichen Itza|Machu Picchu|Angkor Wat|Petra,1,photos/machu-picchu-2.jpg,,"Machu Picchu is an Inca city of stone terraces and houses, high in the Andes mountains. It is in Peru."
-87,2,multiple_choice,exercise,86,Where is Machu Picchu?,"Rio de Janeiro, Brazil|Cancun, Mexico|Miami, United States|Cusco, Peru",3,photos/machu-picchu-3.jpg,,"It sits on a mountain ridge in the Andes, not far from the city of Cusco, Peru."
+87,2,multiple_choice,exercise,86,Where is Machu Picchu?,Rio|Cancun|Miami|Cusco,3,photos/machu-picchu-3.jpg,,"It sits on a mountain ridge in the Andes, not far from the city of Cusco, Peru."
 88,2,select_blank,exercise,86,Machu Picchu was built by the ___.,Maya|Aztec|Inca,2,photos/machu-picchu-5.jpg,,"The Inca built it in the 1400s, probably as a royal estate."
 89,2,true_false,exercise,86,Machu Picchu became widely known in 1991.,,false,photos/machu-picchu-1.jpg,,False. Explorer Hiram Bingham brought it to world attention in 1911.
 90,2,true_false,exercise,86,Machu Picchu sits high in the Rockies.,,false,photos/machu-picchu-2.jpg,,"False. It stands on a ridge about 2,400 meters up in the Andes mountains."
 91,2,true_false,preview,92,Chichen Itza is in Mexico.,,true,photos/chichen-itza-1.jpg,,True. Chichen Itza is in Mexico.
 92,2,multiple_choice,main,,Which landmark is pictured?,Machu Picchu|Angkor Wat|Great Pyramid|Chichen Itza,3,photos/chichen-itza-2.jpg,,"Chichen Itza was a great Maya city. Its stepped pyramid, El Castillo, is its best-known building. It is in Mexico."
-93,2,multiple_choice,exercise,92,Where is Chichen Itza?,"Lima, Peru|Rio de Janeiro, Brazil|Miami, United States|Valladolid, Mexico",3,photos/chichen-itza-10.jpg,,"It stands on the Yucatán Peninsula, near the town of Valladolid, Mexico."
+93,2,multiple_choice,exercise,92,Where is Chichen Itza?,Lima|Rio|Miami|Valladolid,3,photos/chichen-itza-10.jpg,,"It stands on the Yucatán Peninsula, near the town of Valladolid, Mexico."
 94,2,true_false,exercise,92,Chichen Itza was built by the Aztec.,,false,photos/chichen-itza-2.jpg,,"False. The Maya built the city, and it flourished from about AD 600 to 1200."
 95,2,true_false,exercise,92,Each staircase of El Castillo has 91 steps.,,true,photos/chichen-itza-1.jpg,,"True. Four staircases of 91 steps make 364, and the top platform makes 365, one for each day."
 96,2,true_false,exercise,92,Equinox shadows on El Castillo look like a snake.,,true,photos/chichen-itza-2.jpg,,"True. Twice a year, a zigzag shadow slides down the stairs like a snake."
@@ -105,13 +105,13 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 105,2,multiple_choice,exercise,99,The Grand Canyon is in the state of ___.,Arizona|Texas|Utah,0,photos/grand-canyon-3.jpg,,"The Grand Canyon is in Arizona, in the United States. A canyon is a deep valley with steep sides."
 106,2,true_false,preview,107,The Grand Canyon is in Arizona.,,true,photos/grand-canyon-1.jpg,,True. The Grand Canyon is in Arizona.
 107,2,multiple_choice,main,,Name this landmark.,Antelope Canyon|Colca Canyon|Grand Canyon|Zion Canyon,2,photos/grand-canyon-2.jpg,,"The Grand Canyon is a huge, deep valley cut into the rock of Arizona by the Colorado River."
-108,2,multiple_choice,exercise,107,Where is the Grand Canyon?,"Arizona, United States|Alberta, Canada|Sonora, Mexico|Bahia, Brazil",0,photos/grand-canyon-10.jpg,,"It lies in northern Arizona, in the United States."
+108,2,multiple_choice,exercise,107,Where is the Grand Canyon?,Arizona|Alberta|Sonora|Bahia,0,photos/grand-canyon-10.jpg,,"It lies in northern Arizona, in the United States."
 109,2,select_blank,exercise,107,Years it took to carve the Grand Canyon: ___,"10,000|100,000|Millions",2,photos/grand-canyon-5.jpg,,"The Colorado River slowly cut the canyon over millions of years, exposing layers of rock."
 110,2,true_false,exercise,107,The Grand Canyon is about 446 km wide.,,false,photos/grand-canyon-1.jpg,,"False. It is 446 km long, up to 29 km wide and over 1.6 km deep."
 111,2,select_blank,exercise,107,The Grand Canyon is up to ___ deep.,180 m|18 km|1.8 km,2,photos/grand-canyon-2.jpg,,"At its deepest it drops about 1.8 kilometers, more than a mile."
 112,2,true_false,preview,113,The CN Tower is in Toronto.,,true,photos/cn-tower-1.jpg,,True. The CN Tower is in Toronto.
-113,2,multiple_choice,main,,What is this landmark?,Eiffel Tower|CN Tower|Oriental Pearl Tower|Burj Khalifa,1,photos/cn-tower-2.jpg,,"The CN Tower is a very tall concrete tower in Toronto, used for broadcasting and sightseeing."
-114,2,multiple_choice,exercise,113,Where is the CN Tower?,"Rio de Janeiro, Brazil|Lima, Peru|Toronto, Canada|Miami, United States",2,photos/cn-tower-3.jpg,,"It stands in downtown Toronto, Ontario, Canada."
+113,2,multiple_choice,main,,What is this landmark?,Eiffel Tower|CN Tower|Big Ben|Burj Khalifa,1,photos/cn-tower-2.jpg,,"The CN Tower is a very tall concrete tower in Toronto, used for broadcasting and sightseeing."
+114,2,multiple_choice,exercise,113,Where is the CN Tower?,Rio|Lima|Toronto|Miami,2,photos/cn-tower-3.jpg,,"It stands in downtown Toronto, Ontario, Canada."
 115,2,true_false,exercise,113,The CN Tower opened in 1876.,,false,photos/cn-tower-4.jpg,,False. It opened in 1976 and was the world's tallest free-standing structure for over 30 years.
 116,2,true_false,exercise,113,The CN Tower is about 553 meters tall.,,true,photos/cn-tower-1.jpg,,"True. At 553 meters, it is more than 200 meters taller than the Eiffel Tower."
 117,2,select_blank,exercise,113,The CN Tower opened in ___.,1956|1976|1996,1,photos/cn-tower-10.jpg,,The CN Tower opened to the public in Toronto in 1976.
@@ -144,7 +144,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 144,3,multiple_choice,exercise,139,Angkor Wat was built as a Hindu ___.,temple|palace|fort,0,photos/angkor-wat-4.jpg,,Angkor Wat began as a Hindu temple. A temple is a building for worship.
 145,3,true_false,preview,146,Angkor Wat is in Cambodia.,,true,photos/angkor-wat-1.jpg,,True. Angkor Wat is in Cambodia.
 146,3,multiple_choice,main,,Can you name this landmark?,Machu Picchu|Chichen Itza|Petra|Angkor Wat,3,photos/angkor-wat-3.jpg,,"Angkor Wat is a vast stone temple in Cambodia, built in the early 1100s and still used for worship."
-147,3,multiple_choice,exercise,146,Where is Angkor Wat?,"Delhi, India|Kyoto, Japan|Beijing, China|Siem Reap, Cambodia",3,photos/angkor-wat-10.jpg,,It lies near the city of Siem Reap in Cambodia.
+147,3,multiple_choice,exercise,146,Where is Angkor Wat?,Delhi|Kyoto|Beijing|Siem Reap,3,photos/angkor-wat-10.jpg,,It lies near the city of Siem Reap in Cambodia.
 148,3,select_blank,exercise,146,Angkor Wat was first a ___ temple.,Christian|Shinto|Hindu,2,photos/angkor-wat-1.jpg,,King Suryavarman II built it as a Hindu temple. It later became Buddhist.
 149,3,true_false,exercise,146,Angkor Wat is the largest military monument.,,false,photos/angkor-wat-1.jpg,,"False. Its grounds cover about 160 hectares, the largest religious monument in the world."
 150,3,select_blank,exercise,146,Angkor Wat is surrounded by a wide ___.,garden|market|moat,2,photos/angkor-wat-11.jpg,,A huge moat of water surrounds the temple on all four sides.
@@ -157,15 +157,15 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 157,3,match_pairs,exercise,152,Match each one to its fact.,Taj Mahal↔India|Angkor Wat↔Cambodia|Mount Fuji↔Japan,,,,Each one goes with its fact.
 158,3,true_false,preview,159,The Petronas Towers are in Kuala Lumpur.,,true,photos/petronas-towers-1.jpg,,True. The Petronas Towers are in Kuala Lumpur.
 159,3,multiple_choice,main,,Which landmark is this?,Eiffel Tower|CN Tower|Burj Khalifa|Petronas Towers,3,photos/petronas-towers-2.jpg,,"The Petronas Towers are twin skyscrapers in Kuala Lumpur, joined by a sky bridge."
-160,3,multiple_choice,exercise,159,Where are the Petronas Towers?,"Kyoto, Japan|Delhi, India|Beijing, China|Kuala Lumpur, Malaysia",3,photos/petronas-towers-3.jpg,,"They stand in the center of Kuala Lumpur, Malaysia."
+160,3,multiple_choice,exercise,159,Where are the Petronas Towers?,Kyoto|Delhi|Beijing|Kuala Lumpur,3,photos/petronas-towers-3.jpg,,"They stand in the center of Kuala Lumpur, Malaysia."
 161,3,true_false,exercise,159,The Petronas Towers are single skyscrapers.,,false,photos/petronas-towers-4.jpg,,False. Two identical 88-floor towers are joined by a bridge at floors 41 and 42.
 162,3,true_false,exercise,159,The Petronas Towers were the tallest until 2004.,,true,photos/petronas-towers-1.jpg,,"True. Finished in 1998, they held the record until Taipei 101 passed them in 2004."
 163,3,true_false,exercise,159,A glass bridge joins the Petronas Towers high up.,,true,photos/petronas-towers-2.jpg,,True. The two-storey sky bridge lets people walk from one tower to the other.
 164,3,multiple_choice,exercise,159,Floors in each Petronas Tower: ___,58|128|88,2,photos/petronas-towers-10.jpg,,Each tower has 88 floors above ground.
-165,3,multiple_choice,exercise,159,Uluru is sacred to a people called the ___.,Anangu|Maori|Inuit,0,photos/uluru-3.jpg,,"Uluru is sacred to the Anangu, its traditional owners. A monolith is one enormous block of stone."
+165,3,multiple_choice,exercise,173,Uluru is sacred to a people called the ___.,Anangu|Maori|Inuit,0,photos/uluru-3.jpg,,"Uluru is sacred to the Anangu, its traditional owners. A monolith is one enormous block of stone."
 166,3,true_false,preview,167,The Sydney Opera House is in Australia.,,true,photos/sydney-opera-house-1.jpg,,True. The Sydney Opera House is in Australia.
 167,3,multiple_choice,main,,Name this landmark.,Lotus Temple|Taj Mahal|Sagrada Família|Opera House,3,photos/sydney-opera-house-2.jpg,,The Sydney Opera House is a performing arts center with white shell-shaped roofs beside the harbour. It is in Australia.
-168,3,multiple_choice,exercise,167,Where is this opera house?,"Sydney, Australia|Tokyo, Japan|Seoul, South Korea|Beijing, China",0,photos/sydney-opera-house-3.jpg,,It stands on Bennelong Point in Sydney Harbour.
+168,3,multiple_choice,exercise,167,Where is this opera house?,Sydney|Tokyo|Seoul|Beijing,0,photos/sydney-opera-house-3.jpg,,It stands on Bennelong Point in Sydney Harbour.
 169,3,select_blank,exercise,167,The Opera House architect came from ___.,Spain|Denmark|Italy,1,photos/sydney-opera-house-5.jpg,,"Danish architect Jorn Utzon designed it, and it opened in 1973."
 170,3,true_false,exercise,167,The Opera House opened in 2003.,,false,photos/sydney-opera-house-1.jpg,,"False. The building took 14 years, and Queen Elizabeth II opened it in 1973."
 171,3,select_blank,exercise,167,The Sydney Opera House sits on ___ Harbour.,Pearl|Victoria|Sydney,2,photos/sydney-opera-house-2.jpg,,It stands on a point of land that sticks out into the harbour.
@@ -209,7 +209,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 209,4,multi_select,exercise,204,Pick all landmarks in Egypt.,Great Pyramid|Great Sphinx|Petra|Hagia Sophia,0|1,,,The Great Pyramid and the Great Sphinx are in Egypt.
 210,4,true_false,preview,211,The Burj Khalifa is in Dubai.,,true,photos/burj-khalifa-1.jpg,,True. The Burj Khalifa is in Dubai.
 211,4,multiple_choice,main,,Which landmark is pictured?,Burj Khalifa|Eiffel Tower|CN Tower|Petronas Towers,0,photos/burj-khalifa-2.jpg,,"The Burj Khalifa in Dubai is the tallest building in the world, at about 828 meters."
-212,4,multiple_choice,exercise,211,Where is the Burj Khalifa?,"Cairo, Egypt|Dubai, United Arab Emirates|Istanbul, Turkey|Doha, Qatar",1,photos/burj-khalifa-4.jpg,,"It stands in downtown Dubai, in the United Arab Emirates."
+212,4,multiple_choice,exercise,211,Where is the Burj Khalifa?,Cairo|Dubai|Istanbul|Doha,1,photos/burj-khalifa-4.jpg,,"It stands in downtown Dubai, in the United Arab Emirates."
 213,4,select_blank,exercise,211,The Burj Khalifa is about ___ meters tall.,"428|1,228|828",2,photos/burj-khalifa-1.jpg,,"At 828 meters, it has been the tallest building in the world since 2010."
 214,4,true_false,exercise,211,The Burj Khalifa opened in 2020.,,false,photos/burj-khalifa-1.jpg,,False. It opened in January 2010 after about six years of building.
 215,4,true_false,exercise,211,The Burj Khalifa has over 260 floors.,,false,photos/burj-khalifa-2.jpg,,"False. It has 163 floors, and a lift reaches the viewing deck in about a minute."
@@ -229,7 +229,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 229,4,select_blank,exercise,225,Victoria Falls lies between Zambia and ___.,Zimbabwe|Kenya|Egypt,0,photos/victoria-falls-10.jpg,,The Zambezi River forms the border between the two countries and drops over the falls.
 230,4,true_false,preview,231,Table Mountain is in Cape Town.,,true,photos/table-mountain-1.jpg,,True. Table Mountain is in Cape Town.
 231,4,multiple_choice,main,,What is this landmark?,Sugarloaf Mountain|Table Mountain|Mount Kenya|Mont Blanc,1,photos/table-mountain-3.jpg,,Table Mountain is a flat-topped mountain that rises above Cape Town in South Africa.
-232,4,multiple_choice,exercise,231,Where is Table Mountain?,"Cairo, Egypt|Arusha, Tanzania|Amman, Jordan|Cape Town, South Africa",3,photos/table-mountain-4.jpg,,"It overlooks Cape Town, South Africa, and the Atlantic coast."
+232,4,multiple_choice,exercise,231,Where is Table Mountain?,Cairo|Arusha|Amman|Cape Town,3,photos/table-mountain-4.jpg,,"It overlooks Cape Town, South Africa, and the Atlantic coast."
 233,4,select_blank,exercise,231,Table Mountain overlooks ___.,Durban|Nairobi|Cape Town,2,photos/table-mountain-1.jpg,,"It rises above Cape Town in South Africa. Its flat top, about three kilometers wide, looks like a table."
 234,4,true_false,exercise,231,Table Mountain is about 586 meters high.,,false,photos/table-mountain-1.jpg,,"False. It rises about 1,086 meters. A cable car carries visitors to the top."
 235,4,true_false,exercise,231,Table Mountain overlooks the city of Durban.,,false,photos/table-mountain-3.jpg,,"False. The flat mountain rises right behind Cape Town, on South Africa's coast."
@@ -611,7 +611,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 611,10,select_blank,exercise,605,A rover is a robot ___.,plane|boat|vehicle,2,,,A rover drives across another world.
 612,10,true_false,preview,613,Rovers explore the surface of Mars.,,true,photos/mars-rover-1.jpg,,True. Rovers explore the surface of Mars.
 613,10,multiple_choice,main,,Name this.,Mars Rover|Space Station|Voyager 1|Hubble,0,photos/mars-rover-3.jpg,,"Mars rovers are robot vehicles that explore the surface of Mars, taking pictures and studying rocks."
-614,10,select_blank,exercise,613,Perseverance is looking for signs of ancient ___.,oil|gold|life,2,photos/mars-rover-4.jpg,,NASA's Perseverance rover landed on Mars in February 2021 to look for signs of ancient life and collect rock samples.
+614,10,select_blank,exercise,613,Mars Rover Perseverance looks for ancient ___.,oil|gold|life,2,photos/mars-rover-4.jpg,,NASA's Perseverance rover landed on Mars in February 2021 to look for signs of ancient life and collect rock samples.
 615,10,select_blank,exercise,613,Mars rovers are controlled from ___.,Mars|the Moon|Earth,2,photos/mars-rover-1.jpg,,"Signals take minutes to arrive, so rovers move slowly and carefully."
 616,10,true_false,exercise,613,Curiosity landed on Mars in 1992.,,false,photos/mars-rover-1.jpg,,False. Curiosity landed in August 2012 and studies rocks in Gale Crater.
 617,10,select_blank,exercise,613,Ingenuity first flew in ___.,1921|2121|2021,2,photos/ingenuity-1.jpg,,In April 2021 it was the first aircraft to make a powered flight on another planet.
