@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "general-knowledge.yaaddi",
   "yaaddiFile": "general-knowledge.yaaddi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.2.0",
   "tags": [
     "general-knowledge",
@@ -20,6 +20,11 @@
       "version": "0.1.0",
       "date": "2026-12-17",
       "notes": "Work in progress: phase 1 (landmarks, animals, space)."
+    },
+    {
+      "version": "0.1.1",
+      "date": "2026-12-25",
+      "notes": "Updated card content, photo, and attributions."
     }
   ]
 }

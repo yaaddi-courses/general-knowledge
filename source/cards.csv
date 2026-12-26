@@ -139,7 +139,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 139,3,select_blank,main,,The Taj Mahal was built as a ___.,tomb|palace|mosque,0,photos/taj-mahal-2.jpg,,"The Taj Mahal is a white marble tomb in Agra, India, built by Emperor Shah Jahan for his wife."
 140,3,multiple_choice,exercise,139,Where is the Taj Mahal?,"Delhi, India|Hanoi, Vietnam|Kyoto, Japan|Agra, India",3,photos/taj-mahal-3.jpg,,"It stands beside the Yamuna River in Agra, India."
 141,3,true_false,exercise,139,The Taj Mahal took about 20 years.,,true,photos/taj-mahal-4.jpg,,"True. About 20,000 workers built it, from around 1632 to 1653."
-142,3,select_blank,exercise,139,The Taj Mahal was built for an emperor's ___.,dog|wife|son,1,photos/taj-mahal-1.jpg,,Emperor Shah Jahan built it in memory of his wife Mumtaz Mahal. Its marble seems to change color during the day.
+142,3,select_blank,exercise,139,The Taj Mahal was built for an emperor's ___.,brother|wife|son,1,photos/taj-mahal-1.jpg,,Emperor Shah Jahan built it in memory of his wife Mumtaz Mahal. Its marble seems to change color during the day.
 143,3,multiple_choice,exercise,139,"The Taj Mahal is a grand tomb, a ___.",stadium|market|mausoleum,2,photos/taj-mahal-10.jpg,,A mausoleum is a grand building holding a tomb.
 144,3,multiple_choice,exercise,139,Angkor Wat was built as a Hindu ___.,temple|palace|fort,0,photos/angkor-wat-4.jpg,,Angkor Wat began as a Hindu temple. A temple is a building for worship.
 145,3,true_false,preview,146,Angkor Wat is in Cambodia.,,true,photos/angkor-wat-1.jpg,,True. Angkor Wat is in Cambodia.
@@ -165,7 +165,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 165,3,multiple_choice,exercise,159,Uluru is sacred to a people called the ___.,Anangu|Maori|Inuit,0,photos/uluru-3.jpg,,"Uluru is sacred to the Anangu, its traditional owners. A monolith is one enormous block of stone."
 166,3,true_false,preview,167,The Sydney Opera House is in Australia.,,true,photos/sydney-opera-house-1.jpg,,True. The Sydney Opera House is in Australia.
 167,3,multiple_choice,main,,Name this landmark.,Lotus Temple|Taj Mahal|Sagrada Família|Opera House,3,photos/sydney-opera-house-2.jpg,,The Sydney Opera House is a performing arts center with white shell-shaped roofs beside the harbour. It is in Australia.
-168,3,multiple_choice,exercise,167,Where is the Opera House?,"Sydney, Australia|Tokyo, Japan|Seoul, South Korea|Beijing, China",0,photos/sydney-opera-house-3.jpg,,It stands on Bennelong Point in Sydney Harbour.
+168,3,multiple_choice,exercise,167,Where is this opera house?,"Sydney, Australia|Tokyo, Japan|Seoul, South Korea|Beijing, China",0,photos/sydney-opera-house-3.jpg,,It stands on Bennelong Point in Sydney Harbour.
 169,3,select_blank,exercise,167,The Opera House architect came from ___.,Spain|Denmark|Italy,1,photos/sydney-opera-house-5.jpg,,"Danish architect Jorn Utzon designed it, and it opened in 1973."
 170,3,true_false,exercise,167,The Opera House opened in 2003.,,false,photos/sydney-opera-house-1.jpg,,"False. The building took 14 years, and Queen Elizabeth II opened it in 1973."
 171,3,select_blank,exercise,167,The Sydney Opera House sits on ___ Harbour.,Pearl|Victoria|Sydney,2,photos/sydney-opera-house-2.jpg,,It stands on a point of land that sticks out into the harbour.
@@ -303,7 +303,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 303,6,select_blank,exercise,300,An owl cannot move its ___.,toes|eyes|eyelids,1,photos/owl-1.jpg,,"Its eyes are fixed in place, so it turns its whole head instead."
 304,6,true_false,preview,305,A hummingbird can hover in the air.,,true,photos/hummingbird-1.jpg,,True. A hummingbird can hover in the air.
 305,6,multiple_choice,main,,What bird is this?,Sunbird|Kingfisher|Hummingbird|Swallow,2,photos/hummingbird-2.jpg,,Hummingbirds are tiny birds that hover in front of flowers and sip nectar with long beaks.
-306,6,select_blank,exercise,305,A hummingbird's heart beats very ___.,fast|slow|late,0,photos/hummingbird-3.jpg,,A hummingbird's heart beats over a thousand times a minute. They live only in the Americas.
+306,6,select_blank,exercise,305,A hummingbird's heart beats very ___.,fast|slow|quietly,0,photos/hummingbird-3.jpg,,A hummingbird's heart beats over a thousand times a minute. They live only in the Americas.
 307,6,select_blank,exercise,305,Hummingbird wingbeats per second: ___,5|50|500,1,photos/hummingbird-4.jpg,,"Fast wing beats let it hover, and even fly backwards."
 308,6,true_false,exercise,305,Hummingbirds drink nectar from flowers.,,true,photos/hummingbird-1.jpg,,True. They sip sugary nectar and also eat tiny insects.
 309,6,select_blank,exercise,305,A hummingbird can fly ___.,underwater|upside down|backwards,2,photos/hummingbird-10.jpg,,"It can even fly backwards, thanks to its fast, flexible wings."
@@ -325,7 +325,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 325,6,select_blank,main,,Peacocks fan their tails to attract a ___.,bait|mate|group,1,photos/peacock-2.jpg,,"The peacock is a bird whose male spreads a huge, eye-spotted tail to attract a mate."
 326,6,select_blank,exercise,325,A peacock fans its tail to attract a ___.,bait|group|mate,2,photos/peacock-1.jpg,,Males fan their tails to impress females. Peafowl come from India and southern Asia.
 327,6,true_false,exercise,325,The peacock is the national bird of India.,,true,photos/peacock-2.jpg,,True. India chose the peacock as its national bird in 1963.
-328,6,select_blank,exercise,325,A female peacock is called a ___.,peahen|chick|pullet,0,photos/peahen-1.jpg,,"Peahens are brown and plain, while the males show off their tails."
+328,6,select_blank,exercise,325,A female peacock is called a ___.,peahen|peachick|peafowl,0,photos/peahen-1.jpg,,"Peahens are brown and plain, while the males show off their tails."
 329,6,match_pairs,exercise,325,Match each one to its fact.,"Penguin↔swims, cannot fly|Ostrich↔biggest bird|Peacock↔fans its tail",,,,Each one goes with its fact.
 330,6,true_false,preview,331,Flamingos are pink and stand on one leg.,,true,photos/flamingo-2.jpg,,True. Flamingos are pink and stand on one leg.
 331,6,select_blank,main,,A flamingo's pink color comes from its ___.,food|sunlight|water,0,photos/flamingo-5.jpg,,"Flamingos are tall, pink wading birds that feed in shallow lakes, often resting on one leg."
@@ -340,7 +340,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 340,6,select_blank,exercise,337,A parrot has ___ toes on each foot.,two|four|six,1,photos/parrot-1.jpg,,"Two toes point forward and two point back, which helps it grip branches."
 341,6,true_false,preview,342,The toucan has a huge colorful beak.,,true,photos/toucan-1.jpg,,True. The toucan has a huge colorful beak.
 342,6,multiple_choice,main,,What bird is this?,Toucan|Parrot|Hornbill|Puffin,0,photos/toucan-2.jpg,,"The toucan is a tropical bird with a huge, colorful beak that is surprisingly light."
-343,6,select_blank,exercise,342,A toucan lives in the ___.,ocean|rainforest|desert,1,photos/toucan-3.jpg,,Toucans live in the rainforests of Central and South America.
+343,6,select_blank,exercise,342,A toucan lives in the ___.,savanna|rainforest|desert,1,photos/toucan-3.jpg,,Toucans live in the rainforests of Central and South America.
 344,6,select_blank,exercise,342,A toucan's big beak is surprisingly ___.,light|heavy|soft,0,photos/toucan-4.jpg,,"Inside, the beak is hollow like a sponge, so it weighs very little."
 345,6,true_false,exercise,342,Toucans use their beak to reach fruit.,,true,photos/toucan-1.jpg,,True. The long beak picks fruit from thin branches that cannot hold the bird's weight.
 346,6,true_false,exercise,342,Toucans live in tropical rainforests.,,true,photos/toucan-2.jpg,,True. They nest in tree holes high in the rainforests of Central and South America.
@@ -380,7 +380,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 380,7,select_blank,exercise,379,A sea turtle lays its eggs on a ___.,reef|beach|river,1,photos/sea-turtle-3.jpg,,They live in warm and temperate seas all over the world.
 381,7,true_false,exercise,379,Sea turtles lay eggs where they were fed.,,false,photos/sea-turtle-4.jpg,,False. Females often return to the same beach where they hatched.
 382,7,true_false,exercise,379,A sea turtle breathes air.,,true,photos/sea-turtle-1.jpg,,"True. It holds its breath for hours when resting, but must surface to breathe air."
-383,7,select_blank,exercise,379,Sea turtles lay their eggs on ___.,trees|ice|beaches,2,photos/sea-turtle-10.jpg,,Mother turtles dig nests in warm sand and lay eggs. Baby turtles hatch at night and head for the bright horizon over the water.
+383,7,select_blank,exercise,379,Sea turtles lay their eggs on ___.,underwater|ice|beaches,2,photos/sea-turtle-10.jpg,,Mother turtles dig nests in warm sand and lay eggs. Baby turtles hatch at night and head for the bright horizon over the water.
 384,7,match_pairs,exercise,379,Match each one to its fact.,"Octopus↔eight arms|Jellyfish↔no brain, stinging tentacles|Sea Turtle↔lays eggs on beaches",,,,Each one goes with its fact.
 385,7,true_false,preview,386,A male seahorse carries the eggs.,,true,photos/seahorse-1.jpg,,True. A male seahorse carries the eggs.
 386,7,multiple_choice,main,,Which animal is this?,Seahorse|Sea Lion|Shrimp|Octopus,0,photos/seahorse-2.jpg,,The seahorse is a small fish with a horse-shaped head. The male carries the babies in a pouch.
@@ -447,10 +447,10 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 447,8,match_pairs,exercise,442,Match each one to its fact.,"Poison Dart Frog↔tiny, brightly colored|Axolotl↔stays in water, regrows limbs|Galápagos Tortoise↔lives over 100 years",,,,Each one goes with its fact.
 448,8,true_false,preview,449,Monarch butterflies migrate very far.,,true,photos/monarch-butterfly-2.jpg,,True. Monarch butterflies migrate very far.
 449,8,multiple_choice,main,,Which animal is this?,Swallowtail|Blue Morpho|Monarch Butterfly|Painted Lady,2,photos/monarch-butterfly-3.jpg,,"The monarch is an orange and black butterfly. Each autumn, millions fly thousands of kilometers to Mexico."
-450,8,select_blank,exercise,449,Many monarch butterflies spend winter in ___.,Canada|Mexico|Alaska,1,photos/monarch-butterfly-4.jpg,,"Each autumn, millions of monarchs fly to the forests of central Mexico for the winter."
+450,8,select_blank,exercise,449,Many monarch butterflies spend winter in ___.,Brazil|Mexico|Egypt,1,photos/monarch-butterfly-4.jpg,,"Each autumn, millions of monarchs fly to the forests of central Mexico for the winter."
 451,8,select_blank,exercise,449,Monarch caterpillars eat only ___ leaves.,oak|milkweed|grass,1,photos/monarch-butterfly-2.jpg,,Milkweed makes the caterpillars taste bad to birds.
 452,8,true_false,exercise,449,A monarch turns into a butterfly inside a chrysalis.,,true,photos/monarch-butterfly-2.jpg,,"True. The caterpillar hangs from a twig and forms a chrysalis. Inside, its body completely changes."
-453,8,select_blank,exercise,449,Monarchs spend winter in ___.,Mexico|Canada|Alaska,0,photos/monarch-butterfly-10.jpg,,"Each autumn, monarchs fly thousands of kilometers to Mexico. The bold orange and black pattern warns birds that monarchs taste bad."
+453,8,select_blank,exercise,449,Monarchs spend winter in ___.,Mexico|Brazil|Egypt,0,photos/monarch-butterfly-10.jpg,,"Each autumn, monarchs fly thousands of kilometers to Mexico. The bold orange and black pattern warns birds that monarchs taste bad."
 454,8,select_blank,exercise,449,An insect has ___ legs.,six|four|eight,0,,,An insect has six legs and three body parts.
 455,8,select_blank,exercise,449,A caterpillar becomes a ___.,spider|worm|butterfly,2,,,Metamorphosis is a big change in body shape.
 456,8,true_false,preview,457,Honeybees make honey.,,true,photos/honeybee-1.jpg,,True. Honeybees make honey.

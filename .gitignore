@@ -14,3 +14,6 @@ __pycache__/
 
 # scratch notes used while building
 card_subjects.json
+
+# owner's private notes on this course, never published
+OWNER_NOTES.md
