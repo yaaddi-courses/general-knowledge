@@ -21,4 +21,4 @@ Limestone is a pale stone made from the shells of tiny sea animals.
 Sandstone is a stone made of pressed grains of sand.
 
 ## granite {#granite}
-Granite is a very hard grey stone, found deep in the Earth.
+Granite is a very hard grey stone, found deep underground.

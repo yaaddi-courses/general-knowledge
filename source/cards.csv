@@ -29,7 +29,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 28,1,multiple_choice,exercise,27,Where is the Leaning Tower?,"Athens, Greece|Paris, France|Pisa, Italy|London, England",2,photos/leaning-tower-of-pisa-11.jpg,,"It stands in the city of Pisa, in Italy."
 29,1,true_false,exercise,27,The tower leans because of soft wind.,,false,photos/leaning-tower-of-pisa-2.jpg,,"False. Its base sank into soft soil while it was being built, so it tilted."
 30,1,true_false,exercise,27,Work on the Leaning Tower began in 1173.,,true,photos/leaning-tower-of-pisa-2.jpg,,True. Building started in 1173 and took about 200 years because of wars and the tilt.
-31,1,select_blank,exercise,27,Galileo reportedly dropped ___ from the tower.,objects|books|flags,0,photos/leaning-tower-of-pisa-10.jpg,,A famous story says Galileo dropped two objects of different sizes from the Leaning Tower of Pisa to test gravity.
+31,1,select_blank,exercise,27,"From the Leaning Tower, Galileo dropped two ___.",balls|stones|feathers,0,photos/leaning-tower-of-pisa-10.jpg,,A famous story says Galileo dropped two balls of different weights from the Leaning Tower of Pisa to test gravity.
 32,1,multi_select,exercise,27,Pick all landmarks in Italy.,Colosseum|Pisa Tower|Big Ben|Eiffel Tower,0|1,,,The Colosseum and the Pisa Tower are in Italy.
 33,1,true_false,preview,34,The Sagrada Família is in Barcelona.,,true,photos/sagrada-familia-1.jpg,,True. The Sagrada Família is in Barcelona.
 34,1,multiple_choice,main,,Which landmark is pictured?,Sagrada Família|Neuschwanstein|Hagia Sophia|Taj Mahal,0,photos/sagrada-familia-3.jpg,,"The Sagrada Família is a huge church in Barcelona, designed by Antoni Gaudí and still being built."
@@ -44,34 +44,34 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 43,1,select_blank,exercise,41,Neuschwanstein Castle was built for King ___.,Louis|Henry|Ludwig,2,photos/neuschwanstein-castle-4.jpg,,"Ludwig II of Bavaria planned it as a dream castle, not a fortress."
 44,1,true_false,exercise,41,Work on Neuschwanstein began in 1569.,,false,photos/neuschwanstein-castle-1.jpg,,"False. Ludwig II started it in 1869, but it was unfinished when he died in 1886."
 45,1,select_blank,exercise,41,Neuschwanstein stands in the ___ mountains.,Andes|Alps|Rockies,1,photos/neuschwanstein-castle-2.jpg,,"It sits on a cliff in the Bavarian Alps, near the Austrian border."
-46,1,multiple_choice,exercise,41,Which of these is a castle?,Brandenburg Gate|Neuschwanstein|Stonehenge,1,photos/neuschwanstein-castle-10.jpg,,A castle is a large old building with thick walls.
+46,1,multiple_choice,exercise,41,Which castle is this?,Windsor Castle|Neuschwanstein|Edinburgh Castle,1,photos/neuschwanstein-castle-10.jpg,,A castle is a large old building with thick walls.
 47,1,select_blank,exercise,41,A monument helps us remember ___.,history|geography|science,0,,,"A monument remembers a person, event or time in history."
 48,1,true_false,preview,49,The Brandenburg Gate is in Berlin.,,true,photos/brandenburg-gate-1.jpg,,True. The Brandenburg Gate is in Berlin.
-49,1,multiple_choice,main,,Name this landmark.,Parthenon|Colosseum|Brandenburg Gate|Petra,2,photos/brandenburg-gate-2.jpg,,"The Brandenburg Gate is a stone gateway in Berlin, topped by a statue of a chariot."
+49,1,multiple_choice,main,,Name this landmark.,Arc de Triomphe|Lincoln Memorial|Brandenburg Gate|Buckingham Palace,2,photos/brandenburg-gate-2.jpg,,"The Brandenburg Gate is a stone gateway in Berlin, topped by a statue of a chariot."
 50,1,multiple_choice,exercise,49,Where is the Brandenburg Gate?,"London, England|Rome, Italy|Berlin, Germany|Paris, France",2,photos/brandenburg-gate-3.jpg,,"It stands in the center of Berlin, Germany."
 51,1,true_false,exercise,49,The Brandenburg Gate was finished in 1891.,,false,photos/brandenburg-gate-4.jpg,,False. It was finished in 1791. The Berlin Wall ran right beside it from 1961 to 1989.
 52,1,true_false,exercise,49,The statue on top shows a chariot.,,true,photos/brandenburg-gate-1.jpg,,True. A goddess of victory drives a four-horse chariot on top of the gate.
 53,1,select_blank,exercise,49,The Brandenburg Gate was once the Gate of ___.,Kings|Peace|Trade,1,photos/brandenburg-gate-10.jpg,,"It was built to celebrate peace, and the goddess on top is the goddess of victory."
 54,1,true_false,preview,55,Stonehenge is in England.,,true,photos/stonehenge-1.jpg,,True. Stonehenge is in England.
-55,1,multiple_choice,main,,What is this landmark?,Colosseum|Parthenon|Chichen Itza|Stonehenge,3,photos/stonehenge-2.jpg,,"Stonehenge is a ring of giant standing stones on Salisbury Plain, raised about 4,500 years ago. It is in England."
+55,1,multiple_choice,main,,Which ancient monument is this?,Colosseum|Parthenon|Chichen Itza|Stonehenge,3,photos/stonehenge-2.jpg,,"Stonehenge is a ring of giant standing stones on Salisbury Plain, raised about 4,500 years ago. It is in England."
 56,1,multiple_choice,exercise,55,Where is Stonehenge?,"Berlin, Germany|Athens, Greece|Salisbury, England|Paris, France",2,photos/stonehenge-1.jpg,,"It stands on Salisbury Plain, near the city of Salisbury in southern England."
 57,1,select_blank,exercise,55,Stonehenge was built about ___ years ago.,"4,500|450|45,000",0,photos/stonehenge-4.jpg,,The big stones went up around 2500 BC. Nobody knows for sure why.
 58,1,true_false,exercise,55,Some Stonehenge stones came from Spain.,,false,photos/stonehenge-1.jpg,,False. The smaller bluestones were brought about 240 kilometers from Wales.
 59,1,select_blank,exercise,55,Stonehenge lines up with the midsummer ___.,sunrise|eclipse|meteor,0,photos/stonehenge-10.jpg,,On the longest day of the year the sunrise lines up with the Heel Stone.
 60,2,true_false,preview,61,The Statue of Liberty is in New York.,,true,photos/statue-of-liberty-1.jpg,,True. The Statue of Liberty is in New York.
 61,2,select_blank,main,,The Statue of Liberty was a gift from ___.,France|Spain|Canada,0,photos/statue-of-liberty-2.jpg,,"The Statue of Liberty is a copper statue on an island in New York Harbor, a gift from France."
-62,2,multiple_choice,exercise,61,Where is the Statue of Liberty?,New York|Rio|Lima|Toronto,0,photos/statue-of-liberty-3.jpg,,"It stands on Liberty Island in New York Harbor, in New York City, United States."
+62,2,multiple_choice,exercise,61,Where is the Statue of Liberty?,"New York City, USA|Rio de Janeiro, Brazil|Lima, Peru|Toronto, Canada",0,photos/statue-of-liberty-3.jpg,,"It stands on Liberty Island in New York Harbor, in New York City, United States."
 63,2,true_false,exercise,61,The statue is made of thin copper.,,true,photos/statue-of-liberty-4.jpg,,True. Its thin copper skin was once shiny brown. Weather turned it green.
-64,2,select_blank,exercise,61,The Statue of Liberty is made of ___.,wood|copper|marble,1,photos/statue-of-liberty-1.jpg,,Its thin skin is copper over an iron frame. France gave the statue to the United States in 1886.
-65,2,multiple_choice,exercise,61,Which bridge is this?,Brooklyn Bridge|Tower Bridge|Golden Gate,2,photos/golden-gate-bridge-3.jpg,,The Golden Gate Bridge is a suspension bridge: it hangs its road from huge cables.
+64,2,select_blank,exercise,61,The Statue of Liberty is made of ___.,bronze|copper|marble,1,photos/statue-of-liberty-1.jpg,,Its thin skin is copper over an iron frame. France gave the statue to the United States in 1886.
 66,2,true_false,preview,68,The Golden Gate Bridge is in San Francisco.,,true,photos/golden-gate-bridge-1.jpg,,True. The Golden Gate Bridge is in San Francisco.
-68,2,multiple_choice,main,,Where is the Golden Gate?,San Francisco|New York|Cancun|Rio,0,photos/golden-gate-bridge-10.jpg,,The Golden Gate Bridge links San Francisco to Marin County in California.
+68,2,multiple_choice,main,,Where is the Golden Gate?,"San Francisco, USA|New York City, USA|Cancun, Mexico|Rio de Janeiro, Brazil",0,photos/golden-gate-bridge-10.jpg,,The Golden Gate Bridge links San Francisco to Marin County in California.
+65,2,multiple_choice,exercise,68,Which bridge is this?,Brooklyn Bridge|Tower Bridge|Golden Gate,2,photos/golden-gate-bridge-3.jpg,,The Golden Gate Bridge is a suspension bridge: it hangs its road from huge cables.
 69,2,select_blank,exercise,68,The Golden Gate Bridge opened in ___.,1837|1937|1957,1,photos/golden-gate-bridge-4.jpg,,It opened in 1937 and was then the longest suspension bridge in the world.
 70,2,true_false,exercise,68,The Golden Gate is painted International Gold.,,false,photos/golden-gate-bridge-1.jpg,,"False. It is painted International Orange, which stands out in the fog."
 71,2,select_blank,exercise,68,The Golden Gate Bridge is often hidden by ___.,snow|sand|fog,2,photos/golden-gate-bridge-2.jpg,,San Francisco's famous fog often wraps the bridge. It opened in 1937.
 72,2,true_false,preview,73,Mount Rushmore is in South Dakota.,,true,photos/mount-rushmore-1.jpg,,True. Mount Rushmore is in South Dakota.
 73,2,multiple_choice,main,,What is this landmark?,Lady Liberty|Christ Redeemer|Mount Rushmore|Great Sphinx,2,photos/mount-rushmore-3.jpg,,Mount Rushmore is a mountain carved with the faces of four United States presidents. It is in South Dakota.
-74,2,multiple_choice,exercise,73,Where is Mount Rushmore?,Toronto|Keystone|Rio|Lima,1,photos/mount-rushmore-4.jpg,,"It is in the Black Hills of South Dakota, near the town of Keystone."
+74,2,multiple_choice,exercise,73,Where is Mount Rushmore?,Moab|Keystone|Aspen|Sedona,1,photos/mount-rushmore-4.jpg,,"It is in the Black Hills of South Dakota, near the town of Keystone."
 75,2,true_false,exercise,73,Mount Rushmore shows six presidents.,,false,photos/mount-rushmore-1.jpg,,"False. Washington, Jefferson, Theodore Roosevelt and Lincoln are carved into the granite."
 76,2,true_false,exercise,73,Carving of Mount Rushmore ended in 1941.,,true,photos/mount-rushmore-1.jpg,,"True. Carving took 14 years, from 1927 to 1941, with about 400 workers."
 77,2,true_false,exercise,73,Mount Rushmore is carved into granite.,,true,photos/mount-rushmore-3.jpg,,"True. Workers carved the faces into hard granite, mostly using dynamite."
@@ -81,53 +81,53 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 81,2,select_blank,exercise,79,Christ the Redeemer is covered in soapstone ___.,tiles|paint|moss,0,photos/christ-the-redeemer-1.jpg,,Thousands of small soapstone tiles cover its concrete frame. It stands about 700 meters above Rio.
 82,2,true_false,exercise,79,Christ the Redeemer opened in 1931.,,true,photos/christ-the-redeemer-1.jpg,,True. It took nine years to build and opened in 1931. It is about 30 meters tall.
 83,2,select_blank,exercise,79,Christ the Redeemer is about ___ meters tall.,3|30|300,1,photos/christ-the-redeemer-2.jpg,,"It is 30 meters tall, and it stands on an eight-metre base."
-84,2,multiple_choice,exercise,92,Chichen Itza was built by the ___.,Maya|Aztec|Inca,0,photos/chichen-itza-1.jpg,,The Maya built Chichen Itza in Mexico more than a thousand years ago. A pyramid has a square base and sloping sides.
+84,2,multiple_choice,exercise,92,Chichen Itza was built by the ___.,Maya|Aztec|Inca,0,photos/chichen-itza-1.jpg,,The Maya built Chichen Itza in Mexico over a thousand years ago.
 85,2,true_false,preview,86,Machu Picchu is in Peru.,,true,photos/machu-picchu-1.jpg,,True. Machu Picchu is in Peru.
 86,2,multiple_choice,main,,Can you name this landmark?,Chichen Itza|Machu Picchu|Angkor Wat|Petra,1,photos/machu-picchu-2.jpg,,"Machu Picchu is an Inca city of stone terraces and houses, high in the Andes mountains. It is in Peru."
-87,2,multiple_choice,exercise,86,Where is Machu Picchu?,Rio|Cancun|Miami|Cusco,3,photos/machu-picchu-3.jpg,,"It sits on a mountain ridge in the Andes, not far from the city of Cusco, Peru."
+87,2,multiple_choice,exercise,86,Where is Machu Picchu?,Quito|La Paz|Oaxaca|Cusco,3,photos/machu-picchu-3.jpg,,"It sits on a mountain ridge in the Andes, not far from the city of Cusco, Peru."
 88,2,select_blank,exercise,86,Machu Picchu was built by the ___.,Maya|Aztec|Inca,2,photos/machu-picchu-5.jpg,,"The Inca built it in the 1400s, probably as a royal estate."
 89,2,true_false,exercise,86,Machu Picchu became widely known in 1991.,,false,photos/machu-picchu-1.jpg,,False. Explorer Hiram Bingham brought it to world attention in 1911.
 90,2,true_false,exercise,86,Machu Picchu sits high in the Rockies.,,false,photos/machu-picchu-2.jpg,,"False. It stands on a ridge about 2,400 meters up in the Andes mountains."
 91,2,true_false,preview,92,Chichen Itza is in Mexico.,,true,photos/chichen-itza-1.jpg,,True. Chichen Itza is in Mexico.
 92,2,multiple_choice,main,,Which landmark is pictured?,Machu Picchu|Angkor Wat|Great Pyramid|Chichen Itza,3,photos/chichen-itza-2.jpg,,"Chichen Itza was a great Maya city. Its stepped pyramid, El Castillo, is its best-known building. It is in Mexico."
-93,2,multiple_choice,exercise,92,Where is Chichen Itza?,Lima|Rio|Miami|Valladolid,3,photos/chichen-itza-10.jpg,,"It stands on the Yucatán Peninsula, near the town of Valladolid, Mexico."
+93,2,multiple_choice,exercise,92,Where is Chichen Itza?,Oaxaca|Cusco|Antigua|Valladolid,3,photos/chichen-itza-10.jpg,,"It stands on the Yucatán Peninsula, near the town of Valladolid, Mexico."
 94,2,true_false,exercise,92,Chichen Itza was built by the Aztec.,,false,photos/chichen-itza-2.jpg,,"False. The Maya built the city, and it flourished from about AD 600 to 1200."
 95,2,true_false,exercise,92,Each staircase of El Castillo has 91 steps.,,true,photos/chichen-itza-1.jpg,,"True. Four staircases of 91 steps make 364, and the top platform makes 365, one for each day."
 96,2,true_false,exercise,92,Equinox shadows on El Castillo look like a snake.,,true,photos/chichen-itza-2.jpg,,"True. Twice a year, a zigzag shadow slides down the stairs like a snake."
 97,2,match_pairs,exercise,92,Match each one to its fact.,Christ Redeemer↔Brazil|Machu Picchu↔Peru|Chichen Itza↔Mexico,,,,Each one goes with its fact.
 98,2,true_false,preview,99,Niagara Falls lies between Canada and the US.,,true,photos/niagara-falls-1.jpg,,True. Niagara Falls lies between Canada and the US.
-99,2,multiple_choice,main,,Which landmark is this?,Niagara Falls|Victoria Falls|Iguazu Falls|Angel Falls,0,photos/niagara-falls-2.jpg,,"Niagara Falls is a group of three huge waterfalls on the border of Canada and the United States. Its biggest fall, Horseshoe Falls, is about 51 meters high."
+99,2,multiple_choice,main,,Which landmark is this?,Niagara Falls|Victoria Falls|Iguazu Falls|Angel Falls,0,photos/niagara-falls-2.jpg,,"Niagara Falls is three huge waterfalls on the Canada-US border, up to 51 meters high."
 100,2,select_blank,exercise,99,Niagara Falls borders Canada and the state of ___.,Michigan|New York|Vermont,1,photos/niagara-falls-4.jpg,,"The falls lie on the Niagara River between Ontario, Canada and New York, USA."
 101,2,select_blank,exercise,99,Niagara Falls has ___ main waterfalls.,one|seven|three,2,photos/niagara-falls-1.jpg,,"Horseshoe Falls, American Falls and Bridal Veil Falls together make Niagara Falls."
 102,2,true_false,exercise,99,The biggest fall is called Horseshoe Falls.,,true,photos/niagara-falls-1.jpg,,"True. Horseshoe Falls is the largest, about 51 meters high, mostly on the Canadian side."
 103,2,true_false,exercise,99,Niagara Falls borders Canada and the United States.,,true,photos/niagara-falls-2.jpg,,True. The falls sit on the river that forms part of the border between the two countries.
-104,2,multiple_choice,exercise,99,Niagara Falls is shared by two ___.,oceans|cities|countries,2,photos/niagara-falls-10.jpg,,Canada and the United States share the falls. A waterfall is a river dropping over a cliff.
+104,2,multiple_choice,exercise,99,Niagara Falls is shared by two ___.,continents|oceans|countries,2,photos/niagara-falls-10.jpg,,Canada and the United States share the falls. A waterfall is a river dropping over a cliff.
 105,2,multiple_choice,exercise,99,The Grand Canyon is in the state of ___.,Arizona|Texas|Utah,0,photos/grand-canyon-3.jpg,,"The Grand Canyon is in Arizona, in the United States. A canyon is a deep valley with steep sides."
 106,2,true_false,preview,107,The Grand Canyon is in Arizona.,,true,photos/grand-canyon-1.jpg,,True. The Grand Canyon is in Arizona.
 107,2,multiple_choice,main,,Name this landmark.,Antelope Canyon|Colca Canyon|Grand Canyon|Zion Canyon,2,photos/grand-canyon-2.jpg,,"The Grand Canyon is a huge, deep valley cut into the rock of Arizona by the Colorado River."
 108,2,multiple_choice,exercise,107,Where is the Grand Canyon?,Arizona|Alberta|Sonora|Bahia,0,photos/grand-canyon-10.jpg,,"It lies in northern Arizona, in the United States."
-109,2,select_blank,exercise,107,Years it took to carve the Grand Canyon: ___,"10,000|100,000|Millions",2,photos/grand-canyon-5.jpg,,"The Colorado River slowly cut the canyon over millions of years, exposing layers of rock."
+109,2,select_blank,exercise,107,Years to carve the Grand Canyon: ___,hundreds|thousands|millions,2,photos/grand-canyon-5.jpg,,"The Colorado River slowly cut the canyon over millions of years, exposing layers of rock."
 110,2,true_false,exercise,107,The Grand Canyon is about 446 km wide.,,false,photos/grand-canyon-1.jpg,,"False. It is 446 km long, up to 29 km wide and over 1.6 km deep."
 111,2,select_blank,exercise,107,The Grand Canyon is up to ___ deep.,180 m|18 km|1.8 km,2,photos/grand-canyon-2.jpg,,"At its deepest it drops about 1.8 kilometers, more than a mile."
 112,2,true_false,preview,113,The CN Tower is in Toronto.,,true,photos/cn-tower-1.jpg,,True. The CN Tower is in Toronto.
-113,2,multiple_choice,main,,What is this landmark?,Eiffel Tower|CN Tower|Big Ben|Burj Khalifa,1,photos/cn-tower-2.jpg,,"The CN Tower is a very tall concrete tower in Toronto, used for broadcasting and sightseeing."
+113,2,multiple_choice,main,,What is this landmark?,Eiffel Tower|CN Tower|Pearl Tower|Burj Khalifa,1,photos/cn-tower-2.jpg,,"The CN Tower is a very tall concrete tower in Toronto, used for broadcasting and sightseeing."
 114,2,multiple_choice,exercise,113,Where is the CN Tower?,Rio|Lima|Toronto|Miami,2,photos/cn-tower-3.jpg,,"It stands in downtown Toronto, Ontario, Canada."
 115,2,true_false,exercise,113,The CN Tower opened in 1876.,,false,photos/cn-tower-4.jpg,,False. It opened in 1976 and was the world's tallest free-standing structure for over 30 years.
 116,2,true_false,exercise,113,The CN Tower is about 553 meters tall.,,true,photos/cn-tower-1.jpg,,"True. At 553 meters, it is more than 200 meters taller than the Eiffel Tower."
 117,2,select_blank,exercise,113,The CN Tower opened in ___.,1956|1976|1996,1,photos/cn-tower-10.jpg,,The CN Tower opened to the public in Toronto in 1976.
 118,2,match_pairs,exercise,113,Match each one to its fact.,Niagara Falls↔a waterfall|Grand Canyon↔United States|CN Tower↔Canada,,,,Each one goes with its fact.
 119,3,true_false,preview,120,The Great Wall is in China.,,true,photos/great-wall-of-china-1.jpg,,True. The Great Wall is in China.
-120,3,select_blank,main,,China's Great Wall was built to stop ___.,floods|invaders|sandstorms,1,photos/great-wall-of-china-2.jpg,,"The Great Wall of China is a very long chain of walls and watchtowers that guarded China's northern border. The wall is about 21,000 km long in all."
-121,3,multiple_choice,exercise,120,Where is the Great Wall?,"Shanghai, China|Kyoto, Japan|Hanoi, Vietnam|Beijing, China",3,photos/great-wall-of-china-3.jpg,,"It stretches across northern China, over mountains and deserts. Famous sections lie north of Beijing."
+120,3,select_blank,main,,China's Great Wall was built to stop ___.,floods|invaders|sandstorms,1,photos/great-wall-of-china-2.jpg,,"The Great Wall is a chain of walls and watchtowers guarding China's northern border, about 21,000 km long."
+121,3,multiple_choice,exercise,120,Where is the Great Wall?,Northern China|Southern China|Western China|Eastern China,0,photos/great-wall-of-china-3.jpg,,"It stretches across northern China, over mountains and deserts. Famous sections lie north of Beijing."
 122,3,true_false,exercise,120,"The wall measures about 21,000 km in all.",,true,photos/great-wall-of-china-4.jpg,,"True. A 2012 survey measured about 21,000 km of walls, built by many dynasties, each a ruling family of emperors."
-123,3,select_blank,exercise,120,Most of today's wall was built by the ___.,Tang|Ming|Song,1,photos/great-wall-of-china-1.jpg,,"The Ming dynasty, a ruling family of emperors, rebuilt the wall in stone and brick from the 1300s onward."
+123,3,select_blank,exercise,120,Today's Great Wall was mostly built by the ___.,Tang|Ming|Song,1,photos/great-wall-of-china-1.jpg,,"The Ming dynasty, a ruling family of emperors, rebuilt the wall in stone and brick from the 1300s onward."
 124,3,select_blank,exercise,120,A palace is a ruler's ___.,tomb|home|temple,1,,,A palace is a grand home for a ruler.
 125,3,true_false,preview,126,The Forbidden City is in Beijing.,,true,photos/forbidden-city-1.jpg,,True. The Forbidden City is in Beijing.
 126,3,multiple_choice,main,,Name this landmark.,Potala Palace|Neuschwanstein|Hagia Sophia|Forbidden City,3,photos/forbidden-city-2.jpg,,The Forbidden City is a huge palace complex in Beijing where Chinese emperors lived for almost 500 years.
 127,3,multiple_choice,exercise,126,Where is the Forbidden City?,"Kyoto, Japan|Beijing, China|Delhi, India|Hanoi, Vietnam",1,photos/forbidden-city-3.jpg,,"It lies at the heart of Beijing, China."
-128,3,select_blank,exercise,126,The Forbidden City was home to ___.,emperors|monks|merchants,0,photos/forbidden-city-4.jpg,,"Twenty-four emperors ruled from there, until the last one gave up the throne in 1912."
+128,3,select_blank,exercise,126,The Forbidden City was home to ___.,emperors|monks|merchants,0,photos/forbidden-city-4.jpg,,"Chinese emperors lived there for almost 500 years. Yellow was the emperor's color, so the palace roofs are yellow."
 129,3,true_false,exercise,126,The Forbidden City was finished in 1020.,,false,photos/forbidden-city-1.jpg,,False. The building took about 14 years and ended in 1420. Ordinary people could not enter.
-130,3,select_blank,exercise,126,The Forbidden City was home to China's ___.,generals|emperors|monks,1,photos/forbidden-city-10.jpg,,"Emperors lived there for almost 500 years. Yellow was the emperor's color, so the palace roofs are yellow."
+130,3,select_blank,exercise,126,The last emperor left the Forbidden City in ___.,1712|1812|1912,2,photos/forbidden-city-10.jpg,,"Twenty-four emperors ruled from there for almost 500 years, until the last one gave up the throne in 1912."
 131,3,multi_select,exercise,126,Pick all landmarks in China.,Great Wall|Forbidden City|Eiffel Tower|Colosseum,0|1,,,The Great Wall and the Forbidden City are in China.
 132,3,true_false,preview,133,The Potala Palace is in Lhasa.,,true,photos/potala-palace-1.jpg,,True. The Potala Palace is in Lhasa.
 133,3,multiple_choice,main,,What is this landmark?,Potala Palace|Forbidden City|Taj Mahal|Neuschwanstein,0,photos/potala-palace-2.jpg,,"The Potala Palace is a white and red palace on a hill in Lhasa, Tibet, once home of the Dalai Lamas."
@@ -140,39 +140,39 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 140,3,multiple_choice,exercise,139,Where is the Taj Mahal?,"Delhi, India|Hanoi, Vietnam|Kyoto, Japan|Agra, India",3,photos/taj-mahal-3.jpg,,"It stands beside the Yamuna River in Agra, India."
 141,3,true_false,exercise,139,The Taj Mahal took about 20 years.,,true,photos/taj-mahal-4.jpg,,"True. About 20,000 workers built it, from around 1632 to 1653."
 142,3,select_blank,exercise,139,The Taj Mahal was built for an emperor's ___.,brother|wife|son,1,photos/taj-mahal-1.jpg,,Emperor Shah Jahan built it in memory of his wife Mumtaz Mahal. Its marble seems to change color during the day.
-143,3,multiple_choice,exercise,139,"The Taj Mahal is a grand tomb, a ___.",stadium|market|mausoleum,2,photos/taj-mahal-10.jpg,,A mausoleum is a grand building holding a tomb.
+143,3,multiple_choice,exercise,139,"The Taj Mahal is a grand tomb, a ___.",cathedral|citadel|mausoleum,2,photos/taj-mahal-10.jpg,,A mausoleum is a grand building holding a tomb.
 144,3,multiple_choice,exercise,139,Angkor Wat was built as a Hindu ___.,temple|palace|fort,0,photos/angkor-wat-4.jpg,,Angkor Wat began as a Hindu temple. A temple is a building for worship.
 145,3,true_false,preview,146,Angkor Wat is in Cambodia.,,true,photos/angkor-wat-1.jpg,,True. Angkor Wat is in Cambodia.
-146,3,multiple_choice,main,,Can you name this landmark?,Machu Picchu|Chichen Itza|Petra|Angkor Wat,3,photos/angkor-wat-3.jpg,,"Angkor Wat is a vast stone temple in Cambodia, built in the early 1100s and still used for worship."
+146,3,multiple_choice,main,,Which ancient site is this?,Machu Picchu|Chichen Itza|Petra|Angkor Wat,3,photos/angkor-wat-3.jpg,,"Angkor Wat is a vast stone temple in Cambodia, built in the early 1100s and still used for worship."
 147,3,multiple_choice,exercise,146,Where is Angkor Wat?,Delhi|Kyoto|Beijing|Siem Reap,3,photos/angkor-wat-10.jpg,,It lies near the city of Siem Reap in Cambodia.
 148,3,select_blank,exercise,146,Angkor Wat was first a ___ temple.,Christian|Shinto|Hindu,2,photos/angkor-wat-1.jpg,,King Suryavarman II built it as a Hindu temple. It later became Buddhist.
 149,3,true_false,exercise,146,Angkor Wat is the largest military monument.,,false,photos/angkor-wat-1.jpg,,"False. Its grounds cover about 160 hectares, the largest religious monument in the world."
 150,3,select_blank,exercise,146,Angkor Wat is surrounded by a wide ___.,garden|market|moat,2,photos/angkor-wat-11.jpg,,A huge moat of water surrounds the temple on all four sides.
 151,3,true_false,preview,152,Mount Fuji is in Japan.,,true,photos/mount-fuji-2.jpg,,True. Mount Fuji is in Japan.
-152,3,multiple_choice,main,,Which landmark is pictured?,Kilimanjaro|Mount Everest|Mount Fuji|Matterhorn,2,photos/mount-fuji-3.jpg,,"Mount Fuji is Japan's highest mountain, snow-capped for much of the year, with an almost perfect cone shape."
-153,3,multiple_choice,exercise,152,Where is Mount Fuji?,"Beijing, China|Delhi, India|Hanoi, Vietnam|Fujiyoshida, Japan",3,photos/mount-fuji-4.jpg,,"It rises west of Tokyo on Honshu island, Japan. The city of Fujiyoshida lies at its foot."
+152,3,multiple_choice,main,,Which landmark is pictured?,Kilimanjaro|Mount Everest|Mount Fuji|Matterhorn,2,photos/mount-fuji-3.jpg,,"Mount Fuji is Japan's highest mountain, famous for its snow-capped cone."
+153,3,multiple_choice,exercise,152,Where is Mount Fuji?,"Shanghai, China|Bangkok, Thailand|Hanoi, Vietnam|Fujiyoshida, Japan",3,photos/mount-fuji-4.jpg,,"It rises west of Tokyo on Honshu island, Japan. The city of Fujiyoshida lies at its foot."
 154,3,select_blank,exercise,152,Mount Fuji stands on the island of ___.,Kyushu|Honshu|Hokkaido,1,photos/mount-fuji-2.jpg,,"Mount Fuji stands on Honshu, the largest island of Japan."
 155,3,true_false,exercise,152,"Mount Fuji is about 3,776 meters high.",,true,photos/mount-fuji-2.jpg,,"True. At 3,776 meters, it is the tallest mountain in Japan."
 156,3,select_blank,exercise,152,Mount Fuji last erupted in ___.,1707|1907|1307,0,photos/mount-fuji-10.jpg,,The eruption of 1707 covered the city of Edo in ash. Fuji is quiet now.
 157,3,match_pairs,exercise,152,Match each one to its fact.,Taj Mahal↔India|Angkor Wat↔Cambodia|Mount Fuji↔Japan,,,,Each one goes with its fact.
 158,3,true_false,preview,159,The Petronas Towers are in Kuala Lumpur.,,true,photos/petronas-towers-1.jpg,,True. The Petronas Towers are in Kuala Lumpur.
 159,3,multiple_choice,main,,Which landmark is this?,Eiffel Tower|CN Tower|Burj Khalifa|Petronas Towers,3,photos/petronas-towers-2.jpg,,"The Petronas Towers are twin skyscrapers in Kuala Lumpur, joined by a sky bridge."
-160,3,multiple_choice,exercise,159,Where are the Petronas Towers?,Kyoto|Delhi|Beijing|Kuala Lumpur,3,photos/petronas-towers-3.jpg,,"They stand in the center of Kuala Lumpur, Malaysia."
+160,3,multiple_choice,exercise,159,Where are the Petronas Towers?,Singapore|Hong Kong|Jakarta|Kuala Lumpur,3,photos/petronas-towers-3.jpg,,"They stand in the center of Kuala Lumpur, Malaysia."
 161,3,true_false,exercise,159,The Petronas Towers are single skyscrapers.,,false,photos/petronas-towers-4.jpg,,False. Two identical 88-floor towers are joined by a bridge at floors 41 and 42.
 162,3,true_false,exercise,159,The Petronas Towers were the tallest until 2004.,,true,photos/petronas-towers-1.jpg,,"True. Finished in 1998, they held the record until Taipei 101 passed them in 2004."
 163,3,true_false,exercise,159,A glass bridge joins the Petronas Towers high up.,,true,photos/petronas-towers-2.jpg,,True. The two-storey sky bridge lets people walk from one tower to the other.
 164,3,multiple_choice,exercise,159,Floors in each Petronas Tower: ___,58|128|88,2,photos/petronas-towers-10.jpg,,Each tower has 88 floors above ground.
 165,3,multiple_choice,exercise,173,Uluru is sacred to a people called the ___.,Anangu|Maori|Inuit,0,photos/uluru-3.jpg,,"Uluru is sacred to the Anangu, its traditional owners. A monolith is one enormous block of stone."
 166,3,true_false,preview,167,The Sydney Opera House is in Australia.,,true,photos/sydney-opera-house-1.jpg,,True. The Sydney Opera House is in Australia.
-167,3,multiple_choice,main,,Name this landmark.,Lotus Temple|Taj Mahal|Sagrada Família|Opera House,3,photos/sydney-opera-house-2.jpg,,The Sydney Opera House is a performing arts center with white shell-shaped roofs beside the harbour. It is in Australia.
+167,3,multiple_choice,main,,Name this landmark.,Lotus Temple|Taj Mahal|Sagrada Família|Opera House,3,photos/sydney-opera-house-2.jpg,,The Sydney Opera House is an Australian arts center with white sail-shaped roofs.
 168,3,multiple_choice,exercise,167,Where is this opera house?,Sydney|Tokyo|Seoul|Beijing,0,photos/sydney-opera-house-3.jpg,,It stands on Bennelong Point in Sydney Harbour.
 169,3,select_blank,exercise,167,The Opera House architect came from ___.,Spain|Denmark|Italy,1,photos/sydney-opera-house-5.jpg,,"Danish architect Jorn Utzon designed it, and it opened in 1973."
 170,3,true_false,exercise,167,The Opera House opened in 2003.,,false,photos/sydney-opera-house-1.jpg,,"False. The building took 14 years, and Queen Elizabeth II opened it in 1973."
-171,3,select_blank,exercise,167,The Sydney Opera House sits on ___ Harbour.,Pearl|Victoria|Sydney,2,photos/sydney-opera-house-2.jpg,,It stands on a point of land that sticks out into the harbour.
+171,3,select_blank,exercise,167,This famous opera house sits on ___ Harbour.,Pearl|Victoria|Sydney,2,photos/sydney-opera-house-2.jpg,,It stands on a point of land that sticks out into the harbour.
 172,3,true_false,preview,173,Uluru is in central Australia.,,true,photos/uluru-1.jpg,,True. Uluru is in central Australia.
 173,3,multiple_choice,main,,What is this landmark?,Table Mountain|Half Dome|Uluru|Devils Tower,2,photos/uluru-2.jpg,,"Uluru is a giant red sandstone rock rising from the desert of central Australia, sacred to the Anangu."
-174,3,multiple_choice,exercise,173,Where is Uluru?,"Delhi, India|Yulara, Australia|Hanoi, Vietnam|Beijing, China",1,photos/uluru-10.jpg,,"It stands in the Northern Territory, in the middle of Australia, next to the small town of Yulara."
-175,3,select_blank,exercise,173,Uluru is sacred to the ___ people.,Maori|Anangu|Inuit,1,photos/uluru-1.jpg,,The Anangu have lived around Uluru for tens of thousands of years.
+174,3,multiple_choice,exercise,173,Where is Uluru?,"Windhoek, Namibia|Yulara, Australia|Marrakech, Morocco|Santiago, Chile",1,photos/uluru-10.jpg,,"It stands in the Northern Territory, in the middle of Australia, next to the small town of Yulara."
+175,3,select_blank,exercise,173,Uluru is made of red ___.,marble|sandstone|granite,1,photos/uluru-1.jpg,,Uluru is a giant sandstone monolith; iron in the rock makes it glow red at sunrise and sunset.
 176,3,true_false,exercise,173,Uluru rises about 348 meters above the ground.,,true,photos/uluru-1.jpg,,True. It rises 348 meters above the plain. Iron in the rock makes it glow red at sunset.
 177,3,true_false,exercise,173,Uluru is a huge block of sandstone.,,true,photos/uluru-2.jpg,,"True. Most of this red rock is hidden underground, like the tip of an iceberg."
 178,4,true_false,preview,179,The Great Pyramid is in Egypt.,,true,photos/great-pyramid-of-giza-1.jpg,,True. The Great Pyramid is in Egypt.
@@ -192,14 +192,14 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 192,4,multiple_choice,exercise,191,Where is Abu Simbel?,"Amman, Jordan|Istanbul, Turkey|Arusha, Tanzania|Aswan, Egypt",3,photos/abu-simbel-3.jpg,,"It lies on the Nile in southern Egypt, south of the city of Aswan, near the Sudan border."
 193,4,select_blank,exercise,191,Abu Simbel honors Pharaoh ___.,Tutankhamun|Cleopatra|Ramesses II,2,photos/abu-simbel-4.jpg,,"Ramesses II had the temples cut into the cliff about 3,300 years ago."
 194,4,true_false,exercise,191,Abu Simbel was moved to escape a fire.,,false,photos/abu-simbel-1.jpg,,"False. In the 1960s the Aswan High Dam threatened it, so workers moved it block by block."
-195,4,select_blank,exercise,191,Abu Simbel was built for Pharaoh ___.,Ramesses|Tutankhamun|Cleopatra,0,photos/abu-simbel-10.jpg,,"Ramesses II built the temples about 3,200 years ago, cutting them into a sandstone cliff beside the Nile."
+195,4,select_blank,exercise,191,Abu Simbel is carved into a ___ cliff.,sandstone|marble|granite,0,photos/abu-simbel-10.jpg,,"Workers cut the two temples directly into a sandstone cliff beside the Nile about 3,200 years ago."
 196,4,true_false,preview,197,Petra is in Jordan.,,true,photos/petra-1.jpg,,True. Petra is in Jordan.
 197,4,multiple_choice,main,,Which landmark is shown?,Abu Simbel|Petra|Machu Picchu|Angkor Wat,1,photos/petra-2.jpg,,Petra is an ancient city carved into rose-red rock in Jordan by the Nabataean people.
 198,4,multiple_choice,exercise,197,Where is Petra?,"Cairo, Egypt|Istanbul, Turkey|Arusha, Tanzania|Ma'an, Jordan",3,photos/petra-3.jpg,,"It lies in a desert valley in the Ma'an region of southern Jordan, beside the town of Wadi Musa."
 199,4,select_blank,exercise,197,Petra was carved by the ___.,Romans|Nabataeans|Egyptians,1,photos/petra-4.jpg,,"The Nabataeans, clever desert traders, made it their capital over 2,000 years ago."
 200,4,true_false,exercise,197,Petra's rock glows green at sunset.,,false,photos/petra-1.jpg,,"False. Its sandstone has a pink-red glow, so Petra is called the Rose City."
 201,4,true_false,exercise,197,Petra's most famous building is the Library.,,false,photos/petra-2.jpg,,False. The Treasury has a huge carved front that glows pink at sunrise.
-202,4,multiple_choice,exercise,197,Which of these has a big dome?,Petra|Burj Khalifa|Hagia Sophia,2,photos/hagia-sophia-4.jpg,,A dome is a round roof shaped like half a ball.
+202,4,multiple_choice,exercise,197,Hagia Sophia is famous for its huge ___.,tower|gate|dome,2,photos/hagia-sophia-4.jpg,,A dome is a round roof shaped like half a ball.
 203,4,true_false,preview,204,Hagia Sophia is in Istanbul.,,true,photos/hagia-sophia-1.jpg,,True. Hagia Sophia is in Istanbul.
 204,4,multiple_choice,main,,Can you name this landmark?,Sagrada Família|Hagia Sophia|Taj Mahal|Potala Palace,1,photos/hagia-sophia-2.jpg,,"Hagia Sophia is a great domed building in Istanbul, built as a church in the year 537."
 205,4,multiple_choice,exercise,204,Where is Hagia Sophia?,"Cairo, Egypt|Amman, Jordan|Istanbul, Turkey|Arusha, Tanzania",2,photos/hagia-sophia-10.jpg,,"It stands in the old city of Istanbul, Turkey."
@@ -215,18 +215,18 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 215,4,true_false,exercise,211,The Burj Khalifa has over 260 floors.,,false,photos/burj-khalifa-2.jpg,,"False. It has 163 floors, and a lift reaches the viewing deck in about a minute."
 216,4,match_pairs,exercise,211,Match each one to its fact.,Petra↔Jordan|Hagia Sophia↔Turkey|Burj Khalifa↔Dubai,,,,Each one goes with its fact.
 217,4,true_false,preview,218,Mount Kilimanjaro is in Tanzania.,,true,photos/mount-kilimanjaro-1.jpg,,True. Mount Kilimanjaro is in Tanzania.
-218,4,multiple_choice,main,,Which landmark is this?,Mount Everest|Kilimanjaro|Matterhorn|Denali,1,photos/mount-kilimanjaro-2.jpg,,"Mount Kilimanjaro is Africa's highest mountain, a volcano with a snowy peak near the equator. It is in Tanzania."
+218,4,multiple_choice,main,,Which landmark is this?,Mount Everest|Kilimanjaro|Matterhorn|Denali,1,photos/mount-kilimanjaro-2.jpg,,Mount Kilimanjaro in Tanzania is Africa's highest mountain and a snowy volcano.
 219,4,multiple_choice,exercise,218,Where is Kilimanjaro?,"Cairo, Egypt|Amman, Jordan|Moshi, Tanzania|Istanbul, Turkey",2,photos/mount-kilimanjaro-3.jpg,,"It rises from the plains of northern Tanzania, above the town of Moshi."
 220,4,select_blank,exercise,218,Kilimanjaro is the highest mountain in ___.,Asia|Europe|Africa,2,photos/mount-kilimanjaro-4.jpg,,"Its top, Uhuru Peak, is 5,895 meters above sea level."
 221,4,true_false,exercise,218,Kilimanjaro is a glacier.,,false,photos/mount-kilimanjaro-1.jpg,,"False. It has three volcanic cones. The tallest, Kibo, is dormant."
-222,4,select_blank,exercise,218,Kilimanjaro's snow is slowly ___.,melting|growing|falling,0,photos/mount-kilimanjaro-10.jpg,,"Its glaciers have shrunk a lot in the last century. Even near the equator, its top is covered in snow and ice."
+222,4,select_blank,exercise,218,Kilimanjaro's snow is slowly ___.,melting|growing|thickening,0,photos/mount-kilimanjaro-10.jpg,,"Its glaciers have shrunk a lot in the last century. Even near the equator, its top is covered in snow and ice."
 223,4,multiple_choice,exercise,218,Kilimanjaro is in the country of ___.,Egypt|Tanzania|Kenya,1,photos/mount-kilimanjaro-11.jpg,,"Kilimanjaro, in Tanzania, is a volcano. Volcanoes can burst out hot melted rock."
 224,4,true_false,preview,225,Victoria Falls is in southern Africa.,,true,photos/victoria-falls-1.jpg,,True. Victoria Falls is in southern Africa.
 225,4,multiple_choice,main,,Name this landmark.,Yosemite Falls|Iguazu Falls|Victoria Falls|Angel Falls,2,photos/victoria-falls-2.jpg,,"Victoria Falls is a huge waterfall on the Zambezi River, on the border of Zambia and Zimbabwe. It is in Africa."
-226,4,select_blank,exercise,225,Locals call Victoria Falls the smoke that ___.,rises|thunders|sings,1,photos/victoria-falls-3.jpg,,"Its local name means the smoke that thunders, after the loud roar and rising mist. It lies between Zambia and Zimbabwe."
+226,4,select_blank,exercise,225,Locals call Victoria Falls the smoke that ___.,rises|thunders|sings,1,photos/victoria-falls-3.jpg,,"Its local name means the smoke that thunders, for its loud roar and rising mist."
 227,4,true_false,exercise,225,Victoria Falls was named after Queen Elizabeth.,,false,photos/victoria-falls-4.jpg,,False. Explorer David Livingstone named it in 1855 for the British queen.
 228,4,true_false,exercise,225,Victoria Falls' local name means smoke that thunders.,,true,photos/victoria-falls-1.jpg,,"True. Mosi-oa-Tunya means the smoke that thunders, from its roaring spray."
-229,4,select_blank,exercise,225,Victoria Falls lies between Zambia and ___.,Zimbabwe|Kenya|Egypt,0,photos/victoria-falls-10.jpg,,The Zambezi River forms the border between the two countries and drops over the falls.
+229,4,select_blank,exercise,225,Victoria Falls lies between Zambia and ___.,Zimbabwe|Botswana|Namibia,0,photos/victoria-falls-10.jpg,,The Zambezi River forms the border between the two countries and drops over the falls.
 230,4,true_false,preview,231,Table Mountain is in Cape Town.,,true,photos/table-mountain-1.jpg,,True. Table Mountain is in Cape Town.
 231,4,multiple_choice,main,,What is this landmark?,Sugarloaf Mountain|Table Mountain|Mount Kenya|Mont Blanc,1,photos/table-mountain-3.jpg,,Table Mountain is a flat-topped mountain that rises above Cape Town in South Africa.
 232,4,multiple_choice,exercise,231,Where is Table Mountain?,Cairo|Arusha|Amman|Cape Town,3,photos/table-mountain-4.jpg,,"It overlooks Cape Town, South Africa, and the Atlantic coast."
@@ -249,7 +249,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 249,5,true_false,preview,250,A leopard has spotted fur.,,true,photos/leopard-1.jpg,,True. A leopard has spotted fur.
 250,5,multiple_choice,main,,What animal is this?,Cheetah|Tiger|Leopard|Jaguar,2,photos/leopard-2.jpg,,The leopard is a spotted big cat that climbs trees and hides its food in the branches.
 251,5,select_blank,exercise,250,A Leopard has ___.,spots|stripes|scales,0,,,It lives in forests and grasslands across Africa and Asia.
-252,5,select_blank,exercise,250,Leopards hunt mostly at ___.,night|noon|dawn,0,photos/leopard-4.jpg,,Leopards hunt mostly at night and are very good at hiding. They drag prey up trees to keep it safe from lions and hyenas.
+252,5,select_blank,exercise,250,Leopards hunt mostly at ___.,night|noon|dawn,0,photos/leopard-4.jpg,,Leopards hunt mainly at night and haul prey into trees away from lions.
 253,5,true_false,exercise,250,A black leopard is called a tiger.,,false,photos/leopard-1.jpg,,False. Black leopards are called black panthers. Their spots are still faintly visible.
 254,5,match_pairs,exercise,250,Match each one to its fact.,Lion↔lives in Africa|Tiger↔lives in Asia|Leopard↔has spots,,,,Each one goes with its fact.
 255,5,true_false,preview,256,The cheetah is the fastest land animal.,,true,photos/cheetah-1.jpg,,True. The cheetah is the fastest land animal.
@@ -261,7 +261,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 261,5,select_blank,exercise,256,A herbivore eats only ___.,meat|fish|plants,2,,,A herbivore eats only plants.
 262,5,select_blank,exercise,256,A savanna is a warm ___.,forest|grassland|desert,1,,,A savanna is a warm grassland with a few trees.
 263,5,true_false,preview,264,The elephant is the largest land animal.,,true,photos/elephant-1.jpg,,True. The elephant is the largest land animal.
-264,5,select_blank,main,,An elephant's tusks are long ___.,teeth|horns|bones,0,photos/elephant-2.jpg,,"The elephant is the largest land animal. It uses its long trunk to eat, drink and greet. A baby elephant grows inside its mother for about 22 months."
+264,5,select_blank,main,,An elephant's tusks are long ___.,teeth|horns|bones,0,photos/elephant-2.jpg,,Elephant tusks are giant upper incisor teeth made of ivory that grow for life.
 265,5,select_blank,exercise,264,The largest land animal is the ___.,Elephant|Giraffe|Lion,0,,,African elephants live on savannas and in forests; Asian elephants live in Asia.
 266,5,true_false,exercise,264,A baby elephant grows for 22 months.,,true,photos/elephant-4.jpg,,True. Elephants have the longest pregnancy of any land animal.
 267,5,true_false,exercise,264,An elephant's big ears help it stay cool.,,true,photos/elephant-1.jpg,,True. Flapping the huge ears cools the blood and keeps the elephant from overheating.
@@ -292,7 +292,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 292,5,match_pairs,exercise,287,Match each one to its fact.,Zebra↔has stripes|Gorilla↔lives in Africa|Polar Bear↔lives in the Arctic,,,,Each one goes with its fact.
 293,6,true_false,preview,294,The bald eagle is a US symbol.,,true,photos/bald-eagle-1.jpg,,True. The bald eagle is a US symbol.
 294,6,select_blank,main,,A bald eagle mainly eats ___.,rabbits|fish|snakes,1,photos/bald-eagle-2.jpg,,"The bald eagle is a large bird of prey with a white head, and the national bird of the United States."
-295,6,select_blank,exercise,294,The bald eagle is not really ___.,brown|bald|big,1,photos/bald-eagle-3.jpg,,Its head is covered in white feathers; 'bald' comes from an old word for white. It became the national bird on the country's Great Seal in 1782.
+295,6,select_blank,exercise,294,The bald eagle is not really ___.,brown|bald|big,1,photos/bald-eagle-3.jpg,,Its head has white feathers; 'bald' comes from an old English word for white.
 296,6,true_false,exercise,294,A bald eagle's wingspan can top 2 meters.,,true,photos/bald-eagle-4.jpg,,True. Its wings can stretch over 2 meters across.
 297,6,select_blank,exercise,294,Bald eagles build huge ___.,dens|burrows|nests,2,photos/bald-eagle-1.jpg,,Some nests weigh more than a ton and are reused for many years.
 298,6,select_blank,exercise,294,A bird of prey ___ other animals.,feeds|hunts|greets,1,,,A bird of prey hunts with sharp claws.
@@ -303,13 +303,13 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 303,6,select_blank,exercise,300,An owl cannot move its ___.,toes|eyes|eyelids,1,photos/owl-1.jpg,,"Its eyes are fixed in place, so it turns its whole head instead."
 304,6,true_false,preview,305,A hummingbird can hover in the air.,,true,photos/hummingbird-1.jpg,,True. A hummingbird can hover in the air.
 305,6,multiple_choice,main,,What bird is this?,Sunbird|Kingfisher|Hummingbird|Swallow,2,photos/hummingbird-2.jpg,,Hummingbirds are tiny birds that hover in front of flowers and sip nectar with long beaks.
-306,6,select_blank,exercise,305,A hummingbird's heart beats very ___.,fast|slow|quietly,0,photos/hummingbird-3.jpg,,A hummingbird's heart beats over a thousand times a minute. They live only in the Americas.
-307,6,select_blank,exercise,305,Hummingbird wingbeats per second: ___,5|50|500,1,photos/hummingbird-4.jpg,,"Fast wing beats let it hover, and even fly backwards."
+306,6,select_blank,exercise,305,A hummingbird's heart beats very ___.,fast|slowly|rarely,0,photos/hummingbird-3.jpg,,A hummingbird's heart beats over a thousand times a minute. They live only in the Americas.
+307,6,select_blank,exercise,305,Hummingbird wing beats per second: ___,5|50|500,1,photos/hummingbird-4.jpg,,"Fast wing beats let it hover, and even fly backwards."
 308,6,true_false,exercise,305,Hummingbirds drink nectar from flowers.,,true,photos/hummingbird-1.jpg,,True. They sip sugary nectar and also eat tiny insects.
-309,6,select_blank,exercise,305,A hummingbird can fly ___.,underwater|upside down|backwards,2,photos/hummingbird-10.jpg,,"It can even fly backwards, thanks to its fast, flexible wings."
+309,6,select_blank,exercise,305,A hummingbird can fly ___.,at night|in flocks|backwards,2,photos/hummingbird-10.jpg,,"It can even fly backwards, thanks to its fast, flexible wings."
 310,6,match_pairs,exercise,305,Match each one to its fact.,Bald Eagle↔US symbol|Owl↔hunts at night|Hummingbird↔can hover,,,,Each one goes with its fact.
 311,6,true_false,preview,312,Penguins cannot fly but swim well.,,true,photos/penguin-1.jpg,,True. Penguins cannot fly but swim well.
-312,6,select_blank,main,,Emperor penguins live in ___.,the Arctic|Antarctica|Canada,1,photos/penguin-2.jpg,,"Penguins are flightless birds that swim fast, using their wings like flippers."
+312,6,select_blank,main,,Emperor penguins live in ___.,the Arctic|Antarctica|Greenland,1,photos/penguin-2.jpg,,Emperor penguins live on Antarctica's frozen coast and sea ice.
 313,6,select_blank,exercise,312,A penguin is a bird that cannot ___.,fly|swim|lay eggs|jump,0,photos/penguin-3.jpg,,Most penguins live in the southern half of the world.
 314,6,true_false,exercise,312,A male emperor keeps the egg on his feet.,,true,photos/penguin-1.jpg,,"True. He balances the egg on his feet, under a fold of skin, for about two months."
 315,6,select_blank,exercise,312,A group of penguins is called a ___.,colony|herd|pride,0,photos/penguin-1.jpg,,Thousands may huddle together in one colony to stay warm.
@@ -325,7 +325,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 325,6,select_blank,main,,Peacocks fan their tails to attract a ___.,bait|mate|group,1,photos/peacock-2.jpg,,"The peacock is a bird whose male spreads a huge, eye-spotted tail to attract a mate."
 326,6,select_blank,exercise,325,A peacock fans its tail to attract a ___.,bait|group|mate,2,photos/peacock-1.jpg,,Males fan their tails to impress females. Peafowl come from India and southern Asia.
 327,6,true_false,exercise,325,The peacock is the national bird of India.,,true,photos/peacock-2.jpg,,True. India chose the peacock as its national bird in 1963.
-328,6,select_blank,exercise,325,A female peacock is called a ___.,peahen|peachick|peafowl,0,photos/peahen-1.jpg,,"Peahens are brown and plain, while the males show off their tails."
+328,6,select_blank,exercise,325,A female peacock is called a ___.,peahen|peachick|pullet,0,photos/peahen-1.jpg,,"Peahens are brown and plain, while the males show off their tails."
 329,6,match_pairs,exercise,325,Match each one to its fact.,"Penguin↔swims, cannot fly|Ostrich↔biggest bird|Peacock↔fans its tail",,,,Each one goes with its fact.
 330,6,true_false,preview,331,Flamingos are pink and stand on one leg.,,true,photos/flamingo-2.jpg,,True. Flamingos are pink and stand on one leg.
 331,6,select_blank,main,,A flamingo's pink color comes from its ___.,food|sunlight|water,0,photos/flamingo-5.jpg,,"Flamingos are tall, pink wading birds that feed in shallow lakes, often resting on one leg."
@@ -340,21 +340,21 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 340,6,select_blank,exercise,337,A parrot has ___ toes on each foot.,two|four|six,1,photos/parrot-1.jpg,,"Two toes point forward and two point back, which helps it grip branches."
 341,6,true_false,preview,342,The toucan has a huge colorful beak.,,true,photos/toucan-1.jpg,,True. The toucan has a huge colorful beak.
 342,6,multiple_choice,main,,What bird is this?,Toucan|Parrot|Hornbill|Puffin,0,photos/toucan-2.jpg,,"The toucan is a tropical bird with a huge, colorful beak that is surprisingly light."
-343,6,select_blank,exercise,342,A toucan lives in the ___.,savanna|rainforest|desert,1,photos/toucan-3.jpg,,Toucans live in the rainforests of Central and South America.
+343,6,select_blank,exercise,342,A toucan lives in the ___.,grassland|rainforest|mountain,1,photos/toucan-3.jpg,,Toucans live in the rainforests of Central and South America.
 344,6,select_blank,exercise,342,A toucan's big beak is surprisingly ___.,light|heavy|soft,0,photos/toucan-4.jpg,,"Inside, the beak is hollow like a sponge, so it weighs very little."
 345,6,true_false,exercise,342,Toucans use their beak to reach fruit.,,true,photos/toucan-1.jpg,,True. The long beak picks fruit from thin branches that cannot hold the bird's weight.
 346,6,true_false,exercise,342,Toucans live in tropical rainforests.,,true,photos/toucan-2.jpg,,True. They nest in tree holes high in the rainforests of Central and South America.
 347,6,match_pairs,exercise,342,Match each one to its fact.,"Flamingo↔pink, one leg|Parrot↔copies speech|Toucan↔huge colorful beak",,,,Each one goes with its fact.
 348,7,true_false,preview,349,The blue whale is the biggest animal.,,true,photos/blue-whale-1.jpg,,True. The blue whale is the biggest animal.
-349,7,select_blank,main,,A whale's heart is the size of a ___.,small car|bicycle|football,0,photos/blue-whale-2.jpg,,"The blue whale is the biggest animal that has ever lived, up to about 30 meters long."
+349,7,select_blank,main,,Blue whale hearts are the size of a ___.,small car|bicycle|football,0,photos/blue-whale-2.jpg,,"The blue whale is the biggest animal that has ever lived, up to about 30 meters long."
 350,7,select_blank,exercise,349,The Blue Whale is the biggest ___ ever.,fish|animal|bird,1,photos/blue-whale-3.jpg,,Blue whales swim in oceans all over the world.
 351,7,true_false,exercise,349,Blue whales eat tiny krill.,,true,photos/blue-whale-4.jpg,,True. In feeding season a blue whale eats about four tons of krill a day.
-352,7,select_blank,exercise,349,A whale's tongue weighs as much as one ___.,sheep|horse|elephant,2,photos/blue-whale-1.jpg,,"The blue whale is the biggest animal that has ever lived. Its tongue alone can weigh about three tons, as much as an elephant."
+352,7,select_blank,exercise,349,A whale's tongue weighs as much as one ___.,sheep|horse|elephant,2,photos/blue-whale-1.jpg,,"A blue whale's tongue weighs around three tons, about as much as an elephant."
 353,7,select_blank,exercise,349,A marine mammal lives in the ___.,river|sea|lake,1,,,Whales and dolphins are marine mammals.
 354,7,select_blank,exercise,349,Migration is a long yearly ___.,rest|hunt|trip,2,,,"Animals migrate to find food, warmth or a place for babies."
 355,7,true_false,preview,356,Dolphins are clever marine mammals.,,true,photos/dolphin-1.jpg,,True. Dolphins are clever marine mammals.
 356,7,select_blank,main,,Dolphins find food using ___.,echoes|sight|smell,0,photos/dolphin-2.jpg,,"Dolphins are clever, playful marine mammals that talk to each other with clicks and whistles."
-357,7,select_blank,exercise,356,A dolphin is very ___.,clever|slow|clumsy,0,photos/dolphin-3.jpg,,"Dolphins live in oceans around the world, and a few in rivers."
+357,7,select_blank,exercise,356,A dolphin is very ___.,clever|solitary|silent,0,photos/dolphin-3.jpg,,"Dolphins live in oceans around the world, and a few in rivers."
 358,7,true_false,exercise,356,Dolphins breathe through a gill.,,false,photos/dolphin-4.jpg,,"False. Air goes in through the blowhole on top of the head, so they must surface."
 359,7,select_blank,exercise,356,A sleeping dolphin keeps half its ___ awake.,eyes|brain|lungs,1,photos/dolphin-1.jpg,,This lets it keep breathing and watching for danger.
 360,7,true_false,preview,361,The great white is a top ocean hunter.,,true,photos/great-white-shark-1.jpg,,True. The great white is a top ocean hunter.
@@ -372,7 +372,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 372,7,select_blank,exercise,368,An invertebrate has no ___.,legs|skin|backbone,2,,,An invertebrate is an animal with no backbone.
 373,7,true_false,preview,374,A jellyfish has no brain.,,true,photos/jellyfish-1.jpg,,True. A jellyfish has no brain.
 374,7,select_blank,main,,A jellyfish is about ___ percent water.,95|50|5,0,photos/jellyfish-2.jpg,,"Jellyfish are soft, see-through sea animals with stinging tentacles. They have no brain, heart or bones."
-375,7,select_blank,exercise,374,Jellyfish tentacles can ___.,bite|sting|squeeze,1,photos/jellyfish-3.jpg,,"Jellyfish drift in oceans everywhere, from the surface to the deep."
+375,7,select_blank,exercise,374,Jellyfish tentacles can ___.,grip|sting|shock,1,photos/jellyfish-3.jpg,,"Jellyfish drift in oceans everywhere, from the surface to the deep."
 376,7,true_false,exercise,374,A jellyfish has no tentacles.,,false,photos/jellyfish-4.jpg,,"False. A jellyfish has no brain, heart or bones. Simple nerves sense the water around it."
 377,7,select_blank,exercise,374,A group of jellyfish is called a ___.,school|pod|bloom,2,photos/jellyfish-1.jpg,,Thousands of jellyfish can gather in one huge bloom.
 378,7,true_false,preview,379,A sea turtle lays eggs on beaches.,,true,photos/sea-turtle-1.jpg,,True. A sea turtle lays eggs on beaches.
@@ -385,28 +385,28 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 385,7,true_false,preview,386,A male seahorse carries the eggs.,,true,photos/seahorse-1.jpg,,True. A male seahorse carries the eggs.
 386,7,multiple_choice,main,,Which animal is this?,Seahorse|Sea Lion|Shrimp|Octopus,0,photos/seahorse-2.jpg,,The seahorse is a small fish with a horse-shaped head. The male carries the babies in a pouch.
 387,7,select_blank,exercise,386,A male seahorse carries the ___.,food|eggs|shells,1,photos/seahorse-3.jpg,,"Seahorses live in shallow, warm seas among sea plants and coral."
-388,7,select_blank,exercise,386,A seahorse is a kind of ___.,horse|fish|shrimp,1,photos/seahorse-4.jpg,,"Despite its shape it is a fish, and it swims upright."
+388,7,select_blank,exercise,386,A seahorse is a kind of ___.,squid|fish|shrimp,1,photos/seahorse-4.jpg,,"Despite its shape it is a fish, and it swims upright."
 389,7,true_false,exercise,386,Seahorses hold on with their tails.,,true,photos/seahorse-1.jpg,,True. They wrap their curly tails around sea plants so currents do not sweep them away.
 390,7,true_false,exercise,386,A baby seahorse is called a fry.,,true,photos/seahorse-2.jpg,,True. The father gives birth to hundreds of tiny fry at once.
 391,7,select_blank,exercise,386,A coral reef is built by ___.,waves|fish|tiny animals,2,,,Tiny sea animals called corals build a reef.
 392,7,true_false,preview,393,Clownfish live among sea anemones.,,true,photos/clownfish-1.jpg,,True. Clownfish live among sea anemones.
 393,7,multiple_choice,main,,Name this animal.,Seahorse|Octopus|Clownfish|Jellyfish,2,photos/clownfish-2.jpg,,The clownfish is a small orange and white fish that lives safely among the stinging tentacles of a sea anemone.
-394,7,select_blank,exercise,393,Some clownfish change from male to ___.,female|neutral|both-gender,0,photos/clownfish-3.jpg,,"A group of clownfish has one big female; if she dies, the biggest male becomes female. They live on warm coral reefs."
+394,7,select_blank,exercise,393,"When the female dies, the top male clownfish ___.",becomes female|swims away|changes color,0,photos/clownfish-3.jpg,,"A clownfish group has one female; if she dies, the biggest male becomes female."
 395,7,select_blank,exercise,393,A clownfish is protected from anemone ___.,bites|stings|claws,1,photos/clownfish-4.jpg,,A special coating of slime protects them from the anemone's stings.
-396,7,true_false,exercise,393,Clownfish are all born blue.,,false,photos/clownfish-1.jpg,,False. The biggest fish in a group changes into a female.
+396,7,true_false,exercise,393,Clownfish are all born blue.,,false,photos/clownfish-1.jpg,,"False. Clownfish are orange and white, and are born male; the biggest one changes into a female."
 397,7,true_false,exercise,393,A clownfish is about 100 cm long.,,false,photos/clownfish-2.jpg,,"False. It is a small fish, so the anemone's tentacles make a safe home."
 398,7,true_false,preview,399,A manta ray glides like a bird.,,true,photos/manta-ray-1.jpg,,True. A manta ray glides like a bird.
 399,7,multiple_choice,main,,What animal is this?,Manta Ray|Seahorse|Jellyfish|Blue Whale,0,photos/manta-ray-2.jpg,,"The manta ray is a giant ray that glides through the sea by flapping its wide, wing-like fins."
-400,7,select_blank,exercise,399,A Manta Ray glides like a ___.,snail|bird|crab,1,photos/manta-ray-5.jpg,,Manta rays live in warm oceans around the world.
+400,7,select_blank,exercise,399,A manta ray glides like a ___.,shark|bird|seal,1,photos/manta-ray-5.jpg,,Manta rays live in warm oceans around the world.
 401,7,true_false,exercise,399,A giant manta can be 20 meters wide.,,false,photos/manta-ray-4.jpg,,False. It can measure up to seven meters from wingtip to wingtip.
 402,7,true_false,exercise,399,Mantas eat tiny floating animals called plankton.,,true,photos/manta-ray-1.jpg,,True. A manta swims with its mouth open to filter plankton from the water.
 403,7,true_false,exercise,399,"Unlike stingrays, a manta ray has no stinger.",,true,photos/manta-ray-2.jpg,,"True. A manta cannot sting, so it is harmless to people."
 404,7,match_pairs,exercise,399,Match each one to its fact.,"Seahorse↔male carries the eggs|Clownfish↔lives in anemones|Manta Ray↔huge, glides like wings",,,,Each one goes with its fact.
 405,8,true_false,preview,406,Crocodiles live in rivers and swamps.,,true,photos/crocodile-1.jpg,,True. Crocodiles live in rivers and swamps.
-406,8,select_blank,main,,A crocodile lays its eggs on ___.,water|cliffs|land,2,photos/crocodile-2.jpg,,"Crocodiles are large reptiles with powerful jaws that live in rivers, lakes and swamps in warm places."
-407,8,select_blank,exercise,406,A crocodile is a ___.,fish|mammal|reptile,2,photos/crocodile-3.jpg,,"Crocodiles are reptiles, cold-blooded animals with scaly skin. They live in warm parts of Africa, Asia, Australia and the Americas."
+406,8,multiple_choice,main,,Where does a crocodile lay its eggs?,underwater|in trees|on land,2,photos/crocodile-2.jpg,,"Crocodiles are large reptiles with powerful jaws that live in rivers, lakes and swamps in warm places."
+407,8,select_blank,exercise,406,A crocodile is a type of ___.,amphibian|dinosaur|reptile,2,photos/crocodile-3.jpg,,"Crocodiles are cold-blooded reptiles with scaly skin, living in warm waters worldwide."
 408,8,true_false,exercise,406,Big crocodiles can live about 70 years.,,true,photos/crocodile-4.jpg,,True. Large crocodiles can live around 70 years.
-409,8,select_blank,exercise,406,A crocodile has one of the strongest ___.,kicks|bites|tails,1,photos/crocodile-1.jpg,,"A big crocodile can bite with a force of about 3,700 pounds per square inch."
+409,8,select_blank,exercise,406,A crocodile has one of the strongest ___.,claws|bites|legs,1,photos/crocodile-1.jpg,,"A big crocodile can bite with a force of about 3,700 pounds per square inch."
 410,8,select_blank,exercise,406,"A reptile has dry, ___ skin.",scaly|slimy|hairy,0,,,"Reptiles have dry, scaly skin and lay eggs."
 411,8,select_blank,exercise,406,Venom is a kind of ___.,medicine|poison|acid,1,,,Venom is poison injected by a bite or sting.
 412,8,select_blank,exercise,406,Camouflage helps animals ___.,swim|hide|sing,1,,,Camouflage helps an animal blend in.
@@ -424,29 +424,29 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 424,8,true_false,exercise,420,Cobras live in Africa and Asia.,,true,photos/cobra-4.jpg,,True. Most cobras live in the warm parts of Africa and southern Asia.
 425,8,match_pairs,exercise,420,Match each one to its fact.,"Crocodile↔big jaws, lives in rivers|Chameleon↔changes color|Cobra↔venomous snake",,,,Each one goes with its fact.
 426,8,true_false,preview,427,Poison dart frogs are small and colorful.,,true,photos/poison-dart-frog-1.jpg,,True. Poison dart frogs are small and colorful.
-427,8,multiple_choice,main,,Which animal is shown?,Treefrog|Bullfrog|Toad|Poison Dart Frog,3,photos/poison-dart-frog-2.jpg,,"Poison dart frogs are tiny, brightly colored rainforest frogs. Their bright skin warns that they are poisonous."
-428,8,select_blank,exercise,427,A poison dart frog is very ___.,huge|furry|small,2,photos/poison-dart-frog-3.jpg,,Most poison dart frogs are only a few centimeters long. They live in the rainforests of Central and South America.
-429,8,select_blank,exercise,427,Bright colors warn it is ___.,electrical|slippery|poisonous,2,photos/poison-dart-frog-4.jpg,,Its skin carries poison taken from the insects it eats.
+427,8,multiple_choice,main,,Which animal is shown?,Treefrog|Bullfrog|Cane Toad|Dart Frog,3,photos/poison-dart-frog-2.jpg,,"Poison dart frogs are tiny, brightly colored rainforest frogs. Their bright skin warns that they are poisonous."
+428,8,select_blank,exercise,427,A poison dart frog is very ___.,large|heavy|small,2,photos/poison-dart-frog-3.jpg,,"Most poison dart frogs are tiny, measuring just a few centimeters long."
+429,8,select_blank,exercise,427,A dart frog's bright colors warn it is ___.,diseased|injured|poisonous,2,photos/poison-dart-frog-4.jpg,,Its skin carries poison taken from the insects it eats.
 430,8,true_false,exercise,427,A poison dart frog is an amphibian.,,true,photos/poison-dart-frog-1.jpg,,"True. Like all frogs, it starts life in water and has moist skin."
-431,8,select_blank,exercise,427,Poison dart frogs live in ___.,deserts|rainforests|tundras,1,photos/poison-dart-frog-10.jpg,,"They live on the floor of warm, wet rainforests in Central and South America."
+431,8,select_blank,exercise,427,Poison dart frogs live in ___.,grasslands|rainforests|mountains,1,photos/poison-dart-frog-10.jpg,,"They live on the floor of warm, wet rainforests in Central and South America."
 432,8,select_blank,exercise,427,An amphibian starts life in ___.,trees|sand|water,2,,,"Amphibians, such as frogs, start life in water."
 433,8,select_blank,exercise,427,Cold-blooded animals copy the ___ temperature.,outside|inside|food,0,,,A cold-blooded body follows the temperature around it.
 434,8,true_false,preview,435,An axolotl can regrow lost limbs.,,true,photos/axolotl-1.jpg,,True. An axolotl can regrow lost limbs.
 435,8,multiple_choice,main,,Can you name this animal?,Newt|Mudpuppy|Axolotl|Tadpole,2,photos/axolotl-2.jpg,,The axolotl is a salamander that stays in the water all its life and can regrow lost body parts.
-436,8,select_blank,exercise,435,An axolotl is a kind of ___.,lizard|salamander|fish,1,photos/axolotl-5.jpg,,It is a salamander that usually keeps its gills for life.
-437,8,select_blank,exercise,435,Wild axolotls are critically ___.,endangered|common|huge,0,photos/axolotl-4.jpg,,Pollution and the loss of its lakes have left very few wild axolotls.
+436,8,select_blank,exercise,435,An axolotl is a kind of ___.,chameleon|salamander|mudskipper,1,photos/axolotl-5.jpg,,It is a salamander that usually keeps its gills for life.
+437,8,select_blank,exercise,435,Wild axolotls live near the capital of ___.,Mexico|Peru|Guatemala,0,photos/axolotl-4.jpg,,"They are critically endangered. The last wild ones live in the canals of Xochimilco, in Mexico City."
 438,8,true_false,exercise,435,An axolotl breathes through frilly wings.,,false,photos/axolotl-1.jpg,,False. Most salamanders lose their gills as adults. The axolotl keeps its frilly ones.
 439,8,select_blank,exercise,435,Axolotls come from lakes near ___ City.,Mexico|Lima|Madrid,0,photos/axolotl-2.jpg,,Wild axolotls live only in a few canals and lakes near Mexico City.
 440,8,multi_select,exercise,435,Which are reptiles?,Crocodile|Cobra|Axolotl|Poison Dart Frog,0|1,,,Crocodiles and cobras are reptiles.
 441,8,true_false,preview,442,Galápagos tortoises can live over 100 years.,,true,photos/galapagos-tortoise-1.jpg,,True. Galápagos tortoises can live over 100 years.
-442,8,multiple_choice,main,,Which animal is pictured?,Sea Turtle|Snapping Turtle|Galápagos Tortoise|Box Turtle,2,photos/galapagos-tortoise-2.jpg,,The Galápagos tortoise is the largest living tortoise and one of the longest-lived animals in the world. Galápagos tortoises can live over 100 years.
-443,8,select_blank,exercise,442,A Galápagos tortoise can live over 100 ___.,months|years|weeks,1,photos/galapagos-tortoise-3.jpg,,"It lives on the Galápagos Islands, off the coast of Ecuador."
+442,8,multiple_choice,main,,Which animal is pictured?,Sea Turtle|Snapping Turtle|Galápagos Tortoise|Box Turtle,2,photos/galapagos-tortoise-2.jpg,,The Galápagos tortoise is the largest living tortoise and can live over 100 years.
+443,8,select_blank,exercise,442,A Galápagos tortoise can live over 100 ___.,decades|years|centuries,1,photos/galapagos-tortoise-3.jpg,,"It lives on the Galápagos Islands, off the coast of Ecuador."
 444,8,true_false,exercise,442,A Galápagos tortoise can weigh about 4 kg.,,false,photos/galapagos-tortoise-4.jpg,,"False. The biggest males are the heaviest, about as heavy as a small piano."
 445,8,true_false,exercise,442,The Galápagos Islands belong to Ecuador.,,true,photos/galapagos-tortoise-1.jpg,,"True. The islands lie about 1,000 kilometers off Ecuador. Charles Darwin visited in 1835."
 446,8,select_blank,exercise,442,Galápagos tortoises mainly eat ___.,plants|fish|insects,0,,,"They graze on grass, leaves and cactus pads."
 447,8,match_pairs,exercise,442,Match each one to its fact.,"Poison Dart Frog↔tiny, brightly colored|Axolotl↔stays in water, regrows limbs|Galápagos Tortoise↔lives over 100 years",,,,Each one goes with its fact.
 448,8,true_false,preview,449,Monarch butterflies migrate very far.,,true,photos/monarch-butterfly-2.jpg,,True. Monarch butterflies migrate very far.
-449,8,multiple_choice,main,,Which animal is this?,Swallowtail|Blue Morpho|Monarch Butterfly|Painted Lady,2,photos/monarch-butterfly-3.jpg,,"The monarch is an orange and black butterfly. Each autumn, millions fly thousands of kilometers to Mexico."
+449,8,multiple_choice,main,,Which animal is this?,Tiger Swallowtail|Blue Morpho|Monarch Butterfly|Painted Lady,2,photos/monarch-butterfly-3.jpg,,"The monarch is an orange and black butterfly. Each autumn, millions fly thousands of kilometers to Mexico."
 450,8,select_blank,exercise,449,Many monarch butterflies spend winter in ___.,Brazil|Mexico|Egypt,1,photos/monarch-butterfly-4.jpg,,"Each autumn, millions of monarchs fly to the forests of central Mexico for the winter."
 451,8,select_blank,exercise,449,Monarch caterpillars eat only ___ leaves.,oak|milkweed|grass,1,photos/monarch-butterfly-2.jpg,,Milkweed makes the caterpillars taste bad to birds.
 452,8,true_false,exercise,449,A monarch turns into a butterfly inside a chrysalis.,,true,photos/monarch-butterfly-2.jpg,,"True. The caterpillar hangs from a twig and forms a chrysalis. Inside, its body completely changes."
@@ -454,17 +454,17 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 454,8,select_blank,exercise,449,An insect has ___ legs.,six|four|eight,0,,,An insect has six legs and three body parts.
 455,8,select_blank,exercise,449,A caterpillar becomes a ___.,spider|worm|butterfly,2,,,Metamorphosis is a big change in body shape.
 456,8,true_false,preview,457,Honeybees make honey.,,true,photos/honeybee-1.jpg,,True. Honeybees make honey.
-457,8,select_blank,main,,Honeybees show flowers by ___.,singing|dancing|pointing,1,photos/honeybee-5.jpg,,Honeybees live in big colonies. They collect nectar from flowers and turn it into honey.
+457,8,select_blank,main,,Honeybees tell others where flowers are by ___.,singing|dancing|glowing,1,photos/honeybee-5.jpg,,Honeybees live in big colonies. They collect nectar from flowers and turn it into honey.
 458,8,true_false,exercise,457,Each hive has one king.,,false,photos/honeybee-4.jpg,,"False. The queen lays all the eggs, up to 2,000 a day."
-459,8,select_blank,exercise,457,A honeybee dies after using its ___.,wings|antennae|stinger,2,photos/honeybee-1.jpg,,Its barbed stinger stays in the skin and is torn from the bee's body.
+459,8,select_blank,exercise,457,A honeybee dies after using its ___.,jaws|tongue|stinger,2,photos/honeybee-1.jpg,,Its barbed stinger stays in the skin and is torn from the bee's body.
 460,8,true_false,preview,461,A ladybug is red with black spots.,,true,photos/ladybug-1.jpg,,True. A ladybug is red with black spots.
-461,8,select_blank,main,,Ladybugs help gardeners by eating ___.,aphids|roses|carrots,0,photos/ladybug-2.jpg,,The ladybug is a small red beetle with black spots. Gardeners like it because it eats pests.
-462,8,select_blank,exercise,461,A ladybug is a kind of ___.,beetle|bee|fly,0,photos/ladybug-3.jpg,,"Ladybugs are beetles with hard shell-like wings. They live in gardens, fields and forests on every continent except Antarctica."
+461,8,select_blank,main,,Ladybugs help gardeners by eating ___.,aphids|weeds|slugs,0,photos/ladybug-2.jpg,,The ladybug is a small red beetle with black spots. Gardeners like it because it eats pests.
+462,8,select_blank,exercise,461,A ladybug is a kind of ___.,beetle|bee|fly,0,photos/ladybug-3.jpg,,"Ladybugs are beetles with hard wing covers, found on every continent except Antarctica."
 463,8,true_false,exercise,461,A ladybug is a kind of beetle.,,true,photos/ladybug-4.jpg,,"True. It has six legs and hard wing covers, like all beetles."
 464,8,true_false,exercise,461,A ladybug's bright red warns birds it tastes bad.,,true,photos/ladybug-1.jpg,,True. Birds learn to avoid the bright red beetles because they taste foul.
 465,8,match_pairs,exercise,461,Match each one to its fact.,Monarch Butterfly↔migrates far|Honeybee↔makes honey|Ladybug↔red with black spots,,,,Each one goes with its fact.
 466,9,true_false,preview,467,The Sun is our star.,,true,photos/sun-1.jpg,,True. The Sun is our star.
-467,9,select_blank,main,,The Sun is about ___ times wider than Earth.,"10|1,000|109",2,photos/sun-2.jpg,,The Sun is the star at the center of our solar system. It is about 109 times wider than Earth. Its light and heat make life on Earth possible.
+467,9,select_blank,main,,The Sun is about ___ times wider than Earth.,"10|1,000|109",2,photos/sun-2.jpg,,"The Sun is the star at our solar system's center, about 109 times wider than Earth, giving light and heat."
 468,9,select_blank,exercise,467,Sunlight reaches Earth in about ___.,8 seconds|8 minutes|8 hours,1,photos/sun-4.jpg,,The Sun is about 150 million kilometers away from Earth.
 469,9,true_false,exercise,467,Sunlight takes about 8 minutes to reach Earth.,,true,photos/sun-1.jpg,,"True. Light travels fast, but the Sun is far away, so its light takes just over 8 minutes."
 470,9,true_false,exercise,467,The Sun is made mostly of hydrogen.,,true,photos/sun-1.jpg,,"True. About three quarters of the Sun is hydrogen gas, which it burns as fuel."
@@ -505,7 +505,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 505,9,multi_select,exercise,500,Which are planets?,Earth|Mars|Sun|Moon,0|1,,,Earth and Mars are planets; the Sun is a star.
 506,9,match_pairs,exercise,500,Match each one to its fact.,Mercury↔closest to the Sun|Venus↔hottest planet|Mars↔the red planet,,,,Each one goes with its fact.
 507,9,true_false,preview,508,Jupiter is the biggest planet.,,true,photos/jupiter-1.jpg,,True. Jupiter is the biggest planet.
-508,9,multiple_choice,main,,What is this?,Saturn|Jupiter|Neptune|Uranus,1,photos/jupiter-2.jpg,,"Jupiter is the biggest planet, a gas giant bigger than all the other planets put together. Its Great Red Spot is a huge storm."
+508,9,multiple_choice,main,,What is this?,Saturn|Jupiter|Neptune|Uranus,1,photos/jupiter-2.jpg,,"Jupiter is the largest planet in our solar system, famous for its Great Red Spot."
 509,9,select_blank,exercise,508,Jupiter's biggest moon is ___.,Titan|Europa|Ganymede,2,photos/jupiter-3.jpg,,"Ganymede is the largest moon in the solar system, bigger than Mercury."
 510,9,true_false,exercise,508,Jupiter's Great Red Spot is a giant volcano.,,false,photos/jupiter-4.jpg,,False. The storm has raged for over 150 years and is about as wide as Earth.
 511,9,true_false,exercise,508,Jupiter has over 90 moons.,,true,photos/jupiter-1.jpg,,"True. Over 90 moons have been counted, including four large ones Galileo found in 1610."
@@ -517,11 +517,11 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 517,9,true_false,exercise,515,Saturn is light enough to melt in water.,,false,photos/saturn-4.jpg,,"False. Saturn is less dense than water, so it would float in a big enough bathtub."
 518,9,true_false,exercise,515,Saturn's biggest moon is Io.,,false,photos/saturn-1.jpg,,False. Titan is bigger than the planet Mercury and has thick orange clouds.
 519,9,true_false,preview,520,Uranus is a pale blue planet.,,true,photos/uranus-1.jpg,,True. Uranus is a pale blue planet.
-520,9,multiple_choice,main,,What is shown here?,Neptune|Saturn|Jupiter|Uranus,3,photos/uranus-2.jpg,,"Uranus is a pale blue planet, an ice giant that looks blue because of methane gas. It spins tipped on its side."
+520,9,multiple_choice,main,,What is shown here?,Neptune|Saturn|Jupiter|Uranus,3,photos/uranus-2.jpg,,Uranus is a pale blue ice giant that spins tilted almost completely on its side.
 521,9,select_blank,exercise,520,Uranus is a pale ___ planet.,red|blue|yellow,1,,,It is the seventh planet from the Sun.
 522,9,true_false,exercise,520,Uranus has 3 faint rings.,,false,photos/uranus-4.jpg,,"False. Uranus has 13 known rings. They are thin and dark, and were found in 1977."
 523,9,true_false,exercise,520,Uranus was discovered in 1781.,,true,photos/uranus-1.jpg,,"True. William Herschel spotted it in 1781, the first planet found in modern times."
-524,9,select_blank,exercise,520,Uranus's moons are named after characters by ___.,Homer|Disney|Shakespeare,2,photos/uranus-10.jpg,,Moons such as Titania and Oberon are named after characters in Shakespeare's plays.
+524,9,select_blank,exercise,520,Uranus's moons are named after characters by ___.,Cervantes|Sophocles|Shakespeare,2,photos/uranus-10.jpg,,Moons such as Titania and Oberon are named after characters in Shakespeare's plays.
 525,9,select_blank,exercise,520,Dwarf planets are too ___ to count.,hot|small|old,1,,,A dwarf planet is round but too small to count as a planet.
 526,9,true_false,preview,527,Neptune is the farthest planet.,,true,photos/neptune-1.jpg,,True. Neptune is the farthest planet.
 527,9,multiple_choice,main,,Which one is this?,Uranus|Jupiter|Saturn|Neptune,3,photos/neptune-2.jpg,,Neptune is a deep blue ice giant. It is the farthest planet from the Sun and has supersonic winds.
@@ -541,13 +541,13 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 541,9,select_blank,exercise,540,The Asteroid Belt lies between Mars and ___.,Saturn|Jupiter|Neptune,1,photos/asteroid-belt-1.jpg,,"Its rocks are far apart, so spacecraft can pass through safely."
 542,9,true_false,exercise,540,The biggest object in the asteroid belt is Mars.,,false,photos/asteroid-belt-4.jpg,,False. Ceres is about 940 kilometers wide and counts as a dwarf planet.
 543,9,true_false,exercise,540,All asteroids together weigh less than the Moon.,,true,photos/asteroid-belt-1.jpg,,True. The belt is mostly empty space.
-544,9,select_blank,exercise,540,The asteroid Ceres is also a ___.,star|dwarf planet|comet,1,photos/asteroid-belt-10.jpg,,Ceres is the biggest object in the asteroid belt and counts as a dwarf planet. Asteroids are leftover chunks of rock and metal from the early solar system.
+544,9,select_blank,exercise,540,The asteroid Ceres is also a ___.,gas giant|dwarf planet|rocky planet,1,photos/asteroid-belt-10.jpg,,Ceres is the largest object in the asteroid belt and is classed as a dwarf planet.
 545,9,select_blank,exercise,540,An asteroid is a small ___ object.,rocky|icy|gassy,0,,,An asteroid is a rocky object circling the Sun.
 546,9,select_blank,exercise,540,A comet is made of ice and ___.,iron|sand|dust,2,,,A comet is a ball of ice and dust with a glowing tail.
 547,9,select_blank,exercise,540,A galaxy holds billions of ___.,moons|comets|stars,2,,,"A galaxy is a giant group of stars, gas and dust."
 548,9,true_false,preview,549,Halley's Comet returns every 76 years.,,true,photos/halley-s-comet-1.jpg,,True. Halley's Comet returns every 76 years.
 549,9,multiple_choice,main,,What is this?,Asteroid Belt|Meteor Shower|Halley's Comet|Shooting Star,2,photos/halley-s-comet-2.jpg,,Halley's Comet is a ball of ice and dust that returns every 76 years and grows a glowing tail near the Sun.
-550,9,select_blank,exercise,549,A comet is made of ice and ___.,glass|dust|iron,1,photos/halley-s-comet-3.jpg,,A comet is a ball of ice and dust that grows a glowing tail near the Sun. Halley's Comet passes Earth about every 76 years.
+550,9,select_blank,exercise,549,Halley's Comet will next return around ___.,2041|2061|2081,1,photos/halley-s-comet-3.jpg,,"Halley's Comet last appeared in 1986 and orbits the Sun about every 76 years, returning around 2061."
 551,9,select_blank,exercise,549,Halley's Comet last appeared in ___.,1986|1886|2016,0,photos/halley-s-comet-5.jpg,,It was seen in 1986 and should return around 2061.
 552,9,true_false,exercise,549,A comet's tail points toward the Sun.,,false,photos/halley-s-comet-1.jpg,,"False. Sunlight and the solar wind, a stream of tiny particles from the Sun, push the gas and dust away."
 553,9,select_blank,exercise,549,Halley's Comet returns about every ___ years.,7|700|76,2,photos/halley-s-comet-2.jpg,,It comes back about every 76 years. We will see it again in 2061.
@@ -560,10 +560,10 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 560,9,match_pairs,exercise,555,Match each one to its fact.,Asteroid Belt↔between Mars and Jupiter|Halley's Comet↔glowing tail|Milky Way↔our galaxy,,,,Each one goes with its fact.
 561,10,true_false,preview,562,Sputnik was the first satellite.,,true,photos/sputnik-1.jpg,,True. Sputnik was the first satellite.
 562,10,multiple_choice,main,,What is this?,Voyager 1|Sputnik|Hubble|Space Station,1,photos/sputnik-2.jpg,,Sputnik 1 was the first artificial satellite. The Soviet Union launched it in 1957.
-563,10,select_blank,exercise,562,Sputnik was launched in ___.,1947|1957|1967,1,photos/sputnik-3.jpg,,Sputnik was a metal ball about 58 centimeters wide. It was launched on 4 October 1957 and began the Space Age.
+563,10,select_blank,exercise,562,Sputnik was launched in ___.,1947|1957|1967,1,photos/sputnik-3.jpg,,"Sputnik launched on October 4, 1957, as the first satellite, starting the Space Age."
 564,10,true_false,exercise,562,Sputnik was launched in 1987.,,false,photos/sputnik-4.jpg,,False. It beeped for about three weeks before its batteries died.
 565,10,true_false,exercise,562,Sputnik was about the size of a beach ball.,,true,photos/sputnik-1.jpg,,True. It was a metal ball 58 centimeters wide.
-566,10,select_blank,exercise,562,Sputnik was launched by the ___.,United States|Soviet Union|Japan,1,photos/sputnik-10.jpg,,Its launch in 1957 started the space race between two rival powers.
+566,10,select_blank,exercise,562,Sputnik was launched by the ___.,United States|Soviet Union|United Kingdom,1,photos/sputnik-10.jpg,,Its launch in 1957 started the space race between two rival powers.
 567,10,select_blank,exercise,562,A satellite circles a ___.,planet|city|mountain,0,,,A satellite is an object circling a planet.
 568,10,select_blank,exercise,562,A telescope makes faraway things look ___.,smaller|darker|closer,2,,,A telescope makes faraway things look closer.
 569,10,select_blank,exercise,562,A space probe is a ___ spacecraft.,crewed|robot|toy,1,,,A space probe studies space and sends back data.
@@ -575,10 +575,10 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 575,10,select_blank,exercise,571,Voyager 1 is now in ___ space.,interstellar|lunar|orbital,0,photos/voyager-1-2.jpg,,In 2012 it left the Sun's bubble and entered the space between the stars.
 576,10,true_false,preview,577,Hubble is a telescope orbiting Earth.,,true,photos/hubble-space-telescope-1.jpg,,True. Hubble is a telescope orbiting Earth.
 577,10,multiple_choice,main,,What is shown here?,James Webb|Voyager 1|Sputnik|Hubble,3,photos/hubble-space-telescope-2.jpg,,The Hubble Space Telescope orbits Earth and takes sharp pictures of far-off stars and galaxies.
-578,10,select_blank,exercise,577,Hubble has photographed space for over 30 ___.,days|hours|years,2,photos/hubble-space-telescope-3.jpg,,"Launched in 1990, it still works today. It circles Earth about 540 kilometers up."
+578,10,select_blank,exercise,577,Hubble has photographed space for over 30 ___.,decades|centuries|years,2,photos/hubble-space-telescope-3.jpg,,"Launched in 1990, it still works today. It circles Earth about 540 kilometers up."
 579,10,select_blank,exercise,577,Hubble was launched in ___.,1960|2010|1990,2,photos/hubble-space-telescope-4.jpg,,Space Shuttle Discovery carried it into orbit in April 1990.
 580,10,true_false,exercise,577,Hubble sees sharply above Earth's atmosphere.,,true,photos/hubble-space-telescope-1.jpg,,"True. Air blurs the view of ground telescopes. In space, Hubble sees clearly."
-581,10,select_blank,exercise,577,Astronomer Edwin Hubble showed the universe is ___.,expanding|shrinking|frozen,0,photos/hubble-space-telescope-10.jpg,,"Edwin Hubble found that distant galaxies move away from us, so the universe is expanding. The Hubble telescope is named after him."
+581,10,select_blank,exercise,577,Astronomer Edwin Hubble showed the universe is ___.,expanding|shrinking|frozen,0,photos/hubble-space-telescope-10.jpg,,"Edwin Hubble proved distant galaxies move away, showing the universe is expanding."
 582,10,match_pairs,exercise,577,Match each one to its fact.,Sputnik↔first satellite|Voyager 1↔space probe|Hubble↔orbiting telescope,,,,Each one goes with its fact.
 583,10,true_false,preview,584,The Saturn V sent astronauts to the Moon.,,true,photos/saturn-v-rocket-1.jpg,,True. The Saturn V sent astronauts to the Moon.
 584,10,multiple_choice,main,,Which one is this?,Space Shuttle|Falcon 9|Saturn V|Voyager 1,2,photos/saturn-v-rocket-3.jpg,,Saturn V was the giant rocket that sent the Apollo astronauts to the Moon.
@@ -590,8 +590,8 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 590,10,select_blank,exercise,584,An astronaut is trained to work in ___.,mines|space|labs,1,,,An astronaut travels and works in space.
 591,10,true_false,preview,592,The Space Shuttle carried astronauts.,,true,photos/space-shuttle-1.jpg,,True. The Space Shuttle carried astronauts.
 592,10,multiple_choice,main,,Can you name this?,Saturn V|Space Shuttle|Space Station|Voyager 1,1,photos/space-shuttle-2.jpg,,The Space Shuttle was a reusable spacecraft that carried astronauts into orbit and landed like a plane.
-593,10,select_blank,exercise,592,The Space Shuttle carried astronauts into ___.,ocean|jungle|orbit,2,photos/space-shuttle-3.jpg,,"NASA's shuttles carried astronauts, satellites and space station parts. NASA flew them from 1981 to 2011."
-594,10,select_blank,exercise,592,The shuttle landed like a ___.,rocket|helicopter|plane,2,photos/space-shuttle-4.jpg,,"After each mission it glided down to a runway, ready for reuse."
+593,10,select_blank,exercise,592,The Space Shuttle carried astronauts to ___.,the Moon|Mars|Earth orbit,2,photos/space-shuttle-3.jpg,,"NASA's shuttles carried astronauts, satellites and space station parts. NASA flew them from 1981 to 2011."
+594,10,select_blank,exercise,592,The Space Shuttle landed like a ___.,rocket|helicopter|plane,2,photos/space-shuttle-4.jpg,,"After each mission it glided down to a runway, ready for reuse."
 595,10,true_false,exercise,592,"There were 1,350 Space Shuttle flights.",,false,photos/space-shuttle-1.jpg,,"False. Five shuttles made 135 flights, including trips to build the space station."
 596,10,select_blank,exercise,592,The Space Shuttle's last flight was in ___.,1991|2011|2021,1,photos/space-shuttle-10.jpg,,Atlantis made the final flight in July 2011 and then the program ended.
 597,10,true_false,preview,598,Apollo 11 landed on the Moon.,,true,photos/apollo-11-moon-landing-1.jpg,,True. Apollo 11 landed on the Moon.
@@ -604,20 +604,20 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 604,10,true_false,preview,605,The Space Station orbits Earth.,,true,photos/international-space-station-1.jpg,,True. The Space Station orbits Earth.
 605,10,multiple_choice,main,,What is this?,Space Station|Hubble|Saturn V|Space Shuttle,0,photos/international-space-station-2.jpg,,The International Space Station is a large laboratory where astronauts live and work while orbiting Earth.
 606,10,select_blank,exercise,605,Minutes for one Space Station orbit: ___,90|30|180,0,photos/international-space-station-5.jpg,,It orbits about 400 kilometers above Earth and circles it about every 90 minutes.
-607,10,true_false,exercise,605,The Space Station circles Earth every 9 minutes.,,false,photos/international-space-station-1.jpg,,"False. That makes about 16 orbits, and 16 sunrises, each day."
+607,10,true_false,exercise,605,The Space Station circles Earth every 9 minutes.,,false,photos/international-space-station-1.jpg,,"False. It circles Earth about every 90 minutes, making roughly 16 orbits and 16 sunrises each day."
 608,10,true_false,exercise,605,People have lived on the Space Station since 2000.,,true,photos/international-space-station-1.jpg,,True. Crews have lived aboard without a break since November 2000.
 609,10,true_false,exercise,605,The Space Station spans a football field.,,true,photos/international-space-station-2.jpg,,True. Its solar panels spread across an area as long as a football field.
 610,10,select_blank,exercise,605,A space station orbits ___.,Earth|the Sun|Mars,0,,,A space station is a spacecraft where astronauts live.
 611,10,select_blank,exercise,605,A rover is a robot ___.,plane|boat|vehicle,2,,,A rover drives across another world.
 612,10,true_false,preview,613,Rovers explore the surface of Mars.,,true,photos/mars-rover-1.jpg,,True. Rovers explore the surface of Mars.
 613,10,multiple_choice,main,,Name this.,Mars Rover|Space Station|Voyager 1|Hubble,0,photos/mars-rover-3.jpg,,"Mars rovers are robot vehicles that explore the surface of Mars, taking pictures and studying rocks."
-614,10,select_blank,exercise,613,Mars Rover Perseverance looks for ancient ___.,oil|gold|life,2,photos/mars-rover-4.jpg,,NASA's Perseverance rover landed on Mars in February 2021 to look for signs of ancient life and collect rock samples.
+614,10,select_blank,exercise,613,Mars Rover Perseverance looks for ancient ___.,oil|gold|life,2,photos/mars-rover-4.jpg,,NASA's Perseverance rover landed on Mars in 2021 to search for signs of ancient life.
 615,10,select_blank,exercise,613,Mars rovers are controlled from ___.,Mars|the Moon|Earth,2,photos/mars-rover-1.jpg,,"Signals take minutes to arrive, so rovers move slowly and carefully."
 616,10,true_false,exercise,613,Curiosity landed on Mars in 1992.,,false,photos/mars-rover-1.jpg,,False. Curiosity landed in August 2012 and studies rocks in Gale Crater.
-617,10,select_blank,exercise,613,Ingenuity first flew in ___.,1921|2121|2021,2,photos/ingenuity-1.jpg,,In April 2021 it was the first aircraft to make a powered flight on another planet.
+617,10,select_blank,exercise,613,The Mars helicopter Ingenuity first flew in ___.,1971|2011|2021,2,photos/ingenuity-1.jpg,,In April 2021 it was the first aircraft to make a powered flight on another planet.
 618,10,true_false,preview,619,James Webb is a space telescope.,,true,photos/james-webb-space-telescope-1.jpg,,True. James Webb is a space telescope.
 619,10,multiple_choice,main,,What is shown here?,Hubble|James Webb|Voyager 1|Space Station,1,photos/james-webb-space-telescope-2.jpg,,The James Webb Space Telescope looks at the universe in infrared light and sees the first galaxies.
-620,10,select_blank,exercise,619,The James Webb sees very old ___.,insects|clouds|galaxies,2,photos/james-webb-space-telescope-3.jpg,,It sees galaxies so far away that their light is very old. It orbits the Sun about 1.5 million kilometers from Earth.
+620,10,select_blank,exercise,619,The James Webb sees very old ___.,comets|moons|galaxies,2,photos/james-webb-space-telescope-3.jpg,,It sees galaxies so far away that their light is very old. It orbits the Sun about 1.5 million kilometers from Earth.
 621,10,select_blank,exercise,619,James Webb was launched in ___.,2001|2011|2021,2,photos/james-webb-space-telescope-1.jpg,,"It launched on Christmas Day, 25 December 2021."
 622,10,true_false,exercise,619,The Webb's mirror has 18 segments.,,true,photos/james-webb-space-telescope-1.jpg,,True. Its gold-coated mirror has 18 hexagonal pieces and is 6.5 meters wide.
 623,10,select_blank,exercise,619,The Webb telescope mostly sees ___ light.,X-ray|radio|infrared,2,photos/james-webb-space-telescope-2.jpg,,Infrared light lets it see through dust and spot the first stars and galaxies.

@@ -18,7 +18,7 @@ Riyadh is the capital of Saudi Arabia.
 Zimbabwe is a country in southern Africa. Victoria Falls lies on its border with Zambia.
 
 ## Kenya {#kenya}
-Kenya is a country in East Africa, famous for its savanna and wildlife.
+Kenya is a country in East Africa, famous for its open grasslands and wildlife.
 
 ## Alaska {#alaska}
 Alaska is the biggest state of the United States, in the far northwest of North America.

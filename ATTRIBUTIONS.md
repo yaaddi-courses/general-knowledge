@@ -448,3 +448,7 @@ derivative work: Lošmi (talk), Public domain, https://commons.wikimedia.org/wik
 - `photos/international-space-station-5.jpg`: "Generated with Google Gemini (prompt: photorealistic photo of the inside of the International Space Station, an astronaut eating, floating food, wide view)" by Google Gemini, AI-generated (Google Gemini, no copyright holder), https://gemini.google.com
 - `photos/big-ben-5.jpg`: "Generated with Google Gemini (prompt: photorealistic photo of Big Ben and the Elizabeth Tower in London seen across the River Thames at golden hour)" by Google Gemini, AI-generated (Google Gemini, no copyright holder), https://gemini.google.com
 - `photos/parthenon-5.jpg`: "Generated with Google Gemini (prompt: photorealistic photo of the Parthenon in Athens seen from a three-quarter angle in warm morning light)" by Google Gemini, AI-generated (Google Gemini, no copyright holder), https://gemini.google.com
+
+## Pictures replaced 2026-12-27
+
+- unit5.png, unit7.png, unit8.png: generated with Google Gemini (web), 2026-12-27.

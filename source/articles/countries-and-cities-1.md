@@ -18,7 +18,7 @@ Italy is a boot-shaped country in southern Europe. Its capital is Rome.
 Greece is a country in southern Europe, famous for its ancient ruins and islands.
 
 ## Spain {#spain}
-Spain is a country in southwestern Europe. Barcelona and Madrid are its biggest cities.
+Spain is a country in southwestern Europe. It is home to the city of Barcelona.
 
 ## Germany {#germany}
 Germany is a country in central Europe. Its capital is Berlin.

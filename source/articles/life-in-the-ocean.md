@@ -3,7 +3,7 @@
 **Covers:** marine mammal, migration, invertebrate, coral reef, marine mammals, coral reefs
 
 ## A world with its own rules {#overview}
-The sea covers most of our planet, and the animals in it have found many ways to live there. Four ideas help you sort them: some are mammals that returned to the sea, some travel thousands of kilometres, many have no backbone, and a surprising number gather around reefs built by tiny animals.
+The sea covers most of our world, and the animals in it have found many ways to live there. Four ideas help you sort them: some are mammals that returned to the sea, some travel thousands of kilometres, many have no backbone, and a surprising number gather around reefs built by tiny animals.
 
 ## Marine mammal {#marine-mammal}
 A marine mammal is a mammal that lives in the sea. Whales and dolphins are the best-known ones. They breathe air through a nostril on top of the head, called a blowhole, so they must come to the surface often. They are warm-blooded, and mothers feed their calves milk.
