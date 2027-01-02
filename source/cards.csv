@@ -16,7 +16,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 15,1,select_blank,exercise,13,The Colosseum hosted gladiator ___.,fights|lessons|markets,0,photos/colosseum-1.jpg,,"Crowds watched gladiator fights and animal hunts. It held roughly 50,000 people."
 16,1,true_false,exercise,13,The Colosseum opened in AD 180.,,false,photos/colosseum-1.jpg,,False. Emperor Titus opened it in AD 80 with 100 days of games.
 17,1,select_blank,exercise,13,Sailors raised a giant ___ over the crowd.,net|awning|flag,1,photos/colosseum-2.jpg,,Roman sailors worked a huge canvas awning that shaded the seats from the heat.
-18,1,match_pairs,exercise,13,Match each one to its fact.,Eiffel Tower↔France|Big Ben↔England|Colosseum↔Italy,,,,Each one goes with its fact.
+18,1,match_pairs,exercise,13,🔗,Eiffel Tower↔France|Big Ben↔England|Colosseum↔Italy,,,,Each one goes with its fact.
 19,1,true_false,preview,20,The Parthenon stands in Athens.,,true,photos/parthenon-1.jpg,,True. The Parthenon stands in Athens.
 20,1,multiple_choice,main,,Which landmark is shown?,Parthenon|Colosseum|Stonehenge|Machu Picchu,0,photos/parthenon-2.jpg,,"The Parthenon is a marble building on the Acropolis hill in Athens, built about 2,450 years ago."
 21,1,multiple_choice,exercise,20,Where is the Parthenon?,"Athens, Greece|Rome, Italy|Paris, France|London, England",0,photos/parthenon-3.jpg,,"It crowns the Acropolis, a rocky hill above Athens, Greece."
@@ -37,7 +37,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 36,1,select_blank,exercise,34,The Sagrada Família was designed by ___.,Gaudí|Picasso|Dalí,0,photos/sagrada-familia-10.jpg,,"Gaudí spent over 40 years on it. He died in 1926, long before it was finished."
 37,1,true_false,exercise,34,Work on the Sagrada Família began in 1682.,,false,photos/sagrada-familia-1.jpg,,"False. Building started in 1882 and is still going on, more than 140 years later."
 38,1,true_false,exercise,34,The Sagrada Família is planned to have 4 towers.,,false,photos/sagrada-familia-3.jpg,,"False. Its towers stand for Jesus, Mary, the four writers of the Gospels and the apostles."
-39,1,match_pairs,exercise,34,Match each one to its fact.,Parthenon↔Greece|Pisa Tower↔Italy|Sagrada Família↔Spain,,,,Each one goes with its fact.
+39,1,match_pairs,exercise,34,🔗,Parthenon↔Greece|Pisa Tower↔Italy|Sagrada Família↔Spain,,,,Each one goes with its fact.
 40,1,true_false,preview,41,Neuschwanstein Castle is in Germany.,,true,photos/neuschwanstein-castle-1.jpg,,True. Neuschwanstein Castle is in Germany.
 41,1,multiple_choice,main,,Which landmark is this?,Sagrada Família|Neuschwanstein|Potala Palace|Hagia Sophia,1,photos/neuschwanstein-castle-2.jpg,,"Neuschwanstein is a fairy-tale castle in Bavaria, built for King Ludwig II. It is in Germany."
 42,1,multiple_choice,exercise,41,Where is Neuschwanstein?,"Heidelberg, Germany|Cochem, Germany|Rothenburg, Germany|Schwangau, Germany",3,photos/neuschwanstein-castle-3.jpg,,"It sits on a rocky hill near Schwangau, in Bavaria, Germany."
@@ -94,7 +94,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 94,2,true_false,exercise,92,Chichen Itza was built by the Aztec.,,false,photos/chichen-itza-2.jpg,,"False. The Maya built the city, and it flourished from about AD 600 to 1200."
 95,2,true_false,exercise,92,Each staircase of El Castillo has 91 steps.,,true,photos/chichen-itza-1.jpg,,"True. Four staircases of 91 steps make 364, and the top platform makes 365, one for each day."
 96,2,true_false,exercise,92,Equinox shadows on El Castillo look like a snake.,,true,photos/chichen-itza-2.jpg,,"True. Twice a year, a zigzag shadow slides down the stairs like a snake."
-97,2,match_pairs,exercise,92,Match each one to its fact.,Christ Redeemer↔Brazil|Machu Picchu↔Peru|Chichen Itza↔Mexico,,,,Each one goes with its fact.
+97,2,match_pairs,exercise,92,🔗,Christ Redeemer↔Brazil|Machu Picchu↔Peru|Chichen Itza↔Mexico,,,,Each one goes with its fact.
 98,2,true_false,preview,99,Niagara Falls lies between Canada and the US.,,true,photos/niagara-falls-1.jpg,,True. Niagara Falls lies between Canada and the US.
 99,2,multiple_choice,main,,Which landmark is this?,Niagara Falls|Victoria Falls|Iguazu Falls|Angel Falls,0,photos/niagara-falls-2.jpg,,"Niagara Falls is three huge waterfalls on the Canada-US border, up to 51 meters high."
 100,2,select_blank,exercise,99,Niagara Falls borders Canada and the state of ___.,Michigan|New York|Vermont,1,photos/niagara-falls-4.jpg,,"The falls lie on the Niagara River between Ontario, Canada and New York, USA."
@@ -115,7 +115,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 115,2,true_false,exercise,113,The CN Tower opened in 1876.,,false,photos/cn-tower-4.jpg,,False. It opened in 1976 and was the world's tallest free-standing structure for over 30 years.
 116,2,true_false,exercise,113,The CN Tower is about 553 meters tall.,,true,photos/cn-tower-1.jpg,,"True. At 553 meters, it is more than 200 meters taller than the Eiffel Tower."
 117,2,select_blank,exercise,113,The CN Tower opened in ___.,1956|1976|1996,1,photos/cn-tower-10.jpg,,The CN Tower opened to the public in Toronto in 1976.
-118,2,match_pairs,exercise,113,Match each one to its fact.,Niagara Falls↔a waterfall|Grand Canyon↔United States|CN Tower↔Canada,,,,Each one goes with its fact.
+118,2,match_pairs,exercise,113,🔗,Niagara Falls↔a waterfall|Grand Canyon↔United States|CN Tower↔Canada,,,,Each one goes with its fact.
 119,3,true_false,preview,120,The Great Wall is in China.,,true,photos/great-wall-of-china-1.jpg,,True. The Great Wall is in China.
 120,3,select_blank,main,,China's Great Wall was built to stop ___.,floods|invaders|sandstorms,1,photos/great-wall-of-china-2.jpg,,"The Great Wall is a chain of walls and watchtowers guarding China's northern border, about 21,000 km long."
 121,3,multiple_choice,exercise,120,Where is the Great Wall?,Northern China|Southern China|Western China|Eastern China,0,photos/great-wall-of-china-3.jpg,,"It stretches across northern China, over mountains and deserts. Famous sections lie north of Beijing."
@@ -154,7 +154,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 154,3,select_blank,exercise,152,Mount Fuji stands on the island of ___.,Kyushu|Honshu|Hokkaido,1,photos/mount-fuji-2.jpg,,"Mount Fuji stands on Honshu, the largest island of Japan."
 155,3,true_false,exercise,152,"Mount Fuji is about 3,776 meters high.",,true,photos/mount-fuji-2.jpg,,"True. At 3,776 meters, it is the tallest mountain in Japan."
 156,3,select_blank,exercise,152,Mount Fuji last erupted in ___.,1707|1907|1307,0,photos/mount-fuji-10.jpg,,The eruption of 1707 covered the city of Edo in ash. Fuji is quiet now.
-157,3,match_pairs,exercise,152,Match each one to its fact.,Taj Mahal↔India|Angkor Wat↔Cambodia|Mount Fuji↔Japan,,,,Each one goes with its fact.
+157,3,match_pairs,exercise,152,🔗,Taj Mahal↔India|Angkor Wat↔Cambodia|Mount Fuji↔Japan,,,,Each one goes with its fact.
 158,3,true_false,preview,159,The Petronas Towers are in Kuala Lumpur.,,true,photos/petronas-towers-1.jpg,,True. The Petronas Towers are in Kuala Lumpur.
 159,3,multiple_choice,main,,Which landmark is this?,Eiffel Tower|CN Tower|Burj Khalifa|Petronas Towers,3,photos/petronas-towers-2.jpg,,"The Petronas Towers are twin skyscrapers in Kuala Lumpur, joined by a sky bridge."
 160,3,multiple_choice,exercise,159,Where are the Petronas Towers?,Singapore|Hong Kong|Jakarta|Kuala Lumpur,3,photos/petronas-towers-3.jpg,,"They stand in the center of Kuala Lumpur, Malaysia."
@@ -213,7 +213,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 213,4,select_blank,exercise,211,The Burj Khalifa is about ___ meters tall.,"428|1,228|828",2,photos/burj-khalifa-1.jpg,,"At 828 meters, it has been the tallest building in the world since 2010."
 214,4,true_false,exercise,211,The Burj Khalifa opened in 2020.,,false,photos/burj-khalifa-1.jpg,,False. It opened in January 2010 after about six years of building.
 215,4,true_false,exercise,211,The Burj Khalifa has over 260 floors.,,false,photos/burj-khalifa-2.jpg,,"False. It has 163 floors, and a lift reaches the viewing deck in about a minute."
-216,4,match_pairs,exercise,211,Match each one to its fact.,Petra↔Jordan|Hagia Sophia↔Turkey|Burj Khalifa↔Dubai,,,,Each one goes with its fact.
+216,4,match_pairs,exercise,211,🔗,Petra↔Jordan|Hagia Sophia↔Turkey|Burj Khalifa↔Dubai,,,,Each one goes with its fact.
 217,4,true_false,preview,218,Mount Kilimanjaro is in Tanzania.,,true,photos/mount-kilimanjaro-1.jpg,,True. Mount Kilimanjaro is in Tanzania.
 218,4,multiple_choice,main,,Which landmark is this?,Mount Everest|Kilimanjaro|Matterhorn|Denali,1,photos/mount-kilimanjaro-2.jpg,,Mount Kilimanjaro in Tanzania is Africa's highest mountain and a snowy volcano.
 219,4,multiple_choice,exercise,218,Where is Kilimanjaro?,"Cairo, Egypt|Amman, Jordan|Moshi, Tanzania|Istanbul, Turkey",2,photos/mount-kilimanjaro-3.jpg,,"It rises from the plains of northern Tanzania, above the town of Moshi."
@@ -233,7 +233,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 233,4,select_blank,exercise,231,Table Mountain overlooks ___.,Durban|Nairobi|Cape Town,2,photos/table-mountain-1.jpg,,"It rises above Cape Town in South Africa. Its flat top, about three kilometers wide, looks like a table."
 234,4,true_false,exercise,231,Table Mountain is about 586 meters high.,,false,photos/table-mountain-1.jpg,,"False. It rises about 1,086 meters. A cable car carries visitors to the top."
 235,4,true_false,exercise,231,Table Mountain overlooks the city of Durban.,,false,photos/table-mountain-3.jpg,,"False. The flat mountain rises right behind Cape Town, on South Africa's coast."
-236,4,match_pairs,exercise,231,Match each one to its fact.,Kilimanjaro↔Tanzania|Victoria Falls↔a waterfall|Table Mountain↔South Africa,,,,Each one goes with its fact.
+236,4,match_pairs,exercise,231,🔗,Kilimanjaro↔Tanzania|Victoria Falls↔a waterfall|Table Mountain↔South Africa,,,,Each one goes with its fact.
 237,5,true_false,preview,238,Lions live mainly in Africa.,,true,photos/lion-1.jpg,,True. Lions live mainly in Africa.
 238,5,select_blank,main,,Lions live in groups called ___.,herds|prides|flocks,1,photos/lion-2.jpg,,"The lion is a big cat that lives in groups called prides, mostly on the African savanna."
 239,5,select_blank,exercise,238,Newborn lion cubs have faint ___.,stripes|spots|manes,1,photos/lion-3.jpg,,Many cubs are born with light spots that fade as they grow.
@@ -251,7 +251,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 251,5,select_blank,exercise,250,A Leopard has ___.,spots|stripes|scales,0,,,It lives in forests and grasslands across Africa and Asia.
 252,5,select_blank,exercise,250,Leopards hunt mostly at ___.,night|noon|dawn,0,photos/leopard-4.jpg,,Leopards hunt mainly at night and haul prey into trees away from lions.
 253,5,true_false,exercise,250,A black leopard is called a tiger.,,false,photos/leopard-1.jpg,,False. Black leopards are called black panthers. Their spots are still faintly visible.
-254,5,match_pairs,exercise,250,Match each one to its fact.,Lion↔lives in Africa|Tiger↔lives in Asia|Leopard↔has spots,,,,Each one goes with its fact.
+254,5,match_pairs,exercise,250,🔗,Lion↔lives in Africa|Tiger↔lives in Asia|Leopard↔has spots,,,,Each one goes with its fact.
 255,5,true_false,preview,256,The cheetah is the fastest land animal.,,true,photos/cheetah-1.jpg,,True. The cheetah is the fastest land animal.
 256,5,multiple_choice,main,,Which animal is shown?,Leopard|Tiger|Puma|Cheetah,3,photos/cheetah-2.jpg,,"The cheetah is the fastest land animal, with a slim body and black tear lines on its face."
 257,5,select_blank,exercise,256,The fastest land animal is the ___.,Cheetah|Lion|Elephant,0,,,"Cheetahs live on open grasslands, mostly in Africa."
@@ -270,7 +270,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 270,5,select_blank,exercise,269,The tallest animal is the ___.,Elephant|Giraffe|Cheetah,1,,,Giraffes live on the savannas of Africa.
 271,5,true_false,exercise,269,A giraffe has nine neck bones.,,false,photos/giraffe-4.jpg,,"False. Giraffes and humans both have seven neck bones, but a giraffe's are huge."
 272,5,select_blank,exercise,269,A giraffe's tongue can be ___ cm long.,4|45|450,1,photos/giraffe-1.jpg,,"The long tongue is dark purple, which protects it from sunburn while eating."
-273,5,match_pairs,exercise,269,Match each one to its fact.,Cheetah↔fastest runner|Elephant↔largest on land|Giraffe↔tallest animal,,,,Each one goes with its fact.
+273,5,match_pairs,exercise,269,🔗,Cheetah↔fastest runner|Elephant↔largest on land|Giraffe↔tallest animal,,,,Each one goes with its fact.
 274,5,true_false,preview,275,A zebra has black and white stripes.,,true,photos/zebra-1.jpg,,True. A zebra has black and white stripes.
 275,5,select_blank,main,,Zebras are related to ___.,cattle|deer|horses,2,photos/zebra-2.jpg,,"The zebra is a wild relative of the horse, with black and white stripes, living in herds in Africa."
 276,5,true_false,exercise,275,A zebra's stripe pattern is identical.,,false,photos/zebra-4.jpg,,"False. Like fingerprints, each zebra's stripes are unique."
@@ -289,7 +289,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 289,5,true_false,exercise,287,A polar bear's skin is pink.,,false,photos/polar-bear-4.jpg,,"False. Its fur looks white, but the skin underneath is black and absorbs heat."
 290,5,select_blank,exercise,287,Polar bears stay warm with thick ___.,fat|wool|muscle,0,photos/polar-bear-1.jpg,,A layer of fat up to 10 centimeters thick keeps the cold out.
 291,5,multi_select,exercise,287,Which live in Africa?,Lion|Gorilla|Tiger|Polar Bear,0|1,,,Lions and gorillas live in Africa.
-292,5,match_pairs,exercise,287,Match each one to its fact.,Zebra↔has stripes|Gorilla↔lives in Africa|Polar Bear↔lives in the Arctic,,,,Each one goes with its fact.
+292,5,match_pairs,exercise,287,🔗,Zebra↔has stripes|Gorilla↔lives in Africa|Polar Bear↔lives in the Arctic,,,,Each one goes with its fact.
 293,6,true_false,preview,294,The bald eagle is a US symbol.,,true,photos/bald-eagle-1.jpg,,True. The bald eagle is a US symbol.
 294,6,select_blank,main,,A bald eagle mainly eats ___.,rabbits|fish|snakes,1,photos/bald-eagle-2.jpg,,"The bald eagle is a large bird of prey with a white head, and the national bird of the United States."
 295,6,select_blank,exercise,294,The bald eagle is not really ___.,brown|bald|big,1,photos/bald-eagle-3.jpg,,Its head has white feathers; 'bald' comes from an old English word for white.
@@ -307,7 +307,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 307,6,select_blank,exercise,305,Hummingbird wing beats per second: ___,5|50|500,1,photos/hummingbird-4.jpg,,"Fast wing beats let it hover, and even fly backwards."
 308,6,true_false,exercise,305,Hummingbirds drink nectar from flowers.,,true,photos/hummingbird-1.jpg,,True. They sip sugary nectar and also eat tiny insects.
 309,6,select_blank,exercise,305,A hummingbird can fly ___.,at night|in flocks|backwards,2,photos/hummingbird-10.jpg,,"It can even fly backwards, thanks to its fast, flexible wings."
-310,6,match_pairs,exercise,305,Match each one to its fact.,Bald Eagle↔US symbol|Owl↔hunts at night|Hummingbird↔can hover,,,,Each one goes with its fact.
+310,6,match_pairs,exercise,305,🔗,Bald Eagle↔US symbol|Owl↔hunts at night|Hummingbird↔can hover,,,,Each one goes with its fact.
 311,6,true_false,preview,312,Penguins cannot fly but swim well.,,true,photos/penguin-1.jpg,,True. Penguins cannot fly but swim well.
 312,6,select_blank,main,,Emperor penguins live in ___.,the Arctic|Antarctica|Greenland,1,photos/penguin-2.jpg,,Emperor penguins live on Antarctica's frozen coast and sea ice.
 313,6,select_blank,exercise,312,A penguin is a bird that cannot ___.,fly|swim|lay eggs|jump,0,photos/penguin-3.jpg,,Most penguins live in the southern half of the world.
@@ -326,7 +326,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 326,6,select_blank,exercise,325,A peacock fans its tail to attract a ___.,bait|group|mate,2,photos/peacock-1.jpg,,Males fan their tails to impress females. Peafowl come from India and southern Asia.
 327,6,true_false,exercise,325,The peacock is the national bird of India.,,true,photos/peacock-2.jpg,,True. India chose the peacock as its national bird in 1963.
 328,6,select_blank,exercise,325,A female peacock is called a ___.,peahen|peachick|pullet,0,photos/peahen-1.jpg,,"Peahens are brown and plain, while the males show off their tails."
-329,6,match_pairs,exercise,325,Match each one to its fact.,"Penguin↔swims, cannot fly|Ostrich↔biggest bird|Peacock↔fans its tail",,,,Each one goes with its fact.
+329,6,match_pairs,exercise,325,🔗,"Penguin↔swims, cannot fly|Ostrich↔biggest bird|Peacock↔fans its tail",,,,Each one goes with its fact.
 330,6,true_false,preview,331,Flamingos are pink and stand on one leg.,,true,photos/flamingo-2.jpg,,True. Flamingos are pink and stand on one leg.
 331,6,select_blank,main,,A flamingo's pink color comes from its ___.,food|sunlight|water,0,photos/flamingo-5.jpg,,"Flamingos are tall, pink wading birds that feed in shallow lakes, often resting on one leg."
 332,6,select_blank,exercise,331,A flamingo stands on one leg to ___.,stay warm|catch fish|scare rivals,0,photos/flamingo-4.jpg,,Tucking one leg into its feathers helps a flamingo lose less body heat.
@@ -344,7 +344,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 344,6,select_blank,exercise,342,A toucan's big beak is surprisingly ___.,light|heavy|soft,0,photos/toucan-4.jpg,,"Inside, the beak is hollow like a sponge, so it weighs very little."
 345,6,true_false,exercise,342,Toucans use their beak to reach fruit.,,true,photos/toucan-1.jpg,,True. The long beak picks fruit from thin branches that cannot hold the bird's weight.
 346,6,true_false,exercise,342,Toucans live in tropical rainforests.,,true,photos/toucan-2.jpg,,True. They nest in tree holes high in the rainforests of Central and South America.
-347,6,match_pairs,exercise,342,Match each one to its fact.,"Flamingo↔pink, one leg|Parrot↔copies speech|Toucan↔huge colorful beak",,,,Each one goes with its fact.
+347,6,match_pairs,exercise,342,🔗,"Flamingo↔pink, one leg|Parrot↔copies speech|Toucan↔huge colorful beak",,,,Each one goes with its fact.
 348,7,true_false,preview,349,The blue whale is the biggest animal.,,true,photos/blue-whale-1.jpg,,True. The blue whale is the biggest animal.
 349,7,select_blank,main,,Blue whale hearts are the size of a ___.,small car|bicycle|football,0,photos/blue-whale-2.jpg,,"The blue whale is the biggest animal that has ever lived, up to about 30 meters long."
 350,7,select_blank,exercise,349,The Blue Whale is the biggest ___ ever.,fish|animal|bird,1,photos/blue-whale-3.jpg,,Blue whales swim in oceans all over the world.
@@ -363,7 +363,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 363,7,true_false,exercise,361,A great white has about 30 teeth.,,false,photos/great-white-shark-1.jpg,,"False. Its teeth grow in rows, and lost teeth are replaced by new ones."
 364,7,true_false,exercise,361,A great white shark is a fish.,,true,photos/great-white-shark-1.jpg,,"True. It breathes with gills, so it is a fish and not a mammal like a dolphin."
 365,7,select_blank,exercise,361,A great white has a keen sense of ___.,taste|touch|smell,2,photos/great-white-shark-10.jpg,,It can smell a drop of blood from far away. It can also lose and replace thousands of teeth over its life.
-366,7,match_pairs,exercise,361,Match each one to its fact.,Blue Whale↔biggest animal ever|Dolphin↔clever and playful|Great White↔top ocean hunter,,,,Each one goes with its fact.
+366,7,match_pairs,exercise,361,🔗,Blue Whale↔biggest animal ever|Dolphin↔clever and playful|Great White↔top ocean hunter,,,,Each one goes with its fact.
 367,7,true_false,preview,368,An octopus has eight arms.,,true,photos/octopus-1.jpg,,True. An octopus has eight arms.
 368,7,select_blank,main,,An octopus has ___ hearts.,one|eight|three,2,photos/octopus-2.jpg,,"The octopus is a clever sea animal with eight arms, a soft body and no bones."
 369,7,select_blank,exercise,368,An octopus has eight ___.,fins|claws|arms,2,photos/octopus-3.jpg,,"Octopuses live in every ocean, from shallow reefs to deep water."
@@ -381,7 +381,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 381,7,true_false,exercise,379,Sea turtles lay eggs where they were fed.,,false,photos/sea-turtle-4.jpg,,False. Females often return to the same beach where they hatched.
 382,7,true_false,exercise,379,A sea turtle breathes air.,,true,photos/sea-turtle-1.jpg,,"True. It holds its breath for hours when resting, but must surface to breathe air."
 383,7,select_blank,exercise,379,Sea turtles lay their eggs on ___.,underwater|ice|beaches,2,photos/sea-turtle-10.jpg,,Mother turtles dig nests in warm sand and lay eggs. Baby turtles hatch at night and head for the bright horizon over the water.
-384,7,match_pairs,exercise,379,Match each one to its fact.,"Octopus↔eight arms|Jellyfish↔no brain, stinging tentacles|Sea Turtle↔lays eggs on beaches",,,,Each one goes with its fact.
+384,7,match_pairs,exercise,379,🔗,"Octopus↔eight arms|Jellyfish↔no brain, stinging tentacles|Sea Turtle↔lays eggs on beaches",,,,Each one goes with its fact.
 385,7,true_false,preview,386,A male seahorse carries the eggs.,,true,photos/seahorse-1.jpg,,True. A male seahorse carries the eggs.
 386,7,multiple_choice,main,,Which animal is this?,Seahorse|Sea Lion|Shrimp|Octopus,0,photos/seahorse-2.jpg,,The seahorse is a small fish with a horse-shaped head. The male carries the babies in a pouch.
 387,7,select_blank,exercise,386,A male seahorse carries the ___.,food|eggs|shells,1,photos/seahorse-3.jpg,,"Seahorses live in shallow, warm seas among sea plants and coral."
@@ -401,7 +401,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 401,7,true_false,exercise,399,A giant manta can be 20 meters wide.,,false,photos/manta-ray-4.jpg,,False. It can measure up to seven meters from wingtip to wingtip.
 402,7,true_false,exercise,399,Mantas eat tiny floating animals called plankton.,,true,photos/manta-ray-1.jpg,,True. A manta swims with its mouth open to filter plankton from the water.
 403,7,true_false,exercise,399,"Unlike stingrays, a manta ray has no stinger.",,true,photos/manta-ray-2.jpg,,"True. A manta cannot sting, so it is harmless to people."
-404,7,match_pairs,exercise,399,Match each one to its fact.,"Seahorse↔male carries the eggs|Clownfish↔lives in anemones|Manta Ray↔huge, glides like wings",,,,Each one goes with its fact.
+404,7,match_pairs,exercise,399,🔗,"Seahorse↔male carries the eggs|Clownfish↔lives in anemones|Manta Ray↔huge, glides like wings",,,,Each one goes with its fact.
 405,8,true_false,preview,406,Crocodiles live in rivers and swamps.,,true,photos/crocodile-1.jpg,,True. Crocodiles live in rivers and swamps.
 406,8,multiple_choice,main,,Where does a crocodile lay its eggs?,underwater|in trees|on land,2,photos/crocodile-2.jpg,,"Crocodiles are large reptiles with powerful jaws that live in rivers, lakes and swamps in warm places."
 407,8,select_blank,exercise,406,A crocodile is a type of ___.,amphibian|dinosaur|reptile,2,photos/crocodile-3.jpg,,"Crocodiles are cold-blooded reptiles with scaly skin, living in warm waters worldwide."
@@ -422,7 +422,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 422,8,true_false,exercise,420,A cobra spreads its tail.,,false,photos/cobra-4.jpg,,"False. It flattens the skin of its neck into a hood, to look bigger."
 423,8,true_false,exercise,420,A king cobra can grow over 5 meters.,,true,photos/cobra-2.jpg,,"True. At up to about 5.5 meters, it is the longest venomous snake."
 424,8,true_false,exercise,420,Cobras live in Africa and Asia.,,true,photos/cobra-4.jpg,,True. Most cobras live in the warm parts of Africa and southern Asia.
-425,8,match_pairs,exercise,420,Match each one to its fact.,"Crocodile↔big jaws, lives in rivers|Chameleon↔changes color|Cobra↔venomous snake",,,,Each one goes with its fact.
+425,8,match_pairs,exercise,420,🔗,"Crocodile↔big jaws, lives in rivers|Chameleon↔changes color|Cobra↔venomous snake",,,,Each one goes with its fact.
 426,8,true_false,preview,427,Poison dart frogs are small and colorful.,,true,photos/poison-dart-frog-1.jpg,,True. Poison dart frogs are small and colorful.
 427,8,multiple_choice,main,,Which animal is shown?,Treefrog|Bullfrog|Cane Toad|Dart Frog,3,photos/poison-dart-frog-2.jpg,,"Poison dart frogs are tiny, brightly colored rainforest frogs. Their bright skin warns that they are poisonous."
 428,8,select_blank,exercise,427,A poison dart frog is very ___.,large|heavy|small,2,photos/poison-dart-frog-3.jpg,,"Most poison dart frogs are tiny, measuring just a few centimeters long."
@@ -444,7 +444,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 444,8,true_false,exercise,442,A Galápagos tortoise can weigh about 4 kg.,,false,photos/galapagos-tortoise-4.jpg,,"False. The biggest males are the heaviest, about as heavy as a small piano."
 445,8,true_false,exercise,442,The Galápagos Islands belong to Ecuador.,,true,photos/galapagos-tortoise-1.jpg,,"True. The islands lie about 1,000 kilometers off Ecuador. Charles Darwin visited in 1835."
 446,8,select_blank,exercise,442,Galápagos tortoises mainly eat ___.,plants|fish|insects,0,,,"They graze on grass, leaves and cactus pads."
-447,8,match_pairs,exercise,442,Match each one to its fact.,"Poison Dart Frog↔tiny, brightly colored|Axolotl↔stays in water, regrows limbs|Galápagos Tortoise↔lives over 100 years",,,,Each one goes with its fact.
+447,8,match_pairs,exercise,442,🔗,"Poison Dart Frog↔tiny, brightly colored|Axolotl↔stays in water, regrows limbs|Galápagos Tortoise↔lives over 100 years",,,,Each one goes with its fact.
 448,8,true_false,preview,449,Monarch butterflies migrate very far.,,true,photos/monarch-butterfly-2.jpg,,True. Monarch butterflies migrate very far.
 449,8,multiple_choice,main,,Which animal is this?,Tiger Swallowtail|Blue Morpho|Monarch Butterfly|Painted Lady,2,photos/monarch-butterfly-3.jpg,,"The monarch is an orange and black butterfly. Each autumn, millions fly thousands of kilometers to Mexico."
 450,8,select_blank,exercise,449,Many monarch butterflies spend winter in ___.,Brazil|Mexico|Egypt,1,photos/monarch-butterfly-4.jpg,,"Each autumn, millions of monarchs fly to the forests of central Mexico for the winter."
@@ -462,7 +462,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 462,8,select_blank,exercise,461,A ladybug is a kind of ___.,beetle|bee|fly,0,photos/ladybug-3.jpg,,"Ladybugs are beetles with hard wing covers, found on every continent except Antarctica."
 463,8,true_false,exercise,461,A ladybug is a kind of beetle.,,true,photos/ladybug-4.jpg,,"True. It has six legs and hard wing covers, like all beetles."
 464,8,true_false,exercise,461,A ladybug's bright red warns birds it tastes bad.,,true,photos/ladybug-1.jpg,,True. Birds learn to avoid the bright red beetles because they taste foul.
-465,8,match_pairs,exercise,461,Match each one to its fact.,Monarch Butterfly↔migrates far|Honeybee↔makes honey|Ladybug↔red with black spots,,,,Each one goes with its fact.
+465,8,match_pairs,exercise,461,🔗,Monarch Butterfly↔migrates far|Honeybee↔makes honey|Ladybug↔red with black spots,,,,Each one goes with its fact.
 466,9,true_false,preview,467,The Sun is our star.,,true,photos/sun-1.jpg,,True. The Sun is our star.
 467,9,select_blank,main,,The Sun is about ___ times wider than Earth.,"10|1,000|109",2,photos/sun-2.jpg,,"The Sun is the star at our solar system's center, about 109 times wider than Earth, giving light and heat."
 468,9,select_blank,exercise,467,Sunlight reaches Earth in about ___.,8 seconds|8 minutes|8 hours,1,photos/sun-4.jpg,,The Sun is about 150 million kilometers away from Earth.
@@ -482,7 +482,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 482,9,select_blank,exercise,481,The Moon is ___ than Earth.,bigger|smaller|heavier,1,photos/moon-4.jpg,,"It orbits Earth at an average distance of about 384,000 kilometers."
 483,9,true_false,exercise,481,Humans first walked on the Moon in 1969.,,true,photos/moon-1.jpg,,True. Neil Armstrong and Buzz Aldrin landed there on 20 July 1969.
 484,9,true_false,exercise,481,The Moon has no air.,,true,photos/moon-1.jpg,,"True. Without air, the Moon has no wind, no weather and no sound."
-485,9,match_pairs,exercise,481,Match each one to its fact.,Sun↔our star|Earth↔our planet|Moon↔circles Earth,,,,Each one goes with its fact.
+485,9,match_pairs,exercise,481,🔗,Sun↔our star|Earth↔our planet|Moon↔circles Earth,,,,Each one goes with its fact.
 486,9,true_false,preview,487,Mercury is the closest planet to the Sun.,,true,photos/mercury-1.jpg,,True. Mercury is the closest planet to the Sun.
 487,9,multiple_choice,main,,Which one is this?,Moon|Mars|Venus|Mercury,3,photos/mercury-2.jpg,,"Mercury is the smallest planet and the closest to the Sun. It is a rocky, crater-covered world."
 488,9,select_blank,exercise,487,A year on Mercury lasts 88 ___.,hours|years|days,2,photos/mercury-3.jpg,,"Mercury orbits the Sun in just 88 Earth days. It has almost no atmosphere, so its sky is always black."
@@ -503,7 +503,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 503,9,true_false,exercise,500,Mars has two small moons.,,true,photos/mars-1.jpg,,"True. Phobos and Deimos are small, lumpy moons."
 504,9,select_blank,exercise,500,Mars looks red because of ___.,rust|lava|copper,0,photos/mars-10.jpg,,"Iron in its dust has rusted, giving the planet its reddish color."
 505,9,multi_select,exercise,500,Which are planets?,Earth|Mars|Sun|Moon,0|1,,,Earth and Mars are planets; the Sun is a star.
-506,9,match_pairs,exercise,500,Match each one to its fact.,Mercury↔closest to the Sun|Venus↔hottest planet|Mars↔the red planet,,,,Each one goes with its fact.
+506,9,match_pairs,exercise,500,🔗,Mercury↔closest to the Sun|Venus↔hottest planet|Mars↔the red planet,,,,Each one goes with its fact.
 507,9,true_false,preview,508,Jupiter is the biggest planet.,,true,photos/jupiter-1.jpg,,True. Jupiter is the biggest planet.
 508,9,multiple_choice,main,,What is this?,Saturn|Jupiter|Neptune|Uranus,1,photos/jupiter-2.jpg,,"Jupiter is the largest planet in our solar system, famous for its Great Red Spot."
 509,9,select_blank,exercise,508,Jupiter's biggest moon is ___.,Titan|Europa|Ganymede,2,photos/jupiter-3.jpg,,"Ganymede is the largest moon in the solar system, bigger than Mercury."
@@ -535,7 +535,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 535,9,select_blank,exercise,533,Pluto became a dwarf planet in ___.,1906|2006|1986,1,photos/pluto-4.jpg,,Astronomers decided it had not cleared its path of other objects.
 536,9,true_false,exercise,533,Pluto's largest moon is Charon.,,true,photos/pluto-1.jpg,,True. Charon is so big that Pluto and Charon circle a point between them.
 537,9,select_blank,exercise,533,A year on Pluto lasts about ___ Earth years.,"24|248|2,480",1,photos/pluto-2.jpg,,Pluto is so far away that one trip around the Sun takes 248 Earth years.
-538,9,match_pairs,exercise,533,Match each one to its fact.,Uranus↔pale blue|Neptune↔farthest planet|Pluto↔a dwarf planet,,,,Each one goes with its fact.
+538,9,match_pairs,exercise,533,🔗,Uranus↔pale blue|Neptune↔farthest planet|Pluto↔a dwarf planet,,,,Each one goes with its fact.
 539,9,true_false,preview,540,The Asteroid Belt lies between Mars and Jupiter.,,true,photos/asteroid-belt-1.jpg,,True. The Asteroid Belt lies between Mars and Jupiter.
 540,9,multiple_choice,main,,Which one is pictured?,Halley's Comet|Milky Way|Asteroid Belt|Meteor Shower,2,photos/asteroid-belt-4.jpg,,The asteroid belt is a wide ring of rocky objects orbiting the Sun between Mars and Jupiter.
 541,9,select_blank,exercise,540,The Asteroid Belt lies between Mars and ___.,Saturn|Jupiter|Neptune,1,photos/asteroid-belt-1.jpg,,"Its rocks are far apart, so spacecraft can pass through safely."
@@ -557,7 +557,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 557,9,select_blank,exercise,555,"Stars in the Milky Way, in billions: ___","100|5|10,000",0,photos/milky-way-4.jpg,,"Estimates run from 100 to 400 billion, and our Sun is one of them."
 558,9,true_false,exercise,555,The Milky Way is a spiral galaxy.,,true,photos/milky-way-1.jpg,,"True. It has curved arms of stars, and the Sun sits in one of them."
 559,9,select_blank,exercise,555,Earth lies in one of the Milky Way's ___.,rings|cores|arms,2,photos/milky-way-10.jpg,,"Our solar system sits in a spiral arm, far from the galaxy's center."
-560,9,match_pairs,exercise,555,Match each one to its fact.,Asteroid Belt↔between Mars and Jupiter|Halley's Comet↔glowing tail|Milky Way↔our galaxy,,,,Each one goes with its fact.
+560,9,match_pairs,exercise,555,🔗,Asteroid Belt↔between Mars and Jupiter|Halley's Comet↔glowing tail|Milky Way↔our galaxy,,,,Each one goes with its fact.
 561,10,true_false,preview,562,Sputnik was the first satellite.,,true,photos/sputnik-1.jpg,,True. Sputnik was the first satellite.
 562,10,multiple_choice,main,,What is this?,Voyager 1|Sputnik|Hubble|Space Station,1,photos/sputnik-2.jpg,,Sputnik 1 was the first artificial satellite. The Soviet Union launched it in 1957.
 563,10,select_blank,exercise,562,Sputnik was launched in ___.,1947|1957|1967,1,photos/sputnik-3.jpg,,"Sputnik launched on October 4, 1957, as the first satellite, starting the Space Age."
@@ -579,7 +579,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 579,10,select_blank,exercise,577,Hubble was launched in ___.,1960|2010|1990,2,photos/hubble-space-telescope-4.jpg,,Space Shuttle Discovery carried it into orbit in April 1990.
 580,10,true_false,exercise,577,Hubble sees sharply above Earth's atmosphere.,,true,photos/hubble-space-telescope-1.jpg,,"True. Air blurs the view of ground telescopes. In space, Hubble sees clearly."
 581,10,select_blank,exercise,577,Astronomer Edwin Hubble showed the universe is ___.,expanding|shrinking|frozen,0,photos/hubble-space-telescope-10.jpg,,"Edwin Hubble proved distant galaxies move away, showing the universe is expanding."
-582,10,match_pairs,exercise,577,Match each one to its fact.,Sputnik↔first satellite|Voyager 1↔space probe|Hubble↔orbiting telescope,,,,Each one goes with its fact.
+582,10,match_pairs,exercise,577,🔗,Sputnik↔first satellite|Voyager 1↔space probe|Hubble↔orbiting telescope,,,,Each one goes with its fact.
 583,10,true_false,preview,584,The Saturn V sent astronauts to the Moon.,,true,photos/saturn-v-rocket-1.jpg,,True. The Saturn V sent astronauts to the Moon.
 584,10,multiple_choice,main,,Which one is this?,Space Shuttle|Falcon 9|Saturn V|Voyager 1,2,photos/saturn-v-rocket-3.jpg,,Saturn V was the giant rocket that sent the Apollo astronauts to the Moon.
 585,10,select_blank,exercise,584,Saturn V is a giant ___.,rocket|planet|comet,0,,,It launched from Kennedy Space Center in Florida.
@@ -600,7 +600,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 600,10,select_blank,exercise,598,The first person on the Moon was ___.,Buzz Aldrin|Yuri Gagarin|Neil Armstrong,2,photos/apollo-11-moon-landing-5.jpg,,"Armstrong stepped out first. Buzz Aldrin followed, while Michael Collins stayed in orbit."
 601,10,true_false,exercise,598,Armstrong's Moon walk lasted about 2.5 hours.,,true,photos/apollo-11-moon-landing-1.jpg,,True. They spent about two and a half hours outside.
 602,10,select_blank,exercise,598,Apollo 11 astronaut: 'One small ___ for man.',step|jump|leap,0,photos/apollo-11-moon-landing-2.jpg,,Neil Armstrong said this as he first stepped onto the Moon in 1969.
-603,10,match_pairs,exercise,598,Match each one to its fact.,Saturn V↔giant rocket|Space Shuttle↔carried astronauts|Apollo 11↔landed on the Moon,,,,Each one goes with its fact.
+603,10,match_pairs,exercise,598,🔗,Saturn V↔giant rocket|Space Shuttle↔carried astronauts|Apollo 11↔landed on the Moon,,,,Each one goes with its fact.
 604,10,true_false,preview,605,The Space Station orbits Earth.,,true,photos/international-space-station-1.jpg,,True. The Space Station orbits Earth.
 605,10,multiple_choice,main,,What is this?,Space Station|Hubble|Saturn V|Space Shuttle,0,photos/international-space-station-2.jpg,,The International Space Station is a large laboratory where astronauts live and work while orbiting Earth.
 606,10,select_blank,exercise,605,Minutes for one Space Station orbit: ___,90|30|180,0,photos/international-space-station-5.jpg,,It orbits about 400 kilometers above Earth and circles it about every 90 minutes.
@@ -621,7 +621,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 621,10,select_blank,exercise,619,James Webb was launched in ___.,2001|2011|2021,2,photos/james-webb-space-telescope-1.jpg,,"It launched on Christmas Day, 25 December 2021."
 622,10,true_false,exercise,619,The Webb's mirror has 18 segments.,,true,photos/james-webb-space-telescope-1.jpg,,True. Its gold-coated mirror has 18 hexagonal pieces and is 6.5 meters wide.
 623,10,select_blank,exercise,619,The Webb telescope mostly sees ___ light.,X-ray|radio|infrared,2,photos/james-webb-space-telescope-2.jpg,,Infrared light lets it see through dust and spot the first stars and galaxies.
-624,10,match_pairs,exercise,619,Match each one to its fact.,Space Station↔astronauts live there|Mars Rover↔drives on Mars|James Webb↔infrared space telescope,,,,Each one goes with its fact.
+624,10,match_pairs,exercise,619,🔗,Space Station↔astronauts live there|Mars Rover↔drives on Mars|James Webb↔infrared space telescope,,,,Each one goes with its fact.
 625,1,true_false,exam,,The Eiffel Tower is about 130 meters tall.,,false,photos/eiffel-tower-4.jpg,,False. That counts the antenna on top. It is as high as an 80-storey building.
 626,1,true_false,exam,,Sailors raised a giant awning over the Colosseum.,,true,photos/colosseum-1.jpg,,True. Roman sailors worked a huge canvas awning that shaded the seats from the heat.
 627,1,true_false,exam,,Legend says Galileo dropped objects from the Colosseum.,,false,photos/leaning-tower-of-pisa-2.jpg,,False. The story says he tested falling objects there. Historians doubt it really happened.
