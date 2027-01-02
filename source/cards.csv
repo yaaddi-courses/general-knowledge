@@ -40,7 +40,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 39,1,match_pairs,exercise,34,Match each one to its fact.,Parthenon↔Greece|Pisa Tower↔Italy|Sagrada Família↔Spain,,,,Each one goes with its fact.
 40,1,true_false,preview,41,Neuschwanstein Castle is in Germany.,,true,photos/neuschwanstein-castle-1.jpg,,True. Neuschwanstein Castle is in Germany.
 41,1,multiple_choice,main,,Which landmark is this?,Sagrada Família|Neuschwanstein|Potala Palace|Hagia Sophia,1,photos/neuschwanstein-castle-2.jpg,,"Neuschwanstein is a fairy-tale castle in Bavaria, built for King Ludwig II. It is in Germany."
-42,1,multiple_choice,exercise,41,Where is Neuschwanstein?,"Paris, France|Madrid, Spain|London, England|Schwangau, Germany",3,photos/neuschwanstein-castle-3.jpg,,"It sits on a rocky hill near Schwangau, in Bavaria, Germany."
+42,1,multiple_choice,exercise,41,Where is Neuschwanstein?,"Heidelberg, Germany|Cochem, Germany|Rothenburg, Germany|Schwangau, Germany",3,photos/neuschwanstein-castle-3.jpg,,"It sits on a rocky hill near Schwangau, in Bavaria, Germany."
 43,1,select_blank,exercise,41,Neuschwanstein Castle was built for King ___.,Louis|Henry|Ludwig,2,photos/neuschwanstein-castle-4.jpg,,"Ludwig II of Bavaria planned it as a dream castle, not a fortress."
 44,1,true_false,exercise,41,Work on Neuschwanstein began in 1569.,,false,photos/neuschwanstein-castle-1.jpg,,"False. Ludwig II started it in 1869, but it was unfinished when he died in 1886."
 45,1,select_blank,exercise,41,Neuschwanstein stands in the ___ mountains.,Andes|Alps|Rockies,1,photos/neuschwanstein-castle-2.jpg,,"It sits on a cliff in the Bavarian Alps, near the Austrian border."
@@ -48,7 +48,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 47,1,select_blank,exercise,41,A monument helps us remember ___.,history|geography|science,0,,,"A monument remembers a person, event or time in history."
 48,1,true_false,preview,49,The Brandenburg Gate is in Berlin.,,true,photos/brandenburg-gate-1.jpg,,True. The Brandenburg Gate is in Berlin.
 49,1,multiple_choice,main,,Name this landmark.,Arc de Triomphe|Lincoln Memorial|Brandenburg Gate|Buckingham Palace,2,photos/brandenburg-gate-2.jpg,,"The Brandenburg Gate is a stone gateway in Berlin, topped by a statue of a chariot."
-50,1,multiple_choice,exercise,49,Where is the Brandenburg Gate?,"London, England|Rome, Italy|Berlin, Germany|Paris, France",2,photos/brandenburg-gate-3.jpg,,"It stands in the center of Berlin, Germany."
+50,1,multiple_choice,exercise,49,Where is the Brandenburg Gate?,"Munich, Germany|Hamburg, Germany|Berlin, Germany|Dresden, Germany",2,photos/brandenburg-gate-3.jpg,,"It stands in the center of Berlin, Germany."
 51,1,true_false,exercise,49,The Brandenburg Gate was finished in 1891.,,false,photos/brandenburg-gate-4.jpg,,False. It was finished in 1791. The Berlin Wall ran right beside it from 1961 to 1989.
 52,1,true_false,exercise,49,The statue on top shows a chariot.,,true,photos/brandenburg-gate-1.jpg,,True. A goddess of victory drives a four-horse chariot on top of the gate.
 53,1,select_blank,exercise,49,The Brandenburg Gate was once the Gate of ___.,Kings|Peace|Trade,1,photos/brandenburg-gate-10.jpg,,"It was built to celebrate peace, and the goddess on top is the goddess of victory."
@@ -71,7 +71,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 71,2,select_blank,exercise,68,The Golden Gate Bridge is often hidden by ___.,snow|sand|fog,2,photos/golden-gate-bridge-2.jpg,,San Francisco's famous fog often wraps the bridge. It opened in 1937.
 72,2,true_false,preview,73,Mount Rushmore is in South Dakota.,,true,photos/mount-rushmore-1.jpg,,True. Mount Rushmore is in South Dakota.
 73,2,multiple_choice,main,,What is this landmark?,Lady Liberty|Christ Redeemer|Mount Rushmore|Great Sphinx,2,photos/mount-rushmore-3.jpg,,Mount Rushmore is a mountain carved with the faces of four United States presidents. It is in South Dakota.
-74,2,multiple_choice,exercise,73,Where is Mount Rushmore?,Moab|Keystone|Aspen|Sedona,1,photos/mount-rushmore-4.jpg,,"It is in the Black Hills of South Dakota, near the town of Keystone."
+74,2,multiple_choice,exercise,73,Where is Mount Rushmore?,"Wyoming, USA|South Dakota, USA|Montana, USA|Colorado, USA",1,photos/mount-rushmore-4.jpg,,"It is in the Black Hills of South Dakota, near the town of Keystone."
 75,2,true_false,exercise,73,Mount Rushmore shows six presidents.,,false,photos/mount-rushmore-1.jpg,,"False. Washington, Jefferson, Theodore Roosevelt and Lincoln are carved into the granite."
 76,2,true_false,exercise,73,Carving of Mount Rushmore ended in 1941.,,true,photos/mount-rushmore-1.jpg,,"True. Carving took 14 years, from 1927 to 1941, with about 400 workers."
 77,2,true_false,exercise,73,Mount Rushmore is carved into granite.,,true,photos/mount-rushmore-3.jpg,,"True. Workers carved the faces into hard granite, mostly using dynamite."

@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "general-knowledge.yaaddi",
   "yaaddiFile": "general-knowledge.yaaddi",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "minAppVersion": "1.2.0",
   "tags": [
     "general-knowledge",
@@ -35,6 +35,11 @@
       "version": "0.3.0",
       "date": "2026-12-27",
       "notes": "Clearer wording and formatting in cards and articles. New, sharper pictures."
+    },
+    {
+      "version": "0.3.1",
+      "date": "2027-01-02",
+      "notes": "Updated card content, pictures."
     }
   ]
 }
